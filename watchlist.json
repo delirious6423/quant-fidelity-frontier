@@ -83,15 +83,15 @@
    "slug": "gemma-4-12b-it",
    "status": "queued",
    "released": "2026-06-03",
-   "quants": 415,
-   "quants_1k": 49
+   "quants": 423,
+   "quants_1k": 47
   },
   {
    "model": "google/gemma-4-E4B-it",
    "slug": "gemma-4-e4b-it",
    "status": "queued",
    "released": "2026-04-03",
-   "quants": 466,
+   "quants": 477,
    "quants_1k": 54
   },
   {
@@ -99,7 +99,7 @@
    "slug": "gemma-4-e2b-it",
    "status": "queued",
    "released": "2026-04-02",
-   "quants": 479,
+   "quants": 482,
    "quants_1k": 42
   },
   {
@@ -107,14 +107,14 @@
    "slug": "gemma-4-31b-it",
    "status": "queued",
    "released": "2026-04-02",
-   "quants": 373,
+   "quants": 383,
    "quants_1k": 48
   },
   {
    "model": "openbmb/MiniCPM5-2B",
    "slug": "minicpm5-2b",
    "status": "queued",
-   "quants": 144,
+   "quants": 145,
    "quants_1k": 20,
    "released": "2026-09-07"
   },
@@ -123,15 +123,15 @@
    "slug": "ornith-1.5-9b",
    "status": "queued",
    "released": "2026-08-19",
-   "quants": 114,
-   "quants_1k": 12
+   "quants": 119,
+   "quants_1k": 15
   },
   {
    "model": "ornith-ai/Ornith-1.5-122B",
    "slug": "ornith-1.5-122b",
    "status": "queued",
-   "quants": 57,
-   "quants_1k": 15,
+   "quants": 60,
+   "quants_1k": 12,
    "released": "2026-10-20"
   },
   {
@@ -139,7 +139,7 @@
    "slug": "nvidia-nemotron-3.5-bolt-74b-a9b-bf16",
    "status": "queued",
    "quants": 45,
-   "quants_1k": 12,
+   "quants_1k": 11,
    "released": "2026-10-15"
   },
   {
@@ -147,7 +147,7 @@
    "slug": "minicpm5-1b",
    "status": "queued",
    "quants": 108,
-   "quants_1k": 7,
+   "quants_1k": 6,
    "released": "2026-05-25"
   },
   {
@@ -155,15 +155,15 @@
    "slug": "kimi-k3",
    "status": "queued",
    "released": "2026-07-27",
-   "quants": 57,
-   "quants_1k": 9
+   "quants": 59,
+   "quants_1k": 8
   },
   {
    "model": "XiaomiMiMo/MiMo-V2.6-Flash-RL",
    "slug": "mimo-v2.6-flash-rl",
    "status": "queued",
    "released": "2026-09-22",
-   "quants": 39,
+   "quants": 42,
    "quants_1k": 8
   },
   {
@@ -171,23 +171,23 @@
    "slug": "muse-spark-open",
    "status": "queued",
    "released": "2026-10-15",
-   "quants": 25,
-   "quants_1k": 9
+   "quants": 27,
+   "quants_1k": 8
   },
   {
    "model": "zai-org/GLM-5.3-Flash-BF16",
    "slug": "glm-5.3-flash-bf16",
    "status": "queued",
-   "quants": 40,
-   "quants_1k": 6,
+   "quants": 41,
+   "quants_1k": 5,
    "released": "2026-08-26"
   },
   {
    "model": "google/gemma-4-12B",
    "slug": "gemma-4-12b",
    "status": "queued",
-   "quants": 55,
-   "quants_1k": 5,
+   "quants": 57,
+   "quants_1k": 6,
    "released": "2026-06-03"
   },
   {
@@ -195,7 +195,7 @@
    "slug": "qwen3.8-2.4t-a95b",
    "status": "queued",
    "released": "2026-08-12",
-   "quants": 34,
+   "quants": 33,
    "quants_1k": 3
   },
   {
@@ -204,7 +204,7 @@
    "status": "queued",
    "released": "2026-06-04",
    "quants": 17,
-   "quants_1k": 3
+   "quants_1k": 4
   }
  ],
  "queue_policy": "Latest model family of each lab only (discovery.json), released in the last 6 months, at least 40 quant repos. Order: pipeline/qcl_rank.py with the weights in discovery.json (score = (quants + used_weight x quants used 1k+) x half-life freshness x early-growth boost under 2 weeks). Full queue: docs/QUEUE.md."
