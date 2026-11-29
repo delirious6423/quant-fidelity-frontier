@@ -1,0 +1,153 @@
+---
+library_name: gguf
+license: apache-2.0
+license_link: https://www.apache.org/licenses/LICENSE-2.0
+colorFrom: blue
+colorTo: indigo
+base_model:
+- Qwen/Qwen3.8-27B
+base_model_relation: quantized
+pipeline_tag: text-generation
+language:
+- en
+- zh
+tags:
+- gguf
+- qwen
+- qwen3.8
+- reasoning
+- coding
+- long-context
+- apple-silicon
+- macos
+- local-ai
+- conversational
+- destiny
+---
+
+<p align="center">
+  <a href="https://nandai.org">
+    <img src="./assets/hf_destiny_banner.png" alt="Destiny Analyst — Qwen3.8-27B GGUF by Nandai Jewels" width="100%" />
+  </a>
+</p>
+
+# Destiny Analyst — Qwen3.8-27B (GGUF)
+
+**Curated by Nandai Jewels (`BN 777578568BC0001` · Apple Team ID `J5BH67967P` · Bundle ID `com.destiny.sovereign`) for [Destiny by Nandai Jewels](https://nandai.org)**  
+**Upstream Base Model:** [`Qwen/Qwen3.8-27B`](https://huggingface.co/Qwen/Qwen3.8-27B) by **Alibaba Qwen Team**  
+**License:** [**Apache License 2.0**](./LICENSE) *(`$0` Royalty · Unrestricted Commercial & Enterprise Scale)*  
+
+---
+
+## 1. Overview & Apple Silicon Unified Memory Sizing
+
+**Destiny Analyst** is the `27B`-parameter dense analytical, quantitative research, software engineering, and structured-writing specialist in [**Destiny by Nandai Jewels**](https://nandai.org/download) (`com.destiny.sovereign`, `271.35 MB` Notarized DMG) for Apple Silicon Macs with **`24 GB+` and `32 GB+` Unified Memory** (unlocked inside the app with a free Destiny account).
+
+Built on the **`Qwen/Qwen3.8-27B`** dense foundation model (**`27B` active parameters, `64` layers, `262,144`-token (`262K` native) context window extensible up to `1,000,000` (`1M`) tokens**), **Destiny Analyst** delivers high-density factual synthesis, structured code/schema generation, and controllable thinking depth — 100% locally on your Mac (`~399–421 MB` live `Destiny.app` GUI footprint + `MAP_SHARED` `0 B` dirty GGUF weights) under the permissive **Apache License 2.0**.
+
+<p align="center">
+  <a href="./assets/m4_pro_throughput_chart.svg">
+    <img src="./assets/m4_pro_throughput_chart.png" alt="Apple M4 Pro 24 GB Unified Memory & Decode Throughput Telemetry" width="100%" />
+  </a>
+</p>
+
+### Supported Workflows in Destiny
+- **Quantitative & Sovereign Market Research (`Destiny Trader`):** Analyze SEC EDGAR filings, central bank policy statements (`ECB`, `BoC`, `BoE`, `RBA`, `Fed H.10`), commodity & positioning reports (`CFTC`, `EIA`), and strategy backtest logs alongside Destiny's `1s–30s` live multi-chart studio. *(For informational, charting, and analytical use only. Not investment or financial advice.)*
+- **SEO & AEO Autopilot:** Deep semantic content gap analysis, complex multi-entity Schema.org JSON-LD `@graph` authoring, Core Web Vitals remediation plans, and citation-verified scholarly synthesis (`arXiv`, `Crossref`, `OpenAlex`).
+- **Instant Minisites & Software Engineering:** Full responsive HTML/CSS/TypeScript component generation, technical documentation hubs, and multi-file code review.
+- **Pro Writing, Legal & Enterprise Document Review:** Contract clause comparison, policy redlining, and structured executive briefings with local-only data residency. *(Human review required; not legal or medical advice.)*
+
+> **Modality Scope Disclosure:** While upstream [`Qwen/Qwen3.8-27B`](https://huggingface.co/Qwen/Qwen3.8-27B) includes vision-language pretraining in Transformers format, this curated GGUF package in **Destiny** is verified for **dense text, quantitative reasoning, structured JSON/schema output, and coding workflows**.
+
+---
+
+## 2. Verified GGUF Artifacts & Cryptographic Checksums
+
+All **Destiny Analyst** artifacts are verified against pinned SHA-256 digests prior to activation:
+
+| File | Quantization Tier | Exact Size (Bytes) | Size (GiB) | Recommended Mac Memory | SHA-256 Checksum |
+|---|---|---:|---:|---|---|
+| **`Qwen3.8-27B-UD-Q4_K_M.gguf`** | `UD-Q4_K_M` *(Primary Analyst — Canonical R2/Hub Build)* | `16,817,244,384` | `15.66 GiB` | `24 GB+` / `32 GB+` Unified Memory | `5ed60d0af4650a854b1755bd392f9aef4872643dc25a254bc68043fa638392a0` |
+| **`Qwen3.8-27B-Q3_K_S.gguf`** | `Q3_K_S` *(Compact 24 GB Tier)* | `12,293,584,032` | `11.45 GiB` | `24 GB` Unified Memory | `d86109171af54d2d1cadd54b7d351f6be5a476aa058e19c65c705e2232ce3ec5` |
+| `Qwen3.8-27B-UD-Q6_K.gguf` | `UD-Q6_K` *(Experimental 36 GB+)* | `21,980,441,504` | `20.47 GiB` | `36 GB+` Unified Memory | `6cac55f876015d6d4b94b1656d23f79f424ac9b583652aedf0633dba116576a8` |
+| `Qwen3.8-27B-UD-Q6_K_XL.gguf` | `UD-Q6_K_XL` *(Experimental 36 GB+)* | `25,299,061,664` | `23.56 GiB` | `36 GB+` / `48 GB+` Unified Memory | `701d8fa9ed214ab21bfc130cd2a7df19ca89bbef7713e2dfb19f3c63696aa917` |
+| `Qwen3.8-27B-Q8_0.gguf` | `Q8_0` *(Experimental 48 GB+)* | `29,047,086,048` | `27.05 GiB` | `48 GB+` / `64 GB+` Unified Memory | `a680f44a06920e5d689774823782006aa3acc8db95750323373b24139b67e348` |
+
+- **Live Verified CDN Mirror Endpoints ([`https://models.nandai.org/v1/models-manifest.json`](https://models.nandai.org/v1/models-manifest.json), `HTTP 200`):**
+  - `https://models.nandai.org/v1/weights/llm/Qwen3.8-27B-UD-Q4_K_M.gguf` *(`16,817,244,384` B · SHA-256 `5ed60d0af4650a854b1755bd392f9aef4872643dc25a254bc68043fa638392a0`)*
+  - `https://models.nandai.org/v1/weights/llm/Qwen3.8-27B-Q3_K_S.gguf` *(`12,293,584,032` B · SHA-256 `d86109171af54d2d1cadd54b7d351f6be5a476aa058e19c65c705e2232ce3ec5`)*
+- **Upstream GGUF Provenance & Alternate Revision Note:** [`unsloth/Qwen3.8-27B-GGUF`](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF) matches `UD-Q6_K` (`6cac55f8...`), `UD-Q6_K_XL` (`701d8fa9...`), and `Q8_0` (`a680f44a...`) byte-for-byte; note that [`unsloth/Qwen3.8-27B-GGUF`](https://huggingface.co/unsloth/Qwen3.8-27B-GGUF) also publishes a repacked `Qwen3.8-27B-UD-Q4_K_M.gguf` LFS revision at `16,564,259,744` bytes (`15.43 GiB`) with SHA-256 `1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529` (use `models.nandai.org` or `nandai-org/Destiny-Analyst-Qwen3.8-27B-GGUF` when verifying against Destiny's pinned `16,817,244,384`-byte `5ed60d0af4650a85...` manifest digest). High-memory `Q6` and `Q8` tiers are clearly labeled **`Experimental (36 GB+ / 48 GB+)`** inside the Destiny Model Manager.
+
+---
+
+## 3. Upstream Architecture Summary
+
+Per the Alibaba Qwen Team's published [`Qwen/Qwen3.8-27B`](https://huggingface.co/Qwen/Qwen3.8-27B) specification:
+
+| Property | Specification |
+|---|---|
+| **Model Developer** | Alibaba Qwen Team |
+| **Parameters** | `27B` dense (`5,120` hidden dimension, `17,408` intermediate FFN dimension) |
+| **Layers & Hybrid Attention** | `64` layers (`16 × [3 × Gated DeltaNet + 1 × Gated Attention]`) |
+| **Vocabulary Size** | `248,320` (padded) |
+| **Context Window** | `262,144` (**`262K native`**); extensible up to `1,000,000` (`1M`) tokens |
+
+---
+
+## 4. Quick Start & Checksum Verification
+
+### Option A — Run in Destiny for macOS (`24 GB+` / `32 GB+` Apple Silicon)
+1. Install **Destiny by Nandai Jewels** (`com.destiny.sovereign`, `271,345,746` B Notarized DMG, SHA-256 `2da76c011c1bd511cc5547ff152b8b7382cf7793cc5d7e13078ba317abd54a3e`, Team ID `J5BH67967P`, Notary `f000b0b4-a24e-4874-b62b-5a549f3c576b`) from [**https://nandai.org/download**](https://nandai.org/download).
+2. Sign in with a free Destiny account and select **Destiny Analyst** in the model selector.
+
+### Option B — Download via Hugging Face CLI (`hf`) & Verify SHA-256
+```bash
+# Download the primary UD-Q4_K_M GGUF weight
+hf download nandai-org/Destiny-Analyst-Qwen3.8-27B-GGUF Qwen3.8-27B-UD-Q4_K_M.gguf --local-dir ./models
+
+# Verify exact SHA-256 checksum
+echo "5ed60d0af4650a854b1755bd392f9aef4872643dc25a254bc68043fa638392a0  ./models/Qwen3.8-27B-UD-Q4_K_M.gguf" | shasum -a 256 -c -
+```
+
+---
+
+## 5. License & Enterprise Commercial Compliance (`Apache-2.0`)
+
+**Destiny Analyst (`Qwen3.8-27B`)** is licensed under the [**Apache License, Version 2.0**](./LICENSE) (`$0` royalty, permissive commercial, academic, and enterprise deployment with zero annual revenue caps).
+
+- Retain [`LICENSE`](./LICENSE) and [`NOTICE`](./NOTICE) when redistributing weights or derivative packages.
+- Ideal default analytical model inside **Destiny** for commercial organizations of all sizes, including teams above the `$10M` revenue threshold of `LFM Open License v1.0`.
+
+---
+
+## 6. Known Limitations & Advisory Disclaimers
+
+- **Hardware Sizing:** Because `Qwen3.8-27B` is a `27B` dense model (every parameter active per token), `16 GB` Macs should prefer [**Destiny Swift (`LFM2-8B-A1B`, `78.62 tok/s` single / `93.37 tok/s` 8-stream on M4 Pro)**](https://huggingface.co/nandai-org/Destiny-Swift-LFM2-8B-A1B-GGUF); `24 GB` Macs should use `Q3_K_S` or `UD-Q4_K_M` with moderate context windows; `32 GB+` Macs unlock sustained `262K native` long-context multitasking.
+- **Professional Disclaimer:** Model outputs may contain errors or omissions and are provided `"AS IS"` without warranty. **Not investment, financial, legal, or medical advice; qualified human review is required.**
+
+---
+
+## 7. Upstream Citation & Contact
+
+```bibtex
+@misc{qwen38,
+    title  = {{Qwen3.8-Max}: A New Bar for Coding and Cowork},
+    url    = {https://qwen.ai/blog?id=qwen3.8},
+    author = {{Qwen Team}},
+    month  = {August},
+    year   = {2026}
+}
+```
+
+- **Upstream Model Creator:** Alibaba Qwen Team — [`https://huggingface.co/Qwen/Qwen3.8-27B`](https://huggingface.co/Qwen/Qwen3.8-27B)
+- **CERN Zenodo Benchmark & Supply-Chain DOI (`CC-BY-4.0`):** [`10.5281/zenodo.24642737`](https://doi.org/10.5281/zenodo.24642737) · **Open Verifier (`MIT`):** [`https://github.com/karany97/destiny`](https://github.com/karany97/destiny)
+- **Curated Package Publisher:** **Nandai Jewels** (`BN 777578568BC0001`, Victoria, BC, Canada · `https://nandai.org` · X [@karany97](https://x.com/karany97) · `research@nandai.org` · `legal@nandai.org`)
+
+---
+
+## 8. Complete Destiny Open-Weights & Verification Suite (`42.30 GB` GGUF · MCP · DOI)
+
+- **Sibling Open-Weight Mirrors (`42.30 GB` total):** [`Destiny-Swift-LFM2-8B-A1B-GGUF`](https://huggingface.co/nandai-org/Destiny-Swift-LFM2-8B-A1B-GGUF) (`8.87 GB`) · [`Destiny-Pro-Thinker-Inkling-2-Mini-GGUF`](https://huggingface.co/nandai-org/Destiny-Pro-Thinker-Inkling-2-Mini-GGUF) (`16.61 GB`) · [`Destiny-Analyst-Qwen3.8-27B-GGUF`](https://huggingface.co/nandai-org/Destiny-Analyst-Qwen3.8-27B-GGUF) (`16.82 GB`)
+- **Reproducible M4 Pro Benchmark Dataset (`CC-BY-4.0`):** [`nandai-org/Destiny-M4-Pro-Hardware-Benchmarks`](https://huggingface.co/datasets/nandai-org/Destiny-M4-Pro-Hardware-Benchmarks)
+- **Official MCP Registry & Verified Directory:** [`io.github.karany97/destiny@2.0.0`](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.karany97/destiny) · [`SaaSHub — Nandai Destiny (✓ Verified)`](https://www.saashub.com/nandai-destiny)
+- **Community Discussions & FAQ:** [`GitHub Discussions (✓ Answered Hardware Sizing & Verification FAQ)`](https://github.com/karany97/destiny/discussions) · [`Hugging Face Org Hub`](https://huggingface.co/nandai-org)
