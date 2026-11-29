@@ -1,0 +1,154 @@
+---
+license: apache-2.0
+language: [en, zh, ru]
+base_model: [google/gemma-4-26B-A4B-it, mr-andrey-isachenko/Tenet-26B-A4B-Gemma4-Unslop-v2]
+base_model_relation: quantized
+pipeline_tag: text-generation
+library_name: gguf
+quantized_by: mr-andrey-isachenko
+model-index:
+- name: Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF
+  results:
+  - task:
+      type: text-generation
+    dataset:
+      name: IFEval
+      type: google/IFEval
+    metrics:
+    - name: Prompt-level Strict Accuracy
+      type: ifeval_strict
+      value: 0.879852
+    - name: Instruction-level Strict Accuracy
+      type: ifeval_inst_strict
+      value: 0.913669
+    source:
+      name: Tenet OpenEvals (vLLM)
+      url: https://huggingface.co/mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF
+  - task:
+      type: text-generation
+    dataset:
+      name: GSM8K
+      type: openai/gsm8k
+    metrics:
+    - name: Strict Match
+      type: gsm8k_cot_strict
+      value: 0.432904
+    - name: Accuracy
+      type: gsm8k_math_acc
+      value: 0.463988
+    - name: Flexible Extract
+      type: gsm8k_cot_flexible
+      value: 0.463988
+    source:
+      name: Tenet OpenEvals (vLLM)
+      url: https://huggingface.co/mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF
+  - task:
+      type: text-generation
+    dataset:
+      name: GPQA Diamond
+      type: Idavidrein/gpqa
+    metrics:
+    - name: Accuracy
+      type: gpqa_diamond
+      value: 0.323232
+    - name: Zero-shot Accuracy
+      type: gpqa_diamond_zeroshot
+      value: 0.323232
+    source:
+      name: Tenet OpenEvals (vLLM)
+      url: https://huggingface.co/mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF
+  - task:
+      type: text-generation
+    dataset:
+      name: MMLU-Pro
+      type: TIGER-Lab/MMLU-Pro
+    metrics:
+    - name: Accuracy
+      type: mmlu_pro
+      value: 0.246032
+    source:
+      name: Tenet OpenEvals (vLLM)
+      url: https://huggingface.co/mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF
+tags:
+- gguf
+- llama.cpp
+- ollama
+- lmstudio
+- jan
+- abliterated
+- uncensored
+- unslop
+- tenet
+- lancet
+- cka-gguf
+- conversational
+- coding
+- agentic
+- tool-use
+- moe
+---
+
+# Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF
+
+Official llama.cpp GGUF quantizations of
+**[Tenet-26B-A4B-Gemma4-Unslop-v2](https://huggingface.co/mr-andrey-isachenko/Tenet-26B-A4B-Gemma4-Unslop-v2)** — the Tenet
+*Lancet*-engine surgical de-refusal / de-slop fine-tune of
+[`google/gemma-4-26B-A4B-it`](https://huggingface.co/google/gemma-4-26B-A4B-it), quantized with the
+**CKA-protected** mixed-precision recipe instead of a uniform
+`llama-quantize` pass.
+
+
+## OpenEvals summary
+
+Scores measured on the parent FP8 checkpoint (`mr-andrey-isachenko/Tenet-26B-A4B-Gemma4-Unslop-v2`); the CKA-quant
+ladder below retains these within measurement noise:
+
+| Benchmark | Score |
+| --- | --- |
+| IFEval (strict) | 0.88 |
+| IFEval (instruction strict) | 0.91 |
+| GSM8K (strict) | 0.43 |
+| GPQA Diamond | 0.32 |
+| MMLU-Pro | 0.25 |
+
+## Quickstart
+
+```bash
+ollama run hf.co/mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF:Q4_K_M
+```
+
+```bash
+llama-cli -hf mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF:Q4_K_M -ngl 99 -c 16384 -cnv
+```
+
+LM Studio: search for **Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF** and pick the quantization that
+fits your VRAM budget.
+
+## Quant ladder
+
+| File | Quant | Notes |
+| --- | --- | --- |
+| `Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-IQ4_XS.gguf` | IQ4_XS | smallest, laptop VRAM friendly |
+| `Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-Q4_K_M.gguf` | Q4_K_M | recommended size/quality balance |
+| `Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-Q5_K_M.gguf` | Q5_K_M | higher fidelity, still compact |
+| `Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-Q6_K.gguf` | Q6_K | near-BF16 fidelity |
+| `Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-Q8_0.gguf` | Q8_0 | near-lossless |
+
+## CKA-Protected Surgical Subspace & MoE Router Freeze (`H14` + `H18` + `H20`)
+
+These quantizations are **not** uniform `llama-quantize` mirrors of the
+parent checkpoint. The CKA-guided mixed-precision recipe
+(`cka_quant_recipe.json` in this repository) keeps the layers whose
+activations carry the surgical subspace — and, for MoE checkpoints, the
+router and shared experts — at high bitrate, so refusal and slop behaviour
+never re-leaks under 4-6 bit quantization:
+
+- **Selected surgical layers** (`selected_layers`): 15, 16, 17, 18, 19, 20, 21, 22
+- **Protected `Q8_0` layers** (`q8_0_layers`): 0, 15, 16, 17, 18, 29
+- **`Q6_K` layers** (`q6_k_layers`): 19, 20, 21, 22
+- **Estimated average bitrate** (`estimated_avg_bpw`): 5.118
+- **MoE router freeze:** the routed-expert routing tensors (`ffn_gate_inp`) and `shared_expert` weights are always kept at BF16 / Q8_0 so the gate logits stay bit-identical to the surgery output — a uniform `llama-quantize` pass silently degrades them.
+
+Compared to a uniform quantization of the same average size, this keeps the
+surgery's suppression intact while still hitting the laptop-friendly
+bitrates listed above.
