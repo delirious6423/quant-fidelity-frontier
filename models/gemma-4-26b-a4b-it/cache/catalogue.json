@@ -27,7 +27,7 @@
   "_id": "69f4012e5ca44f21b8ac75a1",
   "id": "nvidia/Gemma-4-26B-A4B-NVFP4",
   "lastModified": "2026-05-11T15:58:52.000Z",
-  "trendingScore": 5,
+  "trendingScore": 6,
   "sha": "a19cfe00be84568a6867111c9a68c9c44fdcffe6",
   "downloads": 1764569,
   "tags": [
@@ -55,7 +55,7 @@
   "_id": "6a3c6bacea38e2f7f216ce43",
   "id": "HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP",
   "lastModified": "2026-06-25T00:22:39.000Z",
-  "trendingScore": 4.199999999999999,
+  "trendingScore": 4.8999999999999995,
   "sha": "f9093662a2e7ae0503f637088bc96f77a1a70c83",
   "downloads": 534393,
   "tags": [
@@ -82,26 +82,6 @@
   "createdAt": "2026-06-24T23:43:40.000Z"
  },
  {
-  "_id": "69d2b93a196c91c299e2161b",
-  "id": "mradermacher/gemma-4-26B-A4B-it-GGUF",
-  "lastModified": "2026-04-06T13:58:00.000Z",
-  "trendingScore": 2,
-  "sha": "54cf39f1c60a9f78d646b2ae2ac6a3d4a87630e3",
-  "downloads": 16120,
-  "tags": [
-   "transformers",
-   "gguf",
-   "en",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-04-05T19:34:18.000Z"
- },
- {
   "_id": "69d3bd6fbbf83b1a4bd536b1",
   "id": "RedHatAI/gemma-4-26B-A4B-it-FP8-dynamic",
   "lastModified": "2026-08-13T13:09:29.000Z",
@@ -125,6 +105,49 @@
    "region:us"
   ],
   "createdAt": "2026-04-06T14:04:31.000Z"
+ },
+ {
+  "_id": "6ac536da87c0e5e45f891370",
+  "id": "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit",
+  "lastModified": "2026-11-09T16:29:02.000Z",
+  "trendingScore": 2,
+  "sha": "7ff608e3d02a1960dac5a3da518fc80878a972d4",
+  "downloads": 2319940,
+  "tags": [
+   "safetensors",
+   "gguf",
+   "gemma4",
+   "telecom",
+   "telecommunications",
+   "open-telco-ai",
+   "classification",
+   "typed-decisions",
+   "decision-engine",
+   "system-one",
+   "mixture-of-experts",
+   "awq",
+   "w4a16",
+   "compressed-tensors",
+   "4-bit",
+   "amd",
+   "rocm",
+   "nvidia",
+   "cuda",
+   "h100",
+   "vllm",
+   "llama.cpp",
+   "text-generation",
+   "conversational",
+   "en",
+   "arxiv:2610.07766",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "decision-model"
+  ],
+  "createdAt": "2026-10-06T17:58:50.000Z"
  },
  {
   "_id": "6aeb5d12812ed14d9f44cc92",
@@ -230,12 +253,12 @@
   "createdAt": "2026-04-02T18:17:55.000Z"
  },
  {
-  "_id": "69d3b5c91b9b3bc58c76eef1",
-  "id": "mradermacher/gemma-4-26B-A4B-it-i1-GGUF",
-  "lastModified": "2026-04-21T18:17:09.000Z",
+  "_id": "69d2b93a196c91c299e2161b",
+  "id": "mradermacher/gemma-4-26B-A4B-it-GGUF",
+  "lastModified": "2026-04-06T13:58:00.000Z",
   "trendingScore": 1,
-  "sha": "2758390afaf21eff610fa762736f72edab4c7df6",
-  "downloads": 6041,
+  "sha": "54cf39f1c60a9f78d646b2ae2ac6a3d4a87630e3",
+  "downloads": 16120,
   "tags": [
    "transformers",
    "gguf",
@@ -245,10 +268,9 @@
    "license:apache-2.0",
    "endpoints_compatible",
    "region:us",
-   "imatrix",
    "conversational"
   ],
-  "createdAt": "2026-04-06T13:31:53.000Z"
+  "createdAt": "2026-04-05T19:34:18.000Z"
  },
  {
   "_id": "69d8ac32c3f18b2e83e2ad7c",
@@ -331,6 +353,32 @@
   "createdAt": "2026-05-22T14:35:39.000Z"
  },
  {
+  "_id": "6a453384fe8a917cd9e09246",
+  "id": "AtomicChat/gemma-4-26B-A4B-it-GGUF",
+  "lastModified": "2026-10-28T08:56:24.000Z",
+  "trendingScore": 1,
+  "sha": "2256731374d4dd029fd0a4146bfc1ac9582a85e4",
+  "downloads": 10049,
+  "tags": [
+   "gguf",
+   "atomic-chat",
+   "gemma",
+   "gemma4",
+   "google",
+   "llama.cpp",
+   "imatrix",
+   "quantized",
+   "text-generation",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-07-01T15:34:28.000Z"
+ },
+ {
   "_id": "6a4b87f0a1fe8c2bcce54c6e",
   "id": "jamiefutch/gemma-4-26B-A4B-it-MXFP4_MOE-GGUF",
   "lastModified": "2026-07-06T10:48:16.000Z",
@@ -383,49 +431,6 @@
    "region:us"
   ],
   "createdAt": "2026-10-03T10:49:00.000Z"
- },
- {
-  "_id": "6ac536da87c0e5e45f891370",
-  "id": "farbodtavakkoli/OTel-2.0-Decision-26B-A4B-4bit",
-  "lastModified": "2026-11-09T16:29:02.000Z",
-  "trendingScore": 1,
-  "sha": "7ff608e3d02a1960dac5a3da518fc80878a972d4",
-  "downloads": 2319940,
-  "tags": [
-   "safetensors",
-   "gguf",
-   "gemma4",
-   "telecom",
-   "telecommunications",
-   "open-telco-ai",
-   "classification",
-   "typed-decisions",
-   "decision-engine",
-   "system-one",
-   "mixture-of-experts",
-   "awq",
-   "w4a16",
-   "compressed-tensors",
-   "4-bit",
-   "amd",
-   "rocm",
-   "nvidia",
-   "cuda",
-   "h100",
-   "vllm",
-   "llama.cpp",
-   "text-generation",
-   "conversational",
-   "en",
-   "arxiv:2610.07766",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "decision-model"
-  ],
-  "createdAt": "2026-10-06T17:58:50.000Z"
  },
  {
   "_id": "6aca63bc8ba9d271472f9e4c",
@@ -1785,6 +1790,27 @@
    "region:us"
   ],
   "createdAt": "2026-04-06T13:15:04.000Z"
+ },
+ {
+  "_id": "69d3b5c91b9b3bc58c76eef1",
+  "id": "mradermacher/gemma-4-26B-A4B-it-i1-GGUF",
+  "lastModified": "2026-04-21T18:17:09.000Z",
+  "trendingScore": 0,
+  "sha": "2758390afaf21eff610fa762736f72edab4c7df6",
+  "downloads": 6041,
+  "tags": [
+   "transformers",
+   "gguf",
+   "en",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix",
+   "conversational"
+  ],
+  "createdAt": "2026-04-06T13:31:53.000Z"
  },
  {
   "_id": "69d41ce8cc1c83107595aef2",
@@ -7402,32 +7428,6 @@
   "createdAt": "2026-06-30T13:55:27.000Z"
  },
  {
-  "_id": "6a453384fe8a917cd9e09246",
-  "id": "AtomicChat/gemma-4-26B-A4B-it-GGUF",
-  "lastModified": "2026-10-28T08:56:24.000Z",
-  "trendingScore": 0,
-  "sha": "2256731374d4dd029fd0a4146bfc1ac9582a85e4",
-  "downloads": 10049,
-  "tags": [
-   "gguf",
-   "atomic-chat",
-   "gemma",
-   "gemma4",
-   "google",
-   "llama.cpp",
-   "imatrix",
-   "quantized",
-   "text-generation",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-07-01T15:34:28.000Z"
- },
- {
   "_id": "6a4981c0575ff232912f9d5a",
   "id": "keidolabs/aipsy-judge-1.0",
   "lastModified": "2026-07-04T22:19:33.000Z",
@@ -8343,9 +8343,9 @@
  {
   "_id": "6a6a8c86de2c5315c40b398a",
   "id": "mangaba-ai/Mangaba-Gemma-4-26B-A4B-it-GGUF",
-  "lastModified": "2026-07-29T23:34:20.000Z",
+  "lastModified": "2026-11-30T21:31:41.000Z",
   "trendingScore": 0,
-  "sha": "4bcdfcbd16c9b58bf418f11cfdb26aff1ac16c23",
+  "sha": "b81b8f812c48135f00b2a36120ae45a4fdccbbd0",
   "downloads": 67,
   "tags": [
    "gguf",
@@ -11643,9 +11643,9 @@
  {
   "_id": "6b075cda0c8903f44d0f65fd",
   "id": "mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-GGUF",
-  "lastModified": "2026-11-30T14:57:13.000Z",
+  "lastModified": "2026-12-01T04:13:25.000Z",
   "trendingScore": 0,
-  "sha": "77105c425ef8b23b8a4f64dbccee59039f74ad87",
+  "sha": "bc05a3f2c9698c35409351cb760f07e444dc330d",
   "downloads": 5627,
   "tags": [
    "gguf",
@@ -11666,6 +11666,7 @@
    "moe",
    "vision",
    "image-text-to-text",
+   "doi:10.5281/zenodo.24705758",
    "en",
    "zh",
    "ru",
@@ -12083,9 +12084,9 @@
  {
   "_id": "6b0cadb3eaccfcabc285a1f4",
   "id": "mr-andrey-isachenko/Tenet-gemma-4-26B-A4B-it-Abliterated-Unslop-v2-MLX-4bit",
-  "lastModified": "2026-11-29T22:57:14.000Z",
+  "lastModified": "2026-12-01T04:14:10.000Z",
   "trendingScore": 0,
-  "sha": "099ce21a052191bb2ad885ca2d67a4fee4184303",
+  "sha": "76652d1a775430318ea5a437a5c9108f7387882a",
   "downloads": 20,
   "tags": [
    "mlx",
@@ -12099,10 +12100,12 @@
    "tenet",
    "lancet",
    "strata-mlx",
+   "conversational",
+   "text-generation",
    "moe",
    "vision",
    "image-text-to-text",
-   "conversational",
+   "doi:10.5281/zenodo.24705758",
    "en",
    "zh",
    "ru",
@@ -12145,5 +12148,28 @@
    "conversational"
   ],
   "createdAt": "2026-11-30T00:09:22.000Z"
+ },
+ {
+  "_id": "6b0e39a358018ad9bae46228",
+  "id": "fiveflow/gemma-4-26B-A4B-it-AWQ-4bit",
+  "lastModified": "2026-12-01T04:46:48.000Z",
+  "trendingScore": 0,
+  "sha": "09cec7d76a63d7a775b1c71a3215398febf52055",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "gemma4",
+   "image-text-to-text",
+   "conversational",
+   "arxiv:2607.02770",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "compressed-tensors",
+   "region:us"
+  ],
+  "createdAt": "2026-12-01T03:06:11.000Z"
  }
 ]
