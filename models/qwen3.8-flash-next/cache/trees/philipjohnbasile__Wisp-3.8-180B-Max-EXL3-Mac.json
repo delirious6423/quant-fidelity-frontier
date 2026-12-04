@@ -7,14 +7,26 @@
  },
  {
   "type": "directory",
-  "oid": "f5b7db6ea7a42e7f4e5eff43fcf01fe8c6dd4395",
+  "oid": "c4392f08b4cc0e485384c2a437c6479698376fa3",
+  "size": 0,
+  "path": "reflex"
+ },
+ {
+  "type": "directory",
+  "oid": "96d1d398a5ffa5d2ff8441875cec2ea947065c5c",
+  "size": 0,
+  "path": "reflex/wisp_runtime"
+ },
+ {
+  "type": "directory",
+  "oid": "822ac4a81fbf43be11d3827bd6d1d89b77b222ce",
   "size": 0,
   "path": "runtime"
  },
  {
   "type": "file",
-  "oid": "988f7c89292c1934d42fcefa710853b07a0b2333",
-  "size": 263,
+  "oid": "ffbf503e0568ed4b86369f4ffed3f7b58bf36a27",
+  "size": 305,
   "path": ".gitattributes"
  },
  {
@@ -25,20 +37,20 @@
  },
  {
   "type": "file",
-  "oid": "e5651cf999788122e1a2ebd3e382683264b192b2",
-  "size": 2586,
+  "oid": "d86f1cec9a1fc5fcb0abe28f117897415fdc0c8f",
+  "size": 2996,
   "path": "NOTICE.md"
  },
  {
   "type": "file",
-  "oid": "362930f39eff2016e701cef12142cc67bcb688b3",
-  "size": 11183,
+  "oid": "47e434a90b161762122c6c105fb60876539e5f9d",
+  "size": 12566,
   "path": "README.md"
  },
  {
   "type": "file",
-  "oid": "9a4de760e8707580879f9d55af9d70ff0b8bb7ae",
-  "size": 16400,
+  "oid": "e7c786963998053a02a99d85061b82c67aef82a8",
+  "size": 18609,
   "path": "SHA256SUMS"
  },
  {
@@ -1903,8 +1915,170 @@
  },
  {
   "type": "file",
-  "oid": "72b699045ecf45e669a9e8dacceb00501e1b9841",
-  "size": 37565,
+  "oid": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+  "size": 11343,
+  "path": "reflex/LICENSE"
+ },
+ {
+  "type": "file",
+  "oid": "a6c2d4b770d1fb6128d0f4b6f15f0b7a07766700",
+  "size": 789,
+  "path": "reflex/config.json"
+ },
+ {
+  "type": "file",
+  "oid": "92be2a41bd7cfe0050d2fd035346398dce506207",
+  "size": 262272,
+  "lfs": {
+   "oid": "8b50bf02dc8afb911bf94e053b02db4414f353acf6b18d77e3390dd0802c6b2e",
+   "size": 262272,
+   "pointerSize": 131
+  },
+  "xetHash": "2e3b4139013008e17574e29fbca815653a4b5fccfa0334e75dab5c00cd02c08f",
+  "path": "reflex/d2t.npy"
+ },
+ {
+  "type": "file",
+  "oid": "3ae7a2366f3a7a140ab4d2d41da19217f33548a1",
+  "size": 131200,
+  "lfs": {
+   "oid": "17b6812aa892f9e198532ae526e1340756d37ba0c98b73d4f31fbb7374bdc45a",
+   "size": 131200,
+   "pointerSize": 131
+  },
+  "xetHash": "5b1e5e7df0cbd9e7dabc0cd14e0cd7401d2d66718a6bdb7c75982138bf6da2af",
+  "path": "reflex/d2t_sub_indices.npy"
+ },
+ {
+  "type": "file",
+  "oid": "7de9b61e33cb29da05a0fa89288e0fe50d59bcd7",
+  "size": 3516,
+  "path": "reflex/export_manifest.json"
+ },
+ {
+  "type": "file",
+  "oid": "df3252542c682096421f5b6e7fed9482896789e6",
+  "size": 117,
+  "path": "reflex/generation_config.json"
+ },
+ {
+  "type": "file",
+  "oid": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+  "size": 1671839,
+  "path": "reflex/merges.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e7a78ae57e438c73e0054c1c2a97cda7024d4f70",
+  "size": 1640414349,
+  "lfs": {
+   "oid": "81348d81d9fc134a74efcdebcacba5b1af94c323ed0ac187e06c889926d1f932",
+   "size": 1640414349,
+   "pointerSize": 135
+  },
+  "xetHash": "f6e2960932e239e3a13a8f906525cf815a6ae5c639fed8dd85aaf3c8966553a2",
+  "path": "reflex/model.safetensors"
+ },
+ {
+  "type": "file",
+  "oid": "152ae9ad65ddef85d1d97ae7fd05b7db06150894",
+  "size": 2205,
+  "path": "reflex/mtp_config.json"
+ },
+ {
+  "type": "file",
+  "oid": "d80ca81009d0348bb408aa5181ea6b7c9a05114d",
+  "size": 90756529,
+  "lfs": {
+   "oid": "da02d91bd874aa30ae974c6a6fb1baded294232f4f9efc24ca5c169bf237ef28",
+   "size": 90756529,
+   "pointerSize": 133
+  },
+  "xetHash": "ab4fd345de9cd1b13f1363b3c80d1c0809387beeefbfd25e551c896657af39d1",
+  "path": "reflex/mtp_eagle3.safetensors"
+ },
+ {
+  "type": "file",
+  "oid": "b680996b162377dfdee302329e0a90dd98d7b51e",
+  "size": 192,
+  "path": "reflex/requirements.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8f2c277502e191ac2e848e0189ffc1c4f87ff8c1",
+  "size": 607872,
+  "lfs": {
+   "oid": "142f636b7e88d3626bf060eacb3f1ca8fc3ee6d99fda16c5b6313be285955b9a",
+   "size": 607872,
+   "pointerSize": 131
+  },
+  "xetHash": "fb61f328b43c9ce774d0df182339433014619dddce10be49dd245162b87707be",
+  "path": "reflex/t2d.npy"
+ },
+ {
+  "type": "file",
+  "oid": "443909a61d429dff23010e5bddd28ff530edda00",
+  "size": 7031645,
+  "path": "reflex/tokenizer.json"
+ },
+ {
+  "type": "file",
+  "oid": "a17fc944ddabb147e791b535735dcf175f0281fe",
+  "size": 7308,
+  "path": "reflex/tokenizer_config.json"
+ },
+ {
+  "type": "file",
+  "oid": "4783fe10ac3adce15ac8f358ef5462739852c569",
+  "size": 2776833,
+  "path": "reflex/vocab.json"
+ },
+ {
+  "type": "file",
+  "oid": "159c29e90638aa39f8745564f5a0031a4d00cb99",
+  "size": 172,
+  "path": "reflex/wisp_runtime/__init__.py"
+ },
+ {
+  "type": "file",
+  "oid": "2af9e828871326964ea7fa50e0facc51c92d2210",
+  "size": 213489,
+  "path": "reflex/wisp_runtime/compiled_spec.py"
+ },
+ {
+  "type": "file",
+  "oid": "baf6d94c8740433cb7c5ccae917bb7fad30996f5",
+  "size": 5877,
+  "path": "reflex/wisp_runtime/eagle4_head_v2.py"
+ },
+ {
+  "type": "file",
+  "oid": "10f99a6a7dfcf48ff2bfb38889bcf688ea2c8049",
+  "size": 70347,
+  "path": "reflex/wisp_runtime/fast_mtp_qwen2.py"
+ },
+ {
+  "type": "file",
+  "oid": "fa122e2a79be2df4072135c884f604535228fa70",
+  "size": 11692,
+  "path": "reflex/wisp_runtime/helpers.py"
+ },
+ {
+  "type": "file",
+  "oid": "17fb06a86ff74135ef5955aac37bc94ece132989",
+  "size": 19005,
+  "path": "reflex/wisp_runtime/serve.py"
+ },
+ {
+  "type": "file",
+  "oid": "4a362e160ca789d6ec16ccbdee4696fe4542d7b9",
+  "size": 32669,
+  "path": "reflex/wisp_runtime/spec_policy.py"
+ },
+ {
+  "type": "file",
+  "oid": "b7b0f32ba408fb9e05bb1ada920933848fb6e59d",
+  "size": 41766,
   "path": "release-manifest.json"
  },
  {
@@ -1945,8 +2119,20 @@
  },
  {
   "type": "file",
-  "oid": "6af703547fbf94355a448132cd3874c59d9e53e5",
-  "size": 1319,
+  "oid": "8c2b1ea5a203b95279d4e529bf72cb62379c05b7",
+  "size": 4218,
+  "path": "runtime/paired_serve.py"
+ },
+ {
+  "type": "file",
+  "oid": "9c5efc8216dc85ba997526b950d575dc8dc33d0f",
+  "size": 10789,
+  "path": "runtime/wisp_reflex.py"
+ },
+ {
+  "type": "file",
+  "oid": "5358fff0968a83b9d701afb676bed2c57faa67ac",
+  "size": 1959,
   "path": "serve.sh"
  },
  {
