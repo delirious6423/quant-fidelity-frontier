@@ -1,0 +1,57 @@
+---
+license: other
+license_name: qwen-community-1.0
+license_link: LICENSE
+base_model:
+  - Qwen/Qwen3.8-Flash-Next
+  - turboderp/Qwen3.8-Flash-Next-exl3
+pipeline_tag: image-text-to-text
+tags:
+  - m3tis
+  - rtx-3090
+  - exl3
+---
+
+# Qwen3.8-Flash-Next for M3TiS
+
+Qwen3.8-Flash-Next activates about 6 billion of its 125 billion parameters per token. This M3TiS bundle includes a ready-to-load EXL3 expert pack, so the engine does not need to build one on first launch. [M3TiS engine](https://github.com/CanadaApollo6/M3TiS).
+
+## Model provenance and license
+
+- Base model. [Qwen/Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next).
+- turboderp quantized the model to 2.68 bpw EXL3, including the PLE n-gram table. [EXL3 checkpoint, revision `2.68bpw_h6_ng8`](https://huggingface.co/turboderp/Qwen3.8-Flash-Next-exl3/tree/d660113325e1eba20e760a9063580139bdbdfc22). All weights in this bundle are turboderp's quantized tensors. M3TiS only regroups them: the routed expert trellises move into `experts.m3tis` byte for byte, and every other tensor keeps its original dtype, shape and bytes.
+- The model uses the Qwen Community License 1.0. [License terms](LICENSE).
+
+## What is inside
+
+M3TiS reads the routed expert trellises from the pack. It reads their scales and everything else from the safetensors files. The shards keep the MTP layer, whose experts are not in the pack, and the vision tower. The engine currently runs this model as text only.
+
+| File | Contents |
+| --- | --- |
+| `experts.m3tis` | 36.33 GiB EXL3 routed expert pack (`M3TISPK3`): 48 layers x 512 experts, 2.5 bpw in 40 layers and 3 bpw in 8. |
+| `ngram_embedding.safetensors` | 48.28 GiB PLE n-gram embedding table, unchanged from the EXL3 checkpoint. |
+| `model-00001-of-00002.safetensors`, `model-00002-of-00002.safetensors` | Attention and Gated DeltaNet layers, hyper-connections, shared experts, routers, embeddings, output head, PLE projections, MTP layer, vision weights, and routed expert scales. |
+| `model.safetensors.index.json` | Maps tensor names to weight shards. |
+| `config.json`, `generation_config.json` | Model architecture and upstream generation settings. |
+| `preprocessor_config.json`, `video_preprocessor_config.json` | Upstream image and video preprocessing settings. |
+| `tokenizer.json`, `tokenizer_config.json`, `chat_template.jinja` | Vocabulary, tokenization settings, and chat formatting. |
+| `LICENSE` | Qwen Community License 1.0. |
+
+## Hardware and storage
+
+Use Linux with an NVIDIA RTX 3090 (24 GiB VRAM). The reference workstation has 64 GiB of system RAM. The catalog reserves up to 38 GiB of host RAM for the expert cache. It reads the remaining experts from NVMe. The context limit is 32,768 tokens.
+
+Allow 92 GiB on NVMe for the bundle.
+
+This layout needs an M3TiS build that accepts packs without routed trellises in the shards. Older builds stop with `missing tensor: model.language_model.layers.0.mlp.experts.0.gate_proj.trellis`.
+
+## Quick start
+
+With `metis` installed, download the bundle and start its local API server.
+
+```bash
+metis pull CanadaApollo6/Qwen3.8-Flash-Next-M3TiS-v2
+metis run CanadaApollo6/Qwen3.8-Flash-Next-M3TiS-v2
+```
+
+The server listens on `http://127.0.0.1:8080` by default. In engine releases that list this bundle under `qwen3.8-flash-next`, `metis pull qwen3.8-flash-next` works too. Run `metis` in a terminal to select the downloaded model and chat in Pi.
