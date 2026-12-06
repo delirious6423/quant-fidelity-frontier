@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T10:19:05Z",
+ "at": "2026-12-06T10:19:11Z",
  "rules": {
   "min_quants": 40,
   "max_age_months": 6
@@ -14,14 +14,14 @@
   {
    "model": "Qwen/Qwen3.8-2.4T-A95B",
    "quants": 33,
-   "quants_1k": 3,
+   "quants_1k": 2,
    "released": "2026-08-12",
    "searched_sorts": 1
   },
   {
    "model": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
    "quants": 31,
-   "quants_1k": 6,
+   "quants_1k": 7,
    "released": "2026-09-27",
    "searched_sorts": 1
   },
@@ -48,15 +48,15 @@
   },
   {
    "model": "google/gemma-4-12B",
-   "quants": 57,
-   "quants_1k": 6,
+   "quants": 59,
+   "quants_1k": 8,
    "released": "2026-06-03",
    "searched_sorts": 1
   },
   {
    "model": "google/gemma-4-12B-it",
-   "quants": 423,
-   "quants_1k": 47,
+   "quants": 437,
+   "quants_1k": 63,
    "released": "2026-06-03",
    "searched_sorts": 1
   },
@@ -69,99 +69,120 @@
   },
   {
    "model": "google/gemma-4-31B-it",
-   "quants": 383,
-   "quants_1k": 48,
+   "quants": 395,
+   "quants_1k": 57,
    "released": "2026-04-02",
    "searched_sorts": 1
   },
   {
    "model": "google/gemma-4-E2B-it",
-   "quants": 482,
-   "quants_1k": 42,
+   "quants": 500,
+   "quants_1k": 67,
    "released": "2026-04-02",
    "searched_sorts": 1
   },
   {
    "model": "google/gemma-4-E4B-it",
-   "quants": 477,
-   "quants_1k": 54,
+   "quants": 495,
+   "quants_1k": 80,
    "released": "2026-04-03",
    "searched_sorts": 1
   },
   {
    "model": "meta-models/Muse-Spark-Open-816B-A42B",
-   "quants": 27,
-   "quants_1k": 8,
+   "quants": 29,
+   "quants_1k": 9,
    "released": "2026-10-15",
    "searched_sorts": 1
   },
   {
    "model": "moonshotai/Kimi-K3",
    "quants": 59,
-   "quants_1k": 8,
+   "quants_1k": 9,
    "released": "2026-07-27",
    "searched_sorts": 1
   },
   {
    "model": "moonshotai/Kimi-K3.1-Pro",
-   "quants": 28,
-   "quants_1k": 12,
+   "quants": 33,
+   "quants_1k": 13,
    "released": "2026-11-05",
    "searched_sorts": 1
   },
   {
    "model": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
    "quants": 17,
-   "quants_1k": 4,
+   "quants_1k": 5,
    "released": "2026-06-04",
    "searched_sorts": 1
   },
   {
    "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-BF16",
-   "quants": 45,
-   "quants_1k": 11,
+   "quants": 46,
+   "quants_1k": 13,
    "released": "2026-10-15",
    "searched_sorts": 1
   },
   {
-   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-   "quants": 1,
-   "quants_1k": 0,
-   "released": "2026-11-21",
-   "searched_sorts": 1
-  },
-  {
-   "model": "openbmb/MiniCPM5-1B",
-   "quants": 108,
-   "quants_1k": 6,
-   "released": "2026-05-25",
-   "searched_sorts": 1
-  },
-  {
-   "model": "openbmb/MiniCPM5-2B",
-   "quants": 145,
-   "quants_1k": 20,
-   "released": "2026-09-07",
-   "searched_sorts": 1
-  },
-  {
-   "model": "openbmb/MiniCPM5-2B-Midtrain",
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
    "quants": 0,
    "quants_1k": 0,
    "released": null,
    "searched_sorts": 1
   },
   {
-   "model": "openbmb/MiniCPM5-2B-SFT",
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "quants": 3,
+   "quants_1k": 3,
+   "released": "2026-12-04",
+   "searched_sorts": 1
+  },
+  {
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
    "quants": 1,
+   "quants_1k": 1,
+   "released": "2026-11-21",
+   "searched_sorts": 1
+  },
+  {
+   "model": "openbmb/MiniCPM5-15B-A2.5B",
+   "quants": 37,
+   "quants_1k": 11,
+   "released": "2026-12-03",
+   "searched_sorts": 1
+  },
+  {
+   "model": "openbmb/MiniCPM5-15B-A2.5B-Midtrain",
+   "quants": 0,
    "quants_1k": 0,
-   "released": "2026-11-07",
+   "released": null,
+   "searched_sorts": 1
+  },
+  {
+   "model": "openbmb/MiniCPM5-15B-A2.5B-SFT",
+   "quants": 0,
+   "quants_1k": 0,
+   "released": null,
+   "searched_sorts": 1
+  },
+  {
+   "model": "openbmb/MiniCPM5-1B",
+   "quants": 108,
+   "quants_1k": 9,
+   "released": "2026-05-25",
+   "searched_sorts": 1
+  },
+  {
+   "model": "openbmb/MiniCPM5-2B",
+   "quants": 148,
+   "quants_1k": 26,
+   "released": "2026-09-07",
    "searched_sorts": 1
   },
   {
    "model": "ornith-ai/Ornith-1.5-122B",
    "quants": 60,
-   "quants_1k": 12,
+   "quants_1k": 17,
    "released": "2026-10-20",
    "searched_sorts": 1
   },
@@ -174,8 +195,8 @@
   },
   {
    "model": "ornith-ai/Ornith-1.5-397B",
-   "quants": 15,
-   "quants_1k": 2,
+   "quants": 16,
+   "quants_1k": 3,
    "released": "2026-08-20",
    "searched_sorts": 1
   },
@@ -188,8 +209,8 @@
   },
   {
    "model": "ornith-ai/Ornith-1.5-9B",
-   "quants": 119,
-   "quants_1k": 15,
+   "quants": 133,
+   "quants_1k": 22,
    "released": "2026-08-19",
    "searched_sorts": 1
   },
@@ -203,14 +224,14 @@
   {
    "model": "zai-org/GLM-5.3-BF16",
    "quants": 35,
-   "quants_1k": 3,
+   "quants_1k": 4,
    "released": "2026-08-28",
    "searched_sorts": 1
   },
   {
    "model": "zai-org/GLM-5.3-Flash-BF16",
-   "quants": 41,
-   "quants_1k": 5,
+   "quants": 43,
+   "quants_1k": 7,
    "released": "2026-08-26",
    "searched_sorts": 1
   }
@@ -220,7 +241,7 @@
   {
    "model": "Qwen/Qwen3.8-2.4T-A95B",
    "quants": 33,
-   "quants_1k": 3,
+   "quants_1k": 2,
    "released": "2026-08-12",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos (already queued; left in place)"
@@ -228,7 +249,7 @@
   {
    "model": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
    "quants": 31,
-   "quants_1k": 6,
+   "quants_1k": 7,
    "released": "2026-09-27",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos"
@@ -250,6 +271,22 @@
    "reason": "fewer than 40 quant repos"
   },
   {
+   "model": "google/gemma-4-12B",
+   "quants": 59,
+   "quants_1k": 8,
+   "released": "2026-06-03",
+   "searched_sorts": 1,
+   "reason": "released more than 6 months ago (already queued; left in place)"
+  },
+  {
+   "model": "google/gemma-4-12B-it",
+   "quants": 437,
+   "quants_1k": 63,
+   "released": "2026-06-03",
+   "searched_sorts": 1,
+   "reason": "released more than 6 months ago (already queued; left in place)"
+  },
+  {
    "model": "google/gemma-4-12B-it-assistant",
    "quants": 15,
    "quants_1k": 2,
@@ -259,40 +296,40 @@
   },
   {
    "model": "google/gemma-4-31B-it",
-   "quants": 383,
-   "quants_1k": 48,
+   "quants": 395,
+   "quants_1k": 57,
    "released": "2026-04-02",
    "searched_sorts": 1,
    "reason": "released more than 6 months ago (already queued; left in place)"
   },
   {
    "model": "google/gemma-4-E2B-it",
-   "quants": 482,
-   "quants_1k": 42,
+   "quants": 500,
+   "quants_1k": 67,
    "released": "2026-04-02",
    "searched_sorts": 1,
    "reason": "released more than 6 months ago (already queued; left in place)"
   },
   {
    "model": "google/gemma-4-E4B-it",
-   "quants": 477,
-   "quants_1k": 54,
+   "quants": 495,
+   "quants_1k": 80,
    "released": "2026-04-03",
    "searched_sorts": 1,
    "reason": "released more than 6 months ago (already queued; left in place)"
   },
   {
    "model": "meta-models/Muse-Spark-Open-816B-A42B",
-   "quants": 27,
-   "quants_1k": 8,
+   "quants": 29,
+   "quants_1k": 9,
    "released": "2026-10-15",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos (already queued; left in place)"
   },
   {
    "model": "moonshotai/Kimi-K3.1-Pro",
-   "quants": 28,
-   "quants_1k": 12,
+   "quants": 33,
+   "quants_1k": 13,
    "released": "2026-11-05",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos"
@@ -300,29 +337,13 @@
   {
    "model": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
    "quants": 17,
-   "quants_1k": 4,
+   "quants_1k": 5,
    "released": "2026-06-04",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos (already queued; left in place)"
   },
   {
-   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
-   "quants": 1,
-   "quants_1k": 0,
-   "released": "2026-11-21",
-   "searched_sorts": 1,
-   "reason": "fewer than 40 quant repos"
-  },
-  {
-   "model": "openbmb/MiniCPM5-1B",
-   "quants": 108,
-   "quants_1k": 6,
-   "released": "2026-05-25",
-   "searched_sorts": 1,
-   "reason": "released more than 6 months ago (already queued; left in place)"
-  },
-  {
-   "model": "openbmb/MiniCPM5-2B-Midtrain",
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
    "quants": 0,
    "quants_1k": 0,
    "released": null,
@@ -330,12 +351,52 @@
    "reason": "fewer than 40 quant repos"
   },
   {
-   "model": "openbmb/MiniCPM5-2B-SFT",
-   "quants": 1,
-   "quants_1k": 0,
-   "released": "2026-11-07",
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+   "quants": 3,
+   "quants_1k": 3,
+   "released": "2026-12-04",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos"
+  },
+  {
+   "model": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+   "quants": 1,
+   "quants_1k": 1,
+   "released": "2026-11-21",
+   "searched_sorts": 1,
+   "reason": "fewer than 40 quant repos"
+  },
+  {
+   "model": "openbmb/MiniCPM5-15B-A2.5B",
+   "quants": 37,
+   "quants_1k": 11,
+   "released": "2026-12-03",
+   "searched_sorts": 1,
+   "reason": "fewer than 40 quant repos"
+  },
+  {
+   "model": "openbmb/MiniCPM5-15B-A2.5B-Midtrain",
+   "quants": 0,
+   "quants_1k": 0,
+   "released": null,
+   "searched_sorts": 1,
+   "reason": "fewer than 40 quant repos"
+  },
+  {
+   "model": "openbmb/MiniCPM5-15B-A2.5B-SFT",
+   "quants": 0,
+   "quants_1k": 0,
+   "released": null,
+   "searched_sorts": 1,
+   "reason": "fewer than 40 quant repos"
+  },
+  {
+   "model": "openbmb/MiniCPM5-1B",
+   "quants": 108,
+   "quants_1k": 9,
+   "released": "2026-05-25",
+   "searched_sorts": 1,
+   "reason": "released more than 6 months ago (already queued; left in place)"
   },
   {
    "model": "ornith-ai/Ornith-1.5-35B-A3B-DFlash",
@@ -347,8 +408,8 @@
   },
   {
    "model": "ornith-ai/Ornith-1.5-397B",
-   "quants": 15,
-   "quants_1k": 2,
+   "quants": 16,
+   "quants_1k": 3,
    "released": "2026-08-20",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos"
@@ -372,7 +433,7 @@
   {
    "model": "zai-org/GLM-5.3-BF16",
    "quants": 35,
-   "quants_1k": 3,
+   "quants_1k": 4,
    "released": "2026-08-28",
    "searched_sorts": 1,
    "reason": "fewer than 40 quant repos"
@@ -380,188 +441,203 @@
  ],
  "possible_new_families": [
   {
+   "model": "Qwen/Qwen4-35B-A3B",
+   "likes": 5445,
+   "updated_at": "2026-12-04T04:11:15.000Z"
+  },
+  {
    "model": "Qwen/Qwen-Image-2.1-Turbo",
-   "likes": 1169,
+   "likes": 1107,
    "updated_at": "2026-10-12T09:45:49.000Z"
   },
   {
    "model": "Qwen/Qwen-Image-2.1-PE-I2I",
-   "likes": 76,
+   "likes": 73,
    "updated_at": "2026-09-20T11:59:48.000Z"
   },
   {
    "model": "Qwen/Qwen-Image-2.1-PE-T2I",
-   "likes": 79,
+   "likes": 73,
    "updated_at": "2026-09-20T11:59:46.000Z"
   },
   {
    "model": "Qwen/Qwen-Image-2.1",
-   "likes": 3770,
+   "likes": 3732,
    "updated_at": "2026-09-30T02:14:09.000Z"
   },
   {
    "model": "Qwen/Qwen-Drive-1.0-4B",
-   "likes": 261,
+   "likes": 241,
    "updated_at": "2026-09-02T06:31:52.000Z"
   },
   {
-   "model": "Qwen/Qwen3-ForcedAligner-0.6B-hf",
-   "likes": 52,
-   "updated_at": "2026-06-26T08:42:38.000Z"
-  },
-  {
    "model": "Qwen/Qwen3-ASR-0.6B-hf",
-   "likes": 100,
+   "likes": 92,
    "updated_at": "2026-07-22T11:58:47.000Z"
   },
   {
    "model": "Qwen/Qwen3-ASR-1.7B-hf",
-   "likes": 176,
+   "likes": 172,
    "updated_at": "2026-07-22T11:58:31.000Z"
   },
   {
    "model": "Qwen/Qwen-AgentWorld-35B-A3B",
-   "likes": 753,
+   "likes": 749,
    "updated_at": "2026-06-25T07:24:16.000Z"
   },
   {
    "model": "Qwen/Qwen-Image-Bench",
-   "likes": 117,
+   "likes": 109,
    "updated_at": "2026-05-28T08:07:27.000Z"
   },
   {
    "model": "Qwen/Qwen3.6-27B",
-   "likes": 2366,
+   "likes": 2343,
    "updated_at": "2026-11-20T06:46:39.000Z"
   },
   {
    "model": "Qwen/Qwen3.6-35B-A3B",
-   "likes": 3196,
+   "likes": 3229,
    "updated_at": "2026-11-07T04:41:52.000Z"
   },
   {
+   "model": "google/medgemma-2-26B-A4B-it",
+   "likes": 389,
+   "updated_at": "2026-12-03T17:49:43.000Z"
+  },
+  {
+   "model": "google/medgemma-2-E4B-it",
+   "likes": 276,
+   "updated_at": "2026-12-03T17:29:36.000Z"
+  },
+  {
+   "model": "google/cellgemma-e4b",
+   "likes": 603,
+   "updated_at": "2026-12-01T13:21:17.000Z"
+  },
+  {
    "model": "google/embeddinggemma-2",
-   "likes": 3523,
+   "likes": 3294,
    "updated_at": "2026-10-28T07:19:46.000Z"
   },
   {
    "model": "google/timesfm-3.0-pytorch",
-   "likes": 1047,
+   "likes": 999,
    "updated_at": "2026-11-27T07:27:25.000Z"
   },
   {
    "model": "google/tabfm-1.0.0-pytorch",
-   "likes": 510,
+   "likes": 502,
    "updated_at": "2026-07-04T06:08:26.000Z"
   },
   {
    "model": "google/diffusiongemma-26B-A4B-it",
-   "likes": 1353,
+   "likes": 1348,
    "updated_at": "2026-11-16T10:03:36.000Z"
   },
   {
    "model": "google/magenta-realtime-2",
-   "likes": 273,
+   "likes": 265,
    "updated_at": "2026-06-04T22:29:40.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-   "likes": 972,
+   "likes": 903,
    "updated_at": "2026-09-01T09:22:10.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
-   "likes": 927,
+   "likes": 878,
    "updated_at": "2026-08-13T16:28:28.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V4-Pro",
-   "likes": 5747,
+   "likes": 5636,
    "updated_at": "2026-06-22T12:12:50.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V4-Flash",
-   "likes": 2435,
+   "likes": 2349,
    "updated_at": "2026-06-22T12:12:13.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-OCR-2",
-   "likes": 1163,
+   "likes": 1136,
    "updated_at": "2026-02-03T00:33:19.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V3.2",
-   "likes": 1622,
+   "likes": 1522,
    "updated_at": "2025-12-01T11:04:59.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V3.2-Speciale",
-   "likes": 748,
+   "likes": 731,
    "updated_at": "2025-12-01T11:06:03.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-Math-V2",
-   "likes": 723,
+   "likes": 711,
    "updated_at": "2025-11-27T10:35:52.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-OCR",
-   "likes": 3470,
+   "likes": 3350,
    "updated_at": "2025-11-04T02:36:12.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V3.2-Exp",
-   "likes": 1025,
+   "likes": 1004,
    "updated_at": "2025-11-18T02:39:54.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V3.1-Terminus",
-   "likes": 385,
+   "likes": 369,
    "updated_at": "2025-09-29T01:52:07.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V3.1",
-   "likes": 868,
+   "likes": 835,
    "updated_at": "2025-09-05T11:30:15.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
-   "likes": 1131,
+   "likes": 1104,
    "updated_at": "2025-05-29T13:13:34.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-R1-0528",
-   "likes": 2503,
+   "likes": 2458,
    "updated_at": "2025-05-29T11:37:44.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-Prover-V2-7B",
-   "likes": 166,
+   "likes": 150,
    "updated_at": "2025-04-30T14:50:36.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-Prover-V2-671B",
-   "likes": 850,
+   "likes": 832,
    "updated_at": "2025-04-30T15:57:41.000Z"
   },
   {
    "model": "deepseek-ai/DeepSeek-V3-0324",
-   "likes": 3227,
+   "likes": 3144,
    "updated_at": "2025-03-27T04:01:53.000Z"
   },
   {
    "model": "deepseek-ai/Janus-Pro-1B",
-   "likes": 508,
+   "likes": 491,
    "updated_at": "2025-02-01T08:00:32.000Z"
   },
   {
    "model": "deepseek-ai/Janus-Pro-7B",
-   "likes": 3731,
+   "likes": 3626,
    "updated_at": "2025-02-01T08:00:16.000Z"
   },
   {
    "model": "zai-org/GLM-5.2",
-   "likes": 5222,
+   "likes": 5107,
    "updated_at": "2026-09-01T11:36:01.000Z"
   },
   {
@@ -571,32 +647,32 @@
   },
   {
    "model": "zai-org/GLM-5.1",
-   "likes": 1853,
+   "likes": 1839,
    "updated_at": "2026-05-13T08:10:58.000Z"
   },
   {
    "model": "zai-org/GLM-5",
-   "likes": 2145,
+   "likes": 2010,
    "updated_at": "2026-08-11T07:36:34.000Z"
   },
   {
    "model": "zai-org/GLM-OCR",
-   "likes": 2253,
+   "likes": 2227,
    "updated_at": "2026-09-11T11:59:14.000Z"
   },
   {
    "model": "zai-org/GLM-4.7-Flash",
-   "likes": 1920,
+   "likes": 1862,
    "updated_at": "2026-01-29T08:06:19.000Z"
   },
   {
    "model": "zai-org/GLM-Image",
-   "likes": 1133,
+   "likes": 1098,
    "updated_at": "2026-01-15T09:55:29.000Z"
   },
   {
    "model": "zai-org/GLM-4.7",
-   "likes": 2074,
+   "likes": 1951,
    "updated_at": "2026-01-29T08:05:58.000Z"
   },
   {
@@ -606,7 +682,7 @@
   },
   {
    "model": "zai-org/GLM-TTS",
-   "likes": 353,
+   "likes": 354,
    "updated_at": "2026-01-12T17:15:47.000Z"
   },
   {
@@ -616,7 +692,7 @@
   },
   {
    "model": "zai-org/AutoGLM-Phone-9B-Multilingual",
-   "likes": 243,
+   "likes": 244,
    "updated_at": "2026-01-07T10:14:13.000Z"
   },
   {
@@ -646,72 +722,72 @@
   },
   {
    "model": "zai-org/GLM-4.6",
-   "likes": 1246,
+   "likes": 1234,
    "updated_at": "2025-09-30T10:17:45.000Z"
   },
   {
    "model": "zai-org/GLM-4.5V",
-   "likes": 728,
+   "likes": 727,
    "updated_at": "2025-10-25T13:20:10.000Z"
   },
   {
    "model": "zai-org/GLM-4.5-Air",
-   "likes": 650,
+   "likes": 647,
    "updated_at": "2025-08-11T13:25:37.000Z"
   },
   {
    "model": "zai-org/GLM-4.5",
-   "likes": 1439,
+   "likes": 1409,
    "updated_at": "2025-08-11T13:27:03.000Z"
   },
   {
    "model": "moonshotai/Kimi-K2.7-Code",
-   "likes": 1434,
+   "likes": 1417,
    "updated_at": "2026-06-15T07:49:29.000Z"
   },
   {
    "model": "moonshotai/Kimi-K2.6",
-   "likes": 1649,
+   "likes": 1631,
    "updated_at": "2026-05-19T09:01:54.000Z"
   },
   {
    "model": "moonshotai/Kimi-K2.5",
-   "likes": 2903,
+   "likes": 2571,
    "updated_at": "2026-11-20T02:36:04.000Z"
   },
   {
    "model": "moonshotai/Kimi-K2-Thinking",
-   "likes": 1736,
+   "likes": 1717,
    "updated_at": "2026-01-30T04:49:39.000Z"
   },
   {
    "model": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
-   "likes": 619,
+   "likes": 618,
    "updated_at": "2025-12-16T14:50:08.000Z"
   },
   {
    "model": "moonshotai/Kimi-K2-Instruct-0905",
-   "likes": 790,
+   "likes": 778,
    "updated_at": "2026-01-30T04:50:25.000Z"
   },
   {
    "model": "moonshotai/Kimi-K2-Instruct",
-   "likes": 3009,
+   "likes": 2370,
    "updated_at": "2026-04-23T02:08:36.000Z"
   },
   {
    "model": "moonshotai/Kimi-VL-A3B-Thinking-2506",
-   "likes": 391,
+   "likes": 393,
    "updated_at": "2026-01-30T04:53:11.000Z"
   },
   {
    "model": "moonshotai/Kimi-Dev-72B",
-   "likes": 394,
+   "likes": 393,
    "updated_at": "2025-06-17T06:27:40.000Z"
   },
   {
    "model": "moonshotai/Kimi-Audio-7B",
-   "likes": 99,
+   "likes": 100,
    "updated_at": "2025-05-29T03:01:50.000Z"
   },
   {
@@ -731,7 +807,7 @@
   },
   {
    "model": "moonshotai/Kimi-VL-A3B-Instruct",
-   "likes": 287,
+   "likes": 288,
    "updated_at": "2026-01-30T04:51:04.000Z"
   },
   {
@@ -741,7 +817,7 @@
   },
   {
    "model": "moonshotai/Moonlight-16B-A3B",
-   "likes": 120,
+   "likes": 121,
    "updated_at": "2026-01-30T04:51:48.000Z"
   },
   {
@@ -751,23 +827,13 @@
   },
   {
    "model": "meta-models/Muse-Glimmer-30B",
-   "likes": 2180,
+   "likes": 2145,
    "updated_at": "2026-11-18T23:58:48.000Z"
   },
   {
    "model": "nvidia/MotionBricks",
-   "likes": 141,
+   "likes": 139,
    "updated_at": "2026-10-23T18:49:31.000Z"
-  },
-  {
-   "model": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
-   "likes": 290,
-   "updated_at": "2026-11-13T17:31:29.000Z"
-  },
-  {
-   "model": "nvidia/Nemotron-3.5-Rerank-8B-BF16",
-   "likes": 55,
-   "updated_at": "2026-11-26T16:42:16.000Z"
   },
   {
    "model": "ornith-ai/Ornith-1.0-397B",
@@ -776,37 +842,37 @@
   },
   {
    "model": "ornith-ai/Ornith-1.0-9B",
-   "likes": 571,
+   "likes": 563,
    "updated_at": "2026-06-25T14:08:32.000Z"
   },
   {
    "model": "ornith-ai/Ornith-1.0-35B",
-   "likes": 523,
+   "likes": 506,
    "updated_at": "2026-06-25T14:30:28.000Z"
   },
   {
    "model": "LiquidAI/d1-Omni-2B",
-   "likes": 140,
-   "updated_at": "2026-11-14T08:49:46.000Z"
+   "likes": 149,
+   "updated_at": "2026-12-02T22:35:40.000Z"
   },
   {
    "model": "LiquidAI/d1-2B",
-   "likes": 370,
-   "updated_at": "2026-11-14T08:49:46.000Z"
+   "likes": 338,
+   "updated_at": "2026-12-02T22:32:27.000Z"
   },
   {
    "model": "LiquidAI/LFM3-1.7B",
-   "likes": 2006,
-   "updated_at": "2026-11-09T17:57:55.000Z"
+   "likes": 1398,
+   "updated_at": "2026-12-02T22:33:24.000Z"
   },
   {
    "model": "XiaomiMiMo/MiMo-V2.5",
-   "likes": 435,
+   "likes": 434,
    "updated_at": "2026-11-27T12:01:08.000Z"
   },
   {
    "model": "XiaomiMiMo/MiMo-V2.5-Pro",
-   "likes": 773,
+   "likes": 771,
    "updated_at": "2026-11-27T12:01:02.000Z"
   },
   {
@@ -816,7 +882,7 @@
   },
   {
    "model": "XiaomiMiMo/MiMo-V2-Flash",
-   "likes": 757,
+   "likes": 744,
    "updated_at": "2026-11-27T12:00:27.000Z"
   },
   {
@@ -826,7 +892,7 @@
   },
   {
    "model": "XiaomiMiMo/MiMo-Audio-7B-Instruct",
-   "likes": 173,
+   "likes": 174,
    "updated_at": "2026-11-27T12:00:13.000Z"
   },
   {
@@ -841,7 +907,7 @@
   },
   {
    "model": "XiaomiMiMo/MiMo-VL-7B-SFT",
-   "likes": 59,
+   "likes": 60,
    "updated_at": "2026-11-27T12:02:07.000Z"
   },
   {
@@ -851,197 +917,187 @@
   },
   {
    "model": "XiaomiMiMo/MiMo-7B-RL",
-   "likes": 281,
+   "likes": 282,
    "updated_at": "2026-11-27T12:00:01.000Z"
   },
   {
    "model": "openbmb/MiniCPM-OCR-Jev",
-   "likes": 106,
+   "likes": 104,
    "updated_at": "2026-11-02T04:13:10.000Z"
   },
   {
    "model": "openbmb/MiniCPM-OCR-1.0",
-   "likes": 450,
+   "likes": 254,
    "updated_at": "2026-11-08T17:07:22.000Z"
   },
   {
    "model": "openbmb/MiniCPM-V-4.7-35B-A3B",
-   "likes": 1130,
+   "likes": 651,
    "updated_at": "2026-11-03T06:16:58.000Z"
   },
   {
    "model": "openbmb/MiniCPM-V-4.7-1B",
-   "likes": 422,
+   "likes": 237,
    "updated_at": "2026-10-30T08:56:31.000Z"
   },
   {
-   "model": "openbmb/MiniCPM-RobotTrack",
-   "likes": 142,
-   "updated_at": "2026-07-19T07:53:43.000Z"
-  },
-  {
-   "model": "openbmb/MiniCPM-RobotManip",
-   "likes": 191,
-   "updated_at": "2026-07-22T04:16:28.000Z"
+   "model": "mistralai/Mistral-Multimodal-Embed-1B",
+   "likes": 710,
+   "updated_at": "2026-12-01T16:42:58.000Z"
   },
   {
    "model": "mistralai/Timestral-28M",
-   "likes": 57,
+   "likes": 55,
    "updated_at": "2026-10-19T19:19:07.000Z"
   },
   {
    "model": "mistralai/Timestral-5M",
-   "likes": 97,
+   "likes": 93,
    "updated_at": "2026-10-15T15:35:21.000Z"
   },
   {
    "model": "mistralai/Timestral-209M",
-   "likes": 515,
+   "likes": 488,
    "updated_at": "2026-10-15T15:33:49.000Z"
   },
   {
    "model": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
-   "likes": 56,
-   "updated_at": "2026-10-12T10:28:56.000Z"
+   "likes": 57,
+   "updated_at": "2026-12-01T09:33:07.000Z"
   },
   {
    "model": "mistralai/Mistral-Large-4-1T-A52B",
-   "likes": 1691,
+   "likes": 1677,
    "updated_at": "2026-11-24T08:49:52.000Z"
   },
   {
    "model": "mistralai/Shieldstral-1.0-3B",
-   "likes": 323,
+   "likes": 297,
    "updated_at": "2026-11-24T08:11:27.000Z"
   },
   {
    "model": "mistralai/Leanstral-1.5-119B-A6B",
-   "likes": 236,
+   "likes": 228,
    "updated_at": "2026-11-24T10:23:48.000Z"
   },
   {
    "model": "mistralai/Mistral-Medium-3.5-128B",
-   "likes": 498,
+   "likes": 483,
    "updated_at": "2026-11-24T08:50:01.000Z"
   },
   {
    "model": "mistralai/Leanstral-2603",
-   "likes": 182,
+   "likes": 172,
    "updated_at": "2026-11-24T10:23:58.000Z"
   },
   {
    "model": "mistralai/Mistral-Small-4-119B-2603",
-   "likes": 491,
+   "likes": 487,
    "updated_at": "2026-11-24T08:50:09.000Z"
   },
   {
    "model": "mistralai/Voxtral-Mini-4B-Realtime-2602",
-   "likes": 1068,
+   "likes": 1043,
    "updated_at": "2026-03-11T15:04:02.000Z"
   },
   {
    "model": "mistralai/Mistral-Large-3-675B-Instruct-2512",
-   "likes": 260,
+   "likes": 253,
    "updated_at": "2026-11-24T08:10:12.000Z"
   },
   {
    "model": "mistralai/Devstral-2-123B-Instruct-2512",
-   "likes": 359,
+   "likes": 345,
    "updated_at": "2026-11-24T08:48:20.000Z"
   },
   {
    "model": "mistralai/Devstral-Small-2-24B-Instruct-2512",
-   "likes": 717,
+   "likes": 691,
    "updated_at": "2026-11-24T08:48:30.000Z"
   },
   {
    "model": "mistralai/Voxtral-4B-TTS-2603",
-   "likes": 965,
+   "likes": 956,
    "updated_at": "2026-03-31T13:43:59.000Z"
   },
   {
    "model": "mistralai/Ministral-3-3B-Instruct-2512",
-   "likes": 318,
+   "likes": 305,
    "updated_at": "2026-11-24T08:48:36.000Z"
   },
   {
    "model": "mistralai/Ministral-3-8B-Instruct-2512",
-   "likes": 246,
+   "likes": 228,
    "updated_at": "2026-11-24T08:49:00.000Z"
   },
   {
    "model": "mistralai/Ministral-3-14B-Instruct-2512",
-   "likes": 360,
+   "likes": 352,
    "updated_at": "2026-11-24T08:49:19.000Z"
   },
   {
    "model": "mistralai/Ministral-3-14B-Reasoning-2512",
-   "likes": 175,
+   "likes": 163,
    "updated_at": "2026-11-24T08:49:32.000Z"
   },
   {
-   "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
-   "likes": 52,
-   "updated_at": "2026-11-24T10:22:55.000Z"
-  },
-  {
    "model": "mistralai/Ministral-3-8B-Reasoning-2512",
-   "likes": 121,
+   "likes": 113,
    "updated_at": "2026-11-24T08:49:11.000Z"
   },
   {
    "model": "microsoft/Aion-1.0-Instruct-2.3B",
-   "likes": 409,
-   "updated_at": "2026-11-18T22:31:44.000Z"
+   "likes": 172,
+   "updated_at": "2026-12-03T15:14:54.000Z"
   },
   {
    "model": "microsoft/Mage-VL-Cowork",
-   "likes": 236,
+   "likes": 223,
    "updated_at": "2026-10-30T12:14:43.000Z"
   },
   {
    "model": "microsoft/AesCode-32B",
-   "likes": 60,
+   "likes": 56,
    "updated_at": "2026-10-14T19:28:36.000Z"
   },
   {
    "model": "microsoft/AesCode-8B",
-   "likes": 81,
+   "likes": 76,
    "updated_at": "2026-10-14T19:28:35.000Z"
   },
   {
    "model": "microsoft/FrogNano-4B-2609",
-   "likes": 193,
+   "likes": 188,
    "updated_at": "2026-11-12T15:01:56.000Z"
   },
   {
    "model": "microsoft/VibeVoice-ASR-Streaming-1.5B",
-   "likes": 71,
+   "likes": 65,
    "updated_at": "2026-09-03T05:35:41.000Z"
   },
   {
    "model": "microsoft/VibeVoice-ASR-Streaming-7B",
-   "likes": 272,
+   "likes": 234,
    "updated_at": "2026-09-03T05:35:33.000Z"
   },
   {
    "model": "microsoft/Mage-VL",
-   "likes": 457,
+   "likes": 411,
    "updated_at": "2026-08-10T09:23:16.000Z"
   },
   {
    "model": "microsoft/VibeVoice-ASR-BitNet",
-   "likes": 218,
+   "likes": 214,
    "updated_at": "2026-07-24T06:03:32.000Z"
   },
   {
    "model": "microsoft/Fara1.5-27B",
-   "likes": 301,
+   "likes": 284,
    "updated_at": "2026-07-27T16:07:09.000Z"
   },
   {
    "model": "microsoft/Fara1.5-4B",
-   "likes": 64,
+   "likes": 59,
    "updated_at": "2026-07-27T15:40:01.000Z"
   },
   {
@@ -1050,159 +1106,179 @@
    "updated_at": "2026-07-15T05:57:37.000Z"
   },
   {
-   "model": "microsoft/Fara1.5-9B",
-   "likes": 67,
-   "updated_at": "2026-07-27T15:40:03.000Z"
+   "model": "ibm-granite/granite-docling-v2-2b",
+   "likes": 588,
+   "updated_at": "2026-12-04T15:18:36.000Z"
+  },
+  {
+   "model": "ibm-granite/granite-embedding-748m-vision-r2",
+   "likes": 79,
+   "updated_at": "2026-12-01T01:16:57.000Z"
   },
   {
    "model": "ibm-granite/granite-switch-4.1-8b",
-   "likes": 55,
+   "likes": 59,
    "updated_at": "2026-10-28T20:44:15.000Z"
   },
   {
+   "model": "ibm-granite/granite-vision-5.0-4b",
+   "likes": 88,
+   "updated_at": "2026-11-29T08:46:51.000Z"
+  },
+  {
    "model": "ibm-granite/granite-speech-5.0-2b",
-   "likes": 86,
+   "likes": 89,
    "updated_at": "2026-11-25T18:46:39.000Z"
   },
   {
    "model": "ibm-granite/granite-4.2-30b",
-   "likes": 154,
+   "likes": 156,
    "updated_at": "2026-09-04T21:08:46.000Z"
   },
   {
-   "model": "ibm-granite/granite-4.2-8b",
-   "likes": 132,
-   "updated_at": "2026-10-20T23:00:24.000Z"
+   "model": "allenai/Molmo3-8B",
+   "likes": 80,
+   "updated_at": "2026-12-03T17:42:56.000Z"
   },
   {
-   "model": "ibm-granite/granite-4.2-3b",
-   "likes": 142,
-   "updated_at": "2026-10-20T20:44:28.000Z"
+   "model": "allenai/DR-Tulu2-4B",
+   "likes": 83,
+   "updated_at": "2026-12-01T09:02:00.000Z"
   },
   {
-   "model": "ibm-granite/granite-speech-5.0-470m-turboctc",
-   "likes": 126,
-   "updated_at": "2026-11-25T20:25:01.000Z"
+   "model": "allenai/Molmo3-4B",
+   "likes": 80,
+   "updated_at": "2026-12-03T17:42:52.000Z"
   },
   {
    "model": "openai/privacy-filter",
-   "likes": 1854,
+   "likes": 1838,
    "updated_at": "2026-04-22T16:50:17.000Z"
   },
   {
    "model": "openai/circuit-sparsity",
-   "likes": 221,
+   "likes": 209,
    "updated_at": "2025-12-12T07:36:26.000Z"
   },
   {
    "model": "openai/gpt-oss-safeguard-20b",
-   "likes": 295,
+   "likes": 284,
    "updated_at": "2026-01-14T18:38:05.000Z"
   },
   {
    "model": "openai/gpt-oss-safeguard-120b",
-   "likes": 129,
+   "likes": 119,
    "updated_at": "2025-10-29T11:13:59.000Z"
   },
   {
    "model": "openai/gpt-oss-20b",
-   "likes": 5367,
+   "likes": 5282,
    "updated_at": "2025-08-26T17:25:47.000Z"
   },
   {
    "model": "openai/gpt-oss-120b",
-   "likes": 5578,
+   "likes": 5464,
    "updated_at": "2025-08-26T17:25:03.000Z"
   },
   {
    "model": "openai/whisper-large-v3-turbo",
-   "likes": 3585,
+   "likes": 3503,
    "updated_at": "2024-10-04T14:51:11.000Z"
   },
   {
    "model": "openai/consistency-decoder",
-   "likes": 64,
+   "likes": 54,
    "updated_at": "2023-11-09T13:51:12.000Z"
   },
   {
    "model": "openai/whisper-large-v3",
-   "likes": 6865,
+   "likes": 6521,
    "updated_at": "2024-08-12T10:20:10.000Z"
   },
   {
    "model": "openai/shap-e-img2img",
-   "likes": 67,
+   "likes": 60,
    "updated_at": "2023-07-20T16:02:43.000Z"
   },
   {
    "model": "openai/shap-e",
-   "likes": 302,
+   "likes": 290,
    "updated_at": "2023-12-11T22:51:57.000Z"
   },
   {
    "model": "openai/whisper-large-v2",
-   "likes": 1830,
+   "likes": 1817,
    "updated_at": "2024-02-29T10:57:50.000Z"
   },
   {
    "model": "openai/whisper-medium.en",
-   "likes": 70,
+   "likes": 61,
    "updated_at": "2024-01-22T17:55:36.000Z"
   },
   {
    "model": "openai/whisper-small.en",
-   "likes": 79,
+   "likes": 61,
    "updated_at": "2024-01-22T17:55:26.000Z"
   },
   {
    "model": "openai/whisper-large",
-   "likes": 569,
+   "likes": 555,
    "updated_at": "2024-02-29T10:57:46.000Z"
   },
   {
    "model": "openai/whisper-medium",
-   "likes": 321,
+   "likes": 310,
    "updated_at": "2024-02-29T10:57:42.000Z"
   },
   {
    "model": "openai/whisper-small",
-   "likes": 665,
+   "likes": 641,
    "updated_at": "2024-02-29T10:57:38.000Z"
   },
   {
    "model": "openai/clip-vit-large-patch14-336",
-   "likes": 330,
+   "likes": 309,
    "updated_at": "2022-10-04T09:41:39.000Z"
   },
   {
-   "model": "openai/imagegpt-large",
-   "likes": 55,
-   "updated_at": "2023-06-12T11:15:32.000Z"
-  },
-  {
    "model": "openai/clip-vit-large-patch14",
-   "likes": 2154,
+   "likes": 2056,
    "updated_at": "2023-09-15T15:49:35.000Z"
   },
   {
+   "model": "tencent/OmniEVIE-4B",
+   "likes": 124,
+   "updated_at": "2026-12-01T00:37:51.000Z"
+  },
+  {
+   "model": "inclusionAI/Qwen3.8-27B-UBTree",
+   "likes": 85,
+   "updated_at": "2026-12-02T09:09:31.000Z"
+  },
+  {
+   "model": "inclusionAI/Ming-Image-0.2-Design-Layer",
+   "likes": 211,
+   "updated_at": "2026-12-01T13:05:05.000Z"
+  },
+  {
    "model": "inclusionAI/Ming-Image-0.2-Design",
-   "likes": 234,
-   "updated_at": "2026-11-26T12:14:19.000Z"
+   "likes": 457,
+   "updated_at": "2026-12-01T13:36:14.000Z"
   },
   {
    "model": "inclusionAI/Ling-3.2-air",
-   "likes": 332,
+   "likes": 290,
    "updated_at": "2026-11-24T08:31:31.000Z"
   },
   {
    "model": "inclusionAI/LingSante-3.1-air-VL",
-   "likes": 222,
+   "likes": 131,
    "updated_at": "2026-11-22T17:03:07.000Z"
   },
   {
    "model": "inclusionAI/LingSante-3.1-flash",
-   "likes": 282,
-   "updated_at": "2026-11-23T09:55:51.000Z"
+   "likes": 205,
+   "updated_at": "2026-12-01T03:21:48.000Z"
   },
   {
    "model": "inclusionAI/Ling-3.1-flash-1019",
@@ -1211,38 +1287,28 @@
   },
   {
    "model": "inclusionAI/Ling-3.0-flash-Sante",
-   "likes": 91,
+   "likes": 93,
    "updated_at": "2026-10-22T14:53:04.000Z"
   },
   {
-   "model": "inclusionAI/Ling-3.1-flash",
-   "likes": 185,
-   "updated_at": "2026-11-23T12:56:20.000Z"
-  },
-  {
-   "model": "inclusionAI/LemonDecider",
-   "likes": 58,
-   "updated_at": "2026-11-24T08:47:13.000Z"
-  },
-  {
-   "model": "inclusionAI/Ming-3.0-tts-0.5B",
-   "likes": 243,
-   "updated_at": "2026-11-19T09:26:14.000Z"
+   "model": "baidu/Unlimited-SVG",
+   "likes": 2384,
+   "updated_at": "2026-12-01T10:09:52.000Z"
   },
   {
    "model": "baidu/ERNIE-5.5-Flash-Preview",
-   "likes": 433,
+   "likes": 432,
    "updated_at": "2026-11-24T07:17:13.000Z"
   },
   {
    "model": "baidu/Unlimited-OCR-2",
-   "likes": 747,
+   "likes": 718,
    "updated_at": "2026-11-16T05:30:59.000Z"
   },
   {
    "model": "baidu/Unlimited-OCR",
-   "likes": 5090,
-   "updated_at": "2026-10-14T06:17:59.000Z"
+   "likes": 4946,
+   "updated_at": "2026-12-01T02:19:47.000Z"
   },
   {
    "model": "baidu/NAVA",
@@ -1251,72 +1317,72 @@
   },
   {
    "model": "baidu/ERNIE-Image",
-   "likes": 690,
+   "likes": 617,
    "updated_at": "2026-04-17T02:33:16.000Z"
   },
   {
    "model": "baidu/ERNIE-Image-Turbo",
-   "likes": 413,
+   "likes": 341,
    "updated_at": "2026-04-17T02:33:45.000Z"
   },
   {
    "model": "baidu/Qianfan-OCR",
-   "likes": 1217,
+   "likes": 881,
    "updated_at": "2026-04-29T04:55:52.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-VL-28B-A3B-Thinking",
-   "likes": 547,
+   "likes": 468,
    "updated_at": "2026-03-06T08:52:11.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-21B-A3B-Thinking",
-   "likes": 797,
+   "likes": 746,
    "updated_at": "2025-11-26T07:53:13.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-21B-A3B-PT",
-   "likes": 178,
+   "likes": 170,
    "updated_at": "2025-11-26T07:52:39.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-0.3B-PT",
-   "likes": 112,
+   "likes": 104,
    "updated_at": "2025-08-29T06:48:30.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-VL-28B-A3B-PT",
-   "likes": 106,
+   "likes": 93,
    "updated_at": "2026-04-20T04:03:53.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-VL-424B-A47B-PT",
-   "likes": 107,
+   "likes": 101,
    "updated_at": "2026-01-16T07:11:20.000Z"
   },
   {
    "model": "baidu/ERNIE-4.5-300B-A47B-PT",
-   "likes": 78,
+   "likes": 72,
    "updated_at": "2025-11-26T07:52:13.000Z"
   },
   {
    "model": "stepfun-ai/Step-5-Preview-BF16",
-   "likes": 56,
+   "likes": 55,
    "updated_at": "2026-10-15T01:31:42.000Z"
   },
   {
    "model": "stepfun-ai/Step-5-Preview",
-   "likes": 149,
+   "likes": 169,
    "updated_at": "2026-10-15T01:28:10.000Z"
   },
   {
    "model": "stepfun-ai/Step-3.7-Flash",
-   "likes": 466,
+   "likes": 453,
    "updated_at": "2026-06-03T04:11:57.000Z"
   },
   {
    "model": "stepfun-ai/Step-3.5-Flash",
-   "likes": 846,
+   "likes": 826,
    "updated_at": "2026-03-17T05:54:33.000Z"
   },
   {
@@ -1326,7 +1392,7 @@
   },
   {
    "model": "stepfun-ai/Step3-VL-10B",
-   "likes": 419,
+   "likes": 416,
    "updated_at": "2026-02-04T05:40:55.000Z"
   },
   {
@@ -1351,7 +1417,7 @@
   },
   {
    "model": "stepfun-ai/Step-Audio-2-mini",
-   "likes": 272,
+   "likes": 274,
    "updated_at": "2026-02-14T09:32:03.000Z"
   },
   {
@@ -1366,72 +1432,72 @@
   },
   {
    "model": "MiniMaxAI/MiniMax-H3-Image-PE",
-   "likes": 120,
+   "likes": 99,
    "updated_at": "2026-11-10T15:16:06.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-H3-Image",
-   "likes": 2661,
+   "likes": 1595,
    "updated_at": "2026-11-16T10:00:08.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M3.1-Flash",
-   "likes": 621,
+   "likes": 576,
    "updated_at": "2026-11-05T00:55:30.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-Music3",
-   "likes": 1565,
+   "likes": 1546,
    "updated_at": "2026-10-26T07:08:16.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-H3",
-   "likes": 7469,
+   "likes": 6904,
    "updated_at": "2026-11-24T04:56:04.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M3",
-   "likes": 1609,
+   "likes": 1326,
    "updated_at": "2026-11-19T11:38:05.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M2.7",
-   "likes": 1264,
+   "likes": 1249,
    "updated_at": "2026-10-26T07:08:13.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M2.5",
-   "likes": 1537,
+   "likes": 1394,
    "updated_at": "2026-11-19T11:38:17.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M2.1",
-   "likes": 1372,
+   "likes": 1261,
    "updated_at": "2026-11-19T11:38:28.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M2",
-   "likes": 1512,
+   "likes": 1501,
    "updated_at": "2026-11-19T11:38:46.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M1-80k",
-   "likes": 692,
+   "likes": 684,
    "updated_at": "2025-07-07T07:51:42.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-M1-40k",
-   "likes": 185,
+   "likes": 184,
    "updated_at": "2025-07-07T07:50:30.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-VL-01",
-   "likes": 287,
+   "likes": 288,
    "updated_at": "2025-07-03T05:11:03.000Z"
   },
   {
    "model": "MiniMaxAI/MiniMax-Text-01",
-   "likes": 656,
+   "likes": 655,
    "updated_at": "2025-07-03T05:13:03.000Z"
   },
   {
@@ -1441,7 +1507,7 @@
   },
   {
    "model": "ByteDance-Seed/Stable-DiffCoder-8B-Instruct",
-   "likes": 144,
+   "likes": 145,
    "updated_at": "2026-03-25T12:48:29.000Z"
   },
   {
@@ -1456,76 +1522,61 @@
   },
   {
    "model": "ByteDance-Seed/Seed-X-Instruct-7B",
-   "likes": 129,
+   "likes": 128,
    "updated_at": "2025-07-28T11:26:52.000Z"
   },
   {
    "model": "ByteDance-Seed/Seed-X-PPO-7B",
-   "likes": 303,
+   "likes": 302,
    "updated_at": "2025-07-28T11:26:04.000Z"
   },
   {
    "model": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "likes": 397,
-   "updated_at": "2026-11-25T18:57:56.000Z"
-  },
-  {
-   "model": "tencent/Hy4-flash",
-   "likes": 804,
-   "updated_at": "2026-11-26T07:45:12.000Z"
+   "likes": 577,
+   "updated_at": "2026-12-01T04:08:57.000Z"
   },
   {
    "model": "tencent/Hy-MT3-30B-A3B",
-   "likes": 210,
+   "likes": 621,
    "updated_at": "2026-11-27T09:50:13.000Z"
   },
   {
    "model": "nvidia/Nemotron-3.5-Parse",
-   "likes": 209,
-   "updated_at": "2026-11-14T04:33:01.000Z"
+   "likes": 259,
+   "updated_at": "2026-12-05T06:58:50.000Z"
   },
   {
    "model": "google/gemma-3-1b-it",
-   "likes": 1380,
+   "likes": 1410,
    "updated_at": "2025-04-04T13:12:40.000Z"
   },
   {
-   "model": "tencent/Hy-MT3-1.8B",
-   "likes": 121,
-   "updated_at": "2026-11-27T09:50:06.000Z"
-  },
-  {
-   "model": "nvidia/NVIDIA-Nemotron-Parse-2.0",
-   "likes": 163,
-   "updated_at": "2026-10-20T20:22:30.000Z"
+   "model": "ibm-granite/granite-docling-v2-500m",
+   "likes": 233,
+   "updated_at": "2026-12-04T15:18:25.000Z"
   },
   {
    "model": "Qwen/Qwen3.5-9B",
-   "likes": 2464,
+   "likes": 2415,
    "updated_at": "2026-03-02T00:51:43.000Z"
-  },
-  {
-   "model": "Qwen/Qwen3.5-4B",
-   "likes": 1297,
-   "updated_at": "2026-03-02T00:52:52.000Z"
   }
  ],
  "unlisted_labs": [
   {
-   "model": "sensenova/SenseNova-Loop-9B",
-   "likes": 851
+   "model": "Amazon-FMR/Ergo",
+   "likes": 2420
   },
   {
    "model": "meta-llama/Meta-Llama-3-8B-Instruct",
-   "likes": 6858
+   "likes": 6786
+  },
+  {
+   "model": "XHToken/Spark-X2.6-4B",
+   "likes": 1000
   },
   {
    "model": "meta-llama/Llama-3.2-3B-Instruct",
-   "likes": 3107
-  },
-  {
-   "model": "meta-llama/Llama-3.1-8B",
-   "likes": 2889
+   "likes": 3157
   },
   {
    "model": "webAI-Official/TwIL-8B",
@@ -1533,71 +1584,51 @@
   },
   {
    "model": "meta-llama/Llama-3.1-8B-Instruct",
-   "likes": 9207
+   "likes": 8271
+  },
+  {
+   "model": "XingChen-AGI/Xing4.1-Preview",
+   "likes": 1333
+  },
+  {
+   "model": "sensenova/SenseNova-Loop-9B",
+   "likes": 658
+  },
+  {
+   "model": "meta-llama/Llama-3.1-8B",
+   "likes": 2922
+  },
+  {
+   "model": "meta-llama/Llama-3.2-1B",
+   "likes": 2842
   },
   {
    "model": "litert-community/Gemma3-1B-IT",
-   "likes": 1264
-  },
-  {
-   "model": "OVHaiLLM/Olala-v1.0-mini-7A1B",
-   "likes": 377
-  },
-  {
-   "model": "audnai/penclaw-Kimi-K3.1-pro-unrestricted",
-   "likes": 319
-  },
-  {
-   "model": "Nanbeige/Nanbeige4.3-33B",
-   "likes": 1116
-  },
-  {
-   "model": "maxwell-model/Maxwell-V1-Flash",
-   "likes": 446
-  },
-  {
-   "model": "NousResearch/Arete-27B",
-   "likes": 791
-  },
-  {
-   "model": "OBLITERATUS/Qwen3.8-27B-OBLITERATED",
-   "likes": 1762
-  },
-  {
-   "model": "XHToken/Spark-X2.6-4B",
-   "likes": 1088
+   "likes": 1309
   },
   {
    "model": "thinkingmachines/Inkling-2-Mini",
-   "likes": 6657
+   "likes": 3998
   },
   {
-   "model": "strata-engine/Inkling-2-Mini-Strata",
-   "likes": 356
+   "model": "LumineResearch/Lumine2",
+   "likes": 436
   },
   {
-   "model": "harness-hub/Qwen3.8-27B-pi-adapted",
-   "likes": 1229
+   "model": "PaddlePaddle/PaddleOCR-VL-1.8",
+   "likes": 481
   },
   {
    "model": "thinkingmachines/Inkling-2-Small",
-   "likes": 1602
+   "likes": 680
   },
   {
-   "model": "RadixArk/DaisyRose-27B",
-   "likes": 462
+   "model": "Cloudflare/clef",
+   "likes": 2331
   },
   {
-   "model": "thinkingmachines/Inkling",
-   "likes": 1884
-  },
-  {
-   "model": "Cloudflare/clairic",
-   "likes": 382
-  },
-  {
-   "model": "harness-hub/Qwen3.8-27B-opencode-adapted",
-   "likes": 357
+   "model": "strata-engine/Inkling-2-Mini-Strata",
+   "likes": 393
   }
  ]
 }
