@@ -3,7 +3,7 @@
   "_id": "69cd2ed58fcb50f877e8912d",
   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
   "lastModified": "2026-07-17T13:00:49.000Z",
-  "trendingScore": 24,
+  "trendingScore": 26,
   "sha": "c099eb48e663fd284577b04978a94ffccb261841",
   "downloads": 5380706,
   "tags": [
@@ -27,7 +27,7 @@
   "_id": "6a3c6bacea38e2f7f216ce43",
   "id": "HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP",
   "lastModified": "2026-06-25T00:22:39.000Z",
-  "trendingScore": 7.699999999999999,
+  "trendingScore": 8.399999999999999,
   "sha": "f9093662a2e7ae0503f637088bc96f77a1a70c83",
   "downloads": 470030,
   "tags": [
@@ -52,6 +52,33 @@
    "region:us"
   ],
   "createdAt": "2026-06-24T23:43:40.000Z"
+ },
+ {
+  "_id": "6b1255ba9e07c3d0546687fb",
+  "id": "RoundRobin237/Gemma4-26B-A4B-Heretic-ARA-GSQ-RCO-IQ2_S",
+  "lastModified": "2026-12-04T06:22:48.000Z",
+  "trendingScore": 3.5,
+  "sha": "4e79d911db525f2451cdcc6bc6715c384e9b53ef",
+  "downloads": 519,
+  "tags": [
+   "safetensors",
+   "gguf",
+   "gemma4",
+   "quantized",
+   "mixed-precision",
+   "gsq",
+   "rco",
+   "heretic",
+   "ara",
+   "text-generation",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-12-04T05:55:06.000Z"
  },
  {
   "_id": "69f4012e5ca44f21b8ac75a1",
@@ -108,33 +135,6 @@
    "conversational"
   ],
   "createdAt": "2026-05-14T16:24:48.000Z"
- },
- {
-  "_id": "6b1255ba9e07c3d0546687fb",
-  "id": "RoundRobin237/Gemma4-26B-A4B-Heretic-ARA-GSQ-RCO-IQ2_S",
-  "lastModified": "2026-12-04T06:22:48.000Z",
-  "trendingScore": 2.8,
-  "sha": "4e79d911db525f2451cdcc6bc6715c384e9b53ef",
-  "downloads": 519,
-  "tags": [
-   "safetensors",
-   "gguf",
-   "gemma4",
-   "quantized",
-   "mixed-precision",
-   "gsq",
-   "rco",
-   "heretic",
-   "ara",
-   "text-generation",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-12-04T05:55:06.000Z"
  },
  {
   "_id": "69d3bd6fbbf83b1a4bd536b1",
@@ -370,26 +370,6 @@
    "conversational"
   ],
   "createdAt": "2026-04-02T18:17:55.000Z"
- },
- {
-  "_id": "69d2b93a196c91c299e2161b",
-  "id": "mradermacher/gemma-4-26B-A4B-it-GGUF",
-  "lastModified": "2026-04-06T13:58:00.000Z",
-  "trendingScore": 1,
-  "sha": "54cf39f1c60a9f78d646b2ae2ac6a3d4a87630e3",
-  "downloads": 18906,
-  "tags": [
-   "transformers",
-   "gguf",
-   "en",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-04-05T19:34:18.000Z"
  },
  {
   "_id": "6a563002e5fefb2b1575f703",
@@ -1646,6 +1626,26 @@
    "region:us"
   ],
   "createdAt": "2026-04-05T10:01:58.000Z"
+ },
+ {
+  "_id": "69d2b93a196c91c299e2161b",
+  "id": "mradermacher/gemma-4-26B-A4B-it-GGUF",
+  "lastModified": "2026-04-06T13:58:00.000Z",
+  "trendingScore": 0,
+  "sha": "54cf39f1c60a9f78d646b2ae2ac6a3d4a87630e3",
+  "downloads": 18906,
+  "tags": [
+   "transformers",
+   "gguf",
+   "en",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-04-05T19:34:18.000Z"
  },
  {
   "_id": "69d2ca733df99c948490acda",
@@ -11787,9 +11787,9 @@
  {
   "_id": "6b08f7fd43193d89742ef192",
   "id": "Xylolabs/gemma-4-26B-A4B-it-MLX-8bit",
-  "lastModified": "2026-12-05T08:10:56.000Z",
+  "lastModified": "2026-12-06T00:18:53.000Z",
   "trendingScore": 0,
-  "sha": "9efaf9caeb9902365f3b40916bb0b919bea668b0",
+  "sha": "c070d38f61951401ba9e2b81e1af5a2aaa53d715",
   "downloads": 173,
   "tags": [
    "mlx",
@@ -11809,9 +11809,9 @@
  {
   "_id": "6b08f7fdc3cd23c501fc705f",
   "id": "Xylolabs/gemma-4-26B-A4B-it-MLX-4bit",
-  "lastModified": "2026-12-05T08:10:31.000Z",
+  "lastModified": "2026-12-06T00:18:26.000Z",
   "trendingScore": 0,
-  "sha": "b7d0c5b2aba29df27f7e4b181dfea5a0fae96fb7",
+  "sha": "51414de7f80d396e902af24636f4e52be117a6d8",
   "downloads": 177,
   "tags": [
    "mlx",
