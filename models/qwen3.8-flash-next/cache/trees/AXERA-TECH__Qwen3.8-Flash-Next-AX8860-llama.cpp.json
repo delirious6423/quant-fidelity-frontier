@@ -1,15 +1,315 @@
 [
  {
+  "type": "directory",
+  "oid": "e8628010aef5a04dc18cd1206bf2ea29da312ce6",
+  "size": 0,
+  "path": "bin"
+ },
+ {
+  "type": "directory",
+  "oid": "bf438bfbd83fabacd06a1fef48c579df77e10e87",
+  "size": 0,
+  "path": "kernels"
+ },
+ {
   "type": "file",
-  "oid": "3d6339182aaac2d2f2007f85f09bda64fabdea03",
-  "size": 1677,
+  "oid": "20f9e9ead853b9c3de44cbd205e46ccaa1bf51f8",
+  "size": 1966,
   "path": ".gitattributes"
  },
  {
   "type": "file",
-  "oid": "4b8cc1353667d27de93860df35c5a650a7063436",
-  "size": 897,
+  "oid": "0faa80f7a9e04622cb3a26d73112a035af89d4b3",
+  "size": 10,
+  "path": "BIN_COMMIT"
+ },
+ {
+  "type": "file",
+  "oid": "801953017c68015dc65625b2058d3f99b9febc32",
+  "size": 1564,
+  "path": "PACKAGE.md5"
+ },
+ {
+  "type": "file",
+  "oid": "f2985b70a0aee622807f94281ae12895b2b72019",
+  "size": 6616,
   "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "f4f59e27ab16493937724aafff45b5b559c6c37c",
+  "size": 2635,
+  "path": "bench.sh"
+ },
+ {
+  "type": "file",
+  "oid": "fdb5430977af145ef06d83e7275ecc84293e6fcd",
+  "size": 13758616,
+  "lfs": {
+   "oid": "07ab37e0e93c624a486ec072c6564532e875c76ce3a4dc57bec05675d6f8f3d0",
+   "size": 13758616,
+   "pointerSize": 133
+  },
+  "xetHash": "36b561903ff21103a77a8ae81cde97584f62537acce7a008c799e47e8a7832c7",
+  "path": "bin/llama-completion"
+ },
+ {
+  "type": "file",
+  "oid": "9ab29642ff46a582fc8f82571b9730fc9edb95c4",
+  "size": 15304552,
+  "lfs": {
+   "oid": "7dfec05780881186d6009f15037415eef408a9aceaa602fa2382a7216a4ab40f",
+   "size": 15304552,
+   "pointerSize": 133
+  },
+  "xetHash": "f666b10282773501e8b80c328232116831447cf25d10a3775c4c7c7d626d1fec",
+  "path": "bin/llama-mtmd-cli"
+ },
+ {
+  "type": "file",
+  "oid": "84cc298642b4e3db90f4bbebfc10d520caf29f9a",
+  "size": 13761928,
+  "lfs": {
+   "oid": "91f8c9307c89eaec2812ecfa4120f08e8fc34c7a5df61985bc58c5df308241ce",
+   "size": 13761928,
+   "pointerSize": 133
+  },
+  "xetHash": "422d6af40b4126984b33f1841880d5adee31b1815c5e711a8e276ea108fa12c5",
+  "path": "bin/llama-perplexity"
+ },
+ {
+  "type": "file",
+  "oid": "26684317159bc112e12a639ac0bbb910e4f53e57",
+  "size": 17803768,
+  "lfs": {
+   "oid": "6d86572d4e26365aedc1d89fbf2680bc7e8e6008f13bb2c114b22f7dc7bdc72b",
+   "size": 17803768,
+   "pointerSize": 133
+  },
+  "xetHash": "a4b24c2ba6ccce1d64b7236cc4490bec77047f47cffc540f56b2c62314e19ff8",
+  "path": "bin/llama-server"
+ },
+ {
+  "type": "file",
+  "oid": "2ac6528444d2f1981ba0800c31a84dd258d718e1",
+  "size": 2317706,
+  "lfs": {
+   "oid": "a287f78ca39d17cc9be41a9849e622f138cb761ab83ee884721bf41795c761e8",
+   "size": 2317706,
+   "pointerSize": 132
+  },
+  "xetHash": "190e25e3d062d44cafb395df68001c05aed39601840927bd30f9ef8bc451872f",
+  "path": "kernels/dec_head.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "dae5f8b2ecff93a1c6c87e1c87584e5ebae499d7",
+  "size": 6518138,
+  "lfs": {
+   "oid": "1ddf8908467e5e9faf4576ec8e4f25a3322b9426916d4f62af63d3df090a97ad",
+   "size": 6518138,
+   "pointerSize": 132
+  },
+  "xetHash": "c25299986f94ee0a5d4aa21a503bc7d6c65aee6b5fd1d18bfbad8c3c2ae4c692",
+  "path": "kernels/dec_loop48_256k.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "4b70b0c9d28b735e4f3195568203f7b8e7c2e3e1",
+  "size": 2537762,
+  "lfs": {
+   "oid": "79d78dd7c061d43f34f3bcc17231c39b6562aaf291a8a6c50f5df4b1174f775d",
+   "size": 2537762,
+   "pointerSize": 132
+  },
+  "xetHash": "3137e0e064373a237b322a7a134fef8364db0c1a0351346132e8a0b05b765ce9",
+  "path": "kernels/head.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b06347f2793dfcc6b948b736e3573fded052bc23",
+  "size": 820,
+  "path": "kernels/kernels.md5"
+ },
+ {
+  "type": "file",
+  "oid": "ed5908ff2ff1e0795fb558be7f50f4d83074f9b6",
+  "size": 81559,
+  "path": "kernels/manifest.json"
+ },
+ {
+  "type": "file",
+  "oid": "f56772b9b0abcf2b9cc92d8a6a55992bad8b3e75",
+  "size": 674625,
+  "lfs": {
+   "oid": "e56df177d54fd323f8d1ce71a669a68719e788d3e7acb183a85562faabfc55c1",
+   "size": 674625,
+   "pointerSize": 131
+  },
+  "xetHash": "a00409c1ee47f4e49a6035791f3db476bcad47263e0f1454b762146c491c5f3a",
+  "path": "kernels/ple.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c7b3e96047c5dba18e134c0453bfd790fe57928e",
+  "size": 2121482,
+  "lfs": {
+   "oid": "6b2baa9210277fad94145f468835b167416b0d51cb767c36c92f8129c0667930",
+   "size": 2121482,
+   "pointerSize": 132
+  },
+  "xetHash": "ce61c27eb4e9859398947fbf88c121d0d9b4f08f7f3c35b6d40b6c16edc9db9b",
+  "path": "kernels/pre_gdn.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e791f6ecf78a6725a3ae231c9b80f3d61852be10",
+  "size": 717368,
+  "lfs": {
+   "oid": "3853539b94eed983d7c171524ade9e03f9b88445d86fea7e479f26aac42c5f0f",
+   "size": 717368,
+   "pointerSize": 131
+  },
+  "xetHash": "db116f9e129125b42ead470ca96bc4d0bc1470288307797f7f05e9d4d2a00666",
+  "path": "kernels/pre_moe_1024.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "fb981e2e80421ed831250e21399315a77bc1de2c",
+  "size": 783544,
+  "lfs": {
+   "oid": "2b8b548a9a8b5efadbc00ffd32832b4ef00db483027bc9cdf633ba4890b1bafa",
+   "size": 783544,
+   "pointerSize": 131
+  },
+  "xetHash": "ad590616ec2da18b2c667fa17ccc35b6f1cd6a8722c77df5fb5766147308625e",
+  "path": "kernels/pre_moe_2048.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6779d086e2d563987eaef774db428ae29bc70050",
+  "size": 689519,
+  "lfs": {
+   "oid": "d4deddbfacbd6ba52a9b33a4a5d0faab37b3d1ad439ac276d3e2a498d857800a",
+   "size": 689519,
+   "pointerSize": 131
+  },
+  "xetHash": "dfbba49ca5943feded5e39e52227d1c9c2375e295fe94e222da0c4126d6e571d",
+  "path": "kernels/pre_moe_256.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9714dac71937dfb47ab06826832703bacb3b8c0b",
+  "size": 1857802,
+  "lfs": {
+   "oid": "e0b337708f20f8a942e6aa3a8d36bd4af6d83b39d0b5800b04fcbd966a0900d8",
+   "size": 1857802,
+   "pointerSize": 132
+  },
+  "xetHash": "3796c38a1f81987684b9e1f0b038f77a7998a81da768dc5c8e9d00895afcead0",
+  "path": "kernels/pre_qsa_256k.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0cabc084c2dd17d4cfc2b3ea8ca5e74afb9cdd5f",
+  "size": 72472874752,
+  "lfs": {
+   "oid": "9bb55945bbc88ce826e468a0948f843f411ad371f808f71201bb025ac2af1b45",
+   "size": 72472874752,
+   "pointerSize": 136
+  },
+  "xetHash": "9c1200e9d76575b683e7c814eb18feeae34828bc145a820f83a06d0fb1ef8198",
+  "path": "kernels/qwen4exp-banks.bin"
+ },
+ {
+  "type": "file",
+  "oid": "815d282a92e8489fe6ffd6cca60e94c63baca5a8",
+  "size": 14664,
+  "path": "kernels/qwen4exp-banks.json"
+ },
+ {
+  "type": "file",
+  "oid": "0b15ecedae0481d4b9ea777e4accc30cf86beba9",
+  "size": 1167852800,
+  "lfs": {
+   "oid": "50d7fb46e81c5a12661c1ee88af5c1e3c7f1266f9a232a6cad8623d3cedf8011",
+   "size": 1167852800,
+   "pointerSize": 135
+  },
+  "xetHash": "a09df37144dbce918b53d25b717343f0b92504061d72a9301cad429932d0f96e",
+  "path": "kernels/qwen4exp-gdn-nvfp4.bin"
+ },
+ {
+  "type": "file",
+  "oid": "fc7c1b32aa0415e0bf5676ccedbfadf326d15c17",
+  "size": 630,
+  "path": "kernels/qwen4exp.json"
+ },
+ {
+  "type": "file",
+  "oid": "8f0581322480a4eaabf3bc471fe3c7952150f074",
+  "size": 67108864,
+  "lfs": {
+   "oid": "7d8e3c2957c97d60ad85c4cc9514c17dcbbec0b4022fa482a880cc3f43e7cf2f",
+   "size": 67108864,
+   "pointerSize": 133
+  },
+  "xetHash": "e6e26db8a52084554aa3fbfdab01827952b8356167d0b853f249979cd2e0b1b8",
+  "path": "kernels/rope.bin"
+ },
+ {
+  "type": "file",
+  "oid": "22bc5abe0d9671382811bf796ed0566e6e8866b9",
+  "size": 92286340,
+  "lfs": {
+   "oid": "7f2612eaaa6cb0f2ff317dbf6ca917889dc48b190546b83b4fab1b312d4a618e",
+   "size": 92286340,
+   "pointerSize": 133
+  },
+  "xetHash": "f3e8f7d3310b889beb7e9e57c9a799ee7faba11d698df94157cb8d17bea351a6",
+  "path": "kernels/vit.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6eaa20fdec9bb1ede9df7bf894342212721dc836",
+  "size": 907542784,
+  "lfs": {
+   "oid": "375f156fdc1232f994c42f43813861fac4fdc791f0440a36c85e87b6907a7eee",
+   "size": 907542784,
+   "pointerSize": 134
+  },
+  "xetHash": "c14c75949c5dfa707157a95d7b1fc6a9b11282c012d94be15feec04756cbd8c2",
+  "path": "mmproj-qwen3.8-flash-next-bf16.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "d3ea5e5c61c53b62a218d6689ac7d3329d04fdbe",
+  "size": 13169,
+  "path": "p2k.txt"
+ },
+ {
+  "type": "file",
+  "oid": "81328efc369b845cdb4ce2be8afe07dc8abe49a1",
+  "size": 26317,
+  "path": "p4k.txt"
+ },
+ {
+  "type": "file",
+  "oid": "32e1117630fa20212e0c4d11c2589d4ffcb8cc9e",
+  "size": 52634,
+  "path": "p8k.txt"
+ },
+ {
+  "type": "file",
+  "oid": "403efc2d2fe41a373c6fd788c40c7848f828e749",
+  "size": 224,
+  "path": "p_chat50.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5c24e6960987f2f68f344f3a2c86682a20bf1bbb",
+  "size": 25,
+  "path": "p_short.txt"
  },
  {
   "type": "file",
@@ -34,5 +334,35 @@
   },
   "xetHash": "0ab9b04c2643aa199156fe11d19c355d0ae83215c34d9fb197e6ecb6fdc3d633",
   "path": "qwen3.8-flash-next-fp8-00002-of-00004.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "d777712e1229b0619fa4b4d46fad8c89a6f1cb70",
+  "size": 44959480960,
+  "lfs": {
+   "oid": "e152848d603468b5428cdf8b6e33a66457a4b450ea56fd6ec8d6957d154eb6a0",
+   "size": 44959480960,
+   "pointerSize": 136
+  },
+  "xetHash": "56bdc59e2e518c7c51db13061c1c43db4ce3334a0bbccf75a64d4f5fa581b2b9",
+  "path": "qwen3.8-flash-next-fp8-00003-of-00004.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "ad583ccbc4d6f3bd81fdc6de201ac7a33f6d5961",
+  "size": 26809887136,
+  "lfs": {
+   "oid": "a5cb92f7de56b258cdd40448b742cabc191d08ef5a69afd0e08197e31fdeefbd",
+   "size": 26809887136,
+   "pointerSize": 136
+  },
+  "xetHash": "e0296129006dea4a3ca6037ee9552d9c7f3c3e8974902dd34064a92f6657d578",
+  "path": "qwen3.8-flash-next-fp8-00004-of-00004.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "32a23e280990535afda0bb6dec5dd96aac6a90aa",
+  "size": 1317,
+  "path": "run.sh"
  }
 ]
