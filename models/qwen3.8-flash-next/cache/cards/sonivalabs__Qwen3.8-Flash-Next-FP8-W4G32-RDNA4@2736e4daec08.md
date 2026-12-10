@@ -1,0 +1,99 @@
+---
+base_model: Qwen/Qwen3.8-Flash-Next
+base_model_relation: quantized
+license: other
+license_name: qwen-community-license-1.0
+license_link: LICENSE
+pipeline_tag: text-generation
+tags:
+  - qwen3
+  - moe
+  - fp8
+  - int4
+  - quantized
+  - rdna4
+  - gfx1201
+  - rocm
+  - amd
+  - sonivalabs
+---
+
+# Qwen3.8-Flash-Next — FP8-Dense + W4G32-MoE (RDNA4)
+
+Soniva Labs quantized build. Every quantized tensor here was produced by us from the
+**official upstream BF16 checkpoint**; no third-party quantized tensor or metadata was
+reused.
+
+| | |
+| --- | --- |
+| base model | `Qwen/Qwen3.8-Flash-Next` |
+| base revision | `812d96e10a0dd82b69d749e68693698cf6c36daa` (BF16, 131 shards / 360 GB) |
+| dense trunk | **FP8 E4M3**, one `float32` scale per row (`s = absmax(row)/448`) |
+| routed experts | **W4A16 g32 INT4**, group 32, zero point 8, `s = absmax(group)/7` |
+| kept in BF16 | router, `shared_expert_gate`, shared expert, all norms, conv taps, `A_log`, `dt_bias`, `embed_tokens`, `lm_head`, the final mixer, the MTP drafter's dense tensors, the visual tower |
+| PLE | F8_E4M3 with one global scale (`ngram_embedding.weight_scale`) |
+
+## Tensor layout
+
+Dense projections (attention + hyper-connection mixers):
+
+```
+<name>          F8_E4M3  [N, K]
+<name>_scale    F32      [N]        one scale per row
+```
+
+Routed experts (512 per layer, and 512 in the MTP drafter):
+
+```
+<name>.weight_packed   I32   [N, K/8]    one uint4 per 32 K-elements
+<name>.weight_scale    BF16  [N, K/32]   one scale per group
+```
+
+Packing, for group `u` (32 K-elements) and word `wi` (0..3) of the `uint4`: element
+`32u + 8wi + 2j` is the low nibble of byte `j`, and element `32u + 8wi + 2j + 1` is the
+high nibble. Nibble `n` decodes to `(n - 8) * scale`. The scale is stored bf16 and the
+weights were rounded against the bf16-rounded scale, so dequantization is exact with
+respect to the stored value.
+
+## Why this split
+
+- FP8 dense keeps the original 2-ops/byte kernel path. A g32 dense trunk measured
+  ALU-bound (~12 ops/byte of nibble unpack) and *slower* than FP8 while also missing a
+  0.998 layer-cos gate; FP8 is at 0.9997 weight cos.
+- g32 experts are *slightly larger* in bits-per-weight than the g128 INT4 they replace —
+  4.5 bpw vs 4.125 bpw, which costs **+1.24 GB/card** of VRAM — but they quantize more
+  faithfully: 0.9953 vs 0.9925 weight cos against the same reference.
+
+## Measured
+
+Gate results and the interleaved benchmark against the locked FP8/g128 build are
+published at https://sonivalabs.ai. Summary of the run that produced this directory:
+
+| metric | value |
+| --- | --- |
+| worst-layer cos vs a BF16 numpy oracle (layers 0-3, positions 1-19) | **0.998730** (0.996537 including position 0, the cold-PLE outlier) |
+| per-layer worst cos | 0.99961 / 0.99915 / 0.99885 / 0.99873 |
+| weight cos vs BF16 | dense 0.99961 min / 0.99972 mean; experts 0.98983 / 0.99525 |
+| VERIFYCHK M=4 vs M=1 argmax | **0 differences over 7 rounds** |
+| round time, `engine_fp8s` (4× Radeon AI PRO R9700, HIP Graphs) | **16.1–16.3 ms/round** across six 32–128-token windows |
+| throughput, chat windows (32→128 new tokens) | **151–189 tok/s** (code windows 132–185; tok/s tracks drafter accept rate, round time does not) |
+| round time vs the FP8/g128 baseline (32-token) | +0.07 ms (chat), +0.09 ms (code) |
+| 128-token repetition onset | chat token 44 (baseline 43), code token 59 (baseline 52) |
+| VRAM per card (TP4, 4x 32 GB) | 22.34 GB |
+
+The reference for the cos numbers is a numpy transcription of layers 0-3 run on the
+upstream BF16 checkpoint, not on any quantized build.
+
+## Serving
+
+These are the weights for the Soniva Labs `engine_fp8s` TP4/EP decode engine
+(4× Radeon AI PRO R9700, `gfx1201`, ROCm 7.2.4, HIP Graphs). The tensor names follow
+that engine's loader: dense rows are sharded per rank at load time, so the files hold
+the full, unsharded model.
+
+The `soniva-infer` / `engine_fp8s` runtime release is coming soon at https://sonivalabs.ai.
+
+## License
+
+Follows the upstream model license (`LICENSE` in this directory). This directory is a
+quantization of that model, not a new base model.
