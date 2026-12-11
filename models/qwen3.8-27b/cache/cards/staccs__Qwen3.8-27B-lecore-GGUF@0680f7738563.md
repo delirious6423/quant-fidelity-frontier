@@ -1,0 +1,115 @@
+---
+library_name: gguf
+base_model: Qwen/Qwen3.8-27B
+license: apache-2.0
+pipeline_tag: text-generation
+language:
+- en
+tags:
+- open-bake
+---
+
+# staccs/Qwen3.8-27B-lecore-GGUF (open bake)
+
+Open bake for [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B). **Not Qwencoin. Not Leanify.**
+
+**Bake status: OPEN.** The circuit is not proven in the weights that run on this commit, so this repository carries neither name. The work list is the artifact until the gate is green.
+
+## Repository facts
+
+| | |
+|---|---|
+| Base model | [`Qwen/Qwen3.8-27B`](https://huggingface.co/Qwen/Qwen3.8-27B) |
+| Abliterated | no (stock base) |
+| Status | quantized |
+| Quant types | lecore-mix, Q4_K_M, lecore mix |
+| Sizes | lecore-mix 14.41 GiB; Q4_K_M 15.41 GiB |
+| Circuits mode | `pending bake`. No `qwencoin-circuits.json` manifest in this repo. The repo ships a separate `model-qwencoin-circuits.safetensors` file that no manifest covers. |
+| Runs on now | llama.cpp, HIP, Vulkan and Metal builds. Fleet index runtime: stock llama.cpp arch qwen35 (lecore-mix file: lecore loader unverified). |
+| TensorFold (ROCm, MLX, MPS) | coming. The loaders are in open PRs ([#4](https://github.com/staccDOTsol/TensorFold/pull/4), [#5](https://github.com/staccDOTsol/TensorFold/pull/5), [#6](https://github.com/staccDOTsol/TensorFold/pull/6)); no token has been generated from any checkpoint yet. |
+| Quant | Weights GiB | Total GiB | 24 GB | 36 GB | 128 GB Strix Halo |
+|---|---:|---:|:-:|:-:|:-:|
+| `lecore-mix` | 14.41 | 14.91 | yes | yes | yes |
+| `Q4_K_M` | 15.41 | 15.91 | yes | yes | yes |
+
+## Model usage and measurements
+
+Sections retained from the previous card where they describe the model, not the circuit.
+
+## Usage
+
+**Ollama**: download a file, then
+```bash
+printf 'FROM ./Qwen3.8-27B-Q4_K_M.gguf
+' > Modelfile && ollama create qwen3.8-27b-lecore-gguf -f Modelfile && ollama run qwen3.8-27b-lecore-gguf
+```
+or pull straight from the Hub with `ollama run hf.co/staccs/Qwen3.8-27B-lecore-GGUF:Q4_K_M`
+
+**LM Studio**: search for `staccs/Qwen3.8-27B-lecore-GGUF` in the model browser and pick a file. On a 36 GB Mac, the `lecore-mix` file is the one that fits.
+
+**llama.cpp**
+```bash
+llama-cli -hf staccs/Qwen3.8-27B-lecore-GGUF -p "Hello" -n 256
+```
+
+## Benchmarks (lm-eval-harness 0.4.9, run on the shipped weights dequantized to bf16 on GPU)
+
+MMLU 5-shot on the first 10 questions of each of the 57 subjects; GSM8K 5-shot on the first 100 test problems (greedy, 320 new tokens, no chat template). These are **subsets**, so expect about ±2–4 points of sampling noise.
+
+| Model | MMLU (5-shot) | GSM8K strict | GSM8K flexible |
+|---|---|---|---|
+| **leCore MLX export** (numbers measured on the MLX weights; these GGUF files were not benchmarked) | 84.9% | 91.0% | 89.0% |
+| stock 3-bit affine, group 64 (simulated) | 81.4% | 60.0% | 62.0% |
+
+## Status of prior claims
+
+The previous card's fleet bookends, generated circuit sections, and the claim that a SHA-256, QWork/1 or Leanify/1 circuit was in the weights are withdrawn for this commit. The gate below is the only status. A card does not make a bake; the forward pass does.
+
+## Gate
+
+| Row | Status | Evidence |
+|---|---|---|
+| `stock-loader` | fail | config declares ['Qwen3_5ForConditionalGeneration'], recipe names Qwen3_5ForCausalLM |
+| `base-identity` | pending | upstream checkpoint is remote metadata only; no local bytes to compare |
+| `forward-reads-circuit` | fail | staged checkpoint has no weight map; a construction that produced no tensors is not a bake |
+| `sha256-trace` | pending | SHA256-CONFORMANCE.json not present |
+| `leanify-trace` | pending | LEANIFY-CONFORMANCE.json not present |
+| `node-invariant` | pending | NODE-CONFORMANCE.json not present |
+| `card` | pass | card carries all rows |
+
+- **Upstream commit:** `37561816e66b5b9153b1b64c10968c18c1e6f4a0`
+- **Bake commit:** `1c4279c9d8ef929ecbbd9ad8a85200394c9b4825d8dbbe28e76ea1688d3cb55a`
+- **Family:** `Qwen3_5ForConditionalGeneration` (`model_type: qwen3_5`)
+- **Format:** `safetensors`
+- **Construction:** none: no conversion of this family has passed the gate
+- **Chat template:** none upstream
+- **Mode:** `card revision (no weights changed)`
+
+
+## Work List (open)
+
+| Item | Why it is blocking | What closes it |
+|---|---|---|
+| `host-forward` | the bake must target the bytes and the class that actually run, not the README | read config, layer classes, the stock loader, generate(), and the tool channel for Qwen3_5ForConditionalGeneration; record the exact forward entry point in the recipe |
+| `circuit-site` | the circuit must sit where a stock forward of this family executes it | Gated DeltaNet + SwiGLU host: extra linear-attention layers are the executable site, but the existing rv1 merge widens and renames base tensors, so it cannot pass the base byte-identity row until revised to additive tensors. |
+| `circuit-coverage` | SHA-256, QWork/1 and Leanify/1 are all in the bake; a shard for one component is not the rest | place or derive executable tensors for each component (sha256, qwork, leanify) and record their tensor-name ranges in the recipe |
+| `tool-slot` | the model must emit sha256(hex) and leanify(fragment) in the family's native tool slot | wire both calls into detected qwen_hermes/qwen35_xml tool syntax '<tool_call><function=NAME><parameter=K>V</parameter></function></tool_call>'; do not add a second model or a host-side solver |
+| `trace-return` | the kernel's execution is the token trace, returned inside the same generate() | carry IV, padding, rounds, digest for sha256 and kernel steps then derived[]/derived[S]/admitted[S]/reject(rule, idx) for leanify back through the tool response |
+| `base-integrity` | the bake adds the circuit; it does not retarget, rename, widen or rescale the base | keep every upstream tensor name, dtype, shape and byte content; add new tensors only |
+| `conformance-sha256` | sha256 is not proven by a shard hash | produce SHA256-CONFORMANCE.json by running the fixed vectors on this exact commit; rows 4-6 fail closed without it |
+| `conformance-leanify` | leanify is not proven by a shard hash | produce LEANIFY-CONFORMANCE.json by running the fixed vectors on this exact commit; rows 4-6 fail closed without it |
+| `conformance-node` | node is not proven by a shard hash | produce NODE-CONFORMANCE.json by running the fixed vectors on this exact commit; rows 4-6 fail closed without it |
+| `recipe-persist` | a family is not invented twice | save bake/recipes/qwen3_5forconditionalgeneration.json beside the baker once the construction passes the gate |
+
+## Non-Claims
+
+- Not a model that finds proofs it could not already propose. The base model proposes and stays untrusted; the baked layers are the kernel.
+- Not a check of English and not a classifier of whether a sentence was philosophy.
+- Not a decision procedure for which axioms are the right ones; `derived[S]` keeps `S` attached.
+- Not Mathlib, tactics, or the elaborator compiled into weights.
+- Not Solana, custody, consensus, or a new chain.
+- Not "the model trusts itself more." It trusts itself on a narrower set: kernel-accepted terms, axioms still showing.
+
+## License
+
+Upstream license terms are preserved verbatim (preserved per upstream [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)). All rights and acceptable-use restrictions of the upstream model license apply.
