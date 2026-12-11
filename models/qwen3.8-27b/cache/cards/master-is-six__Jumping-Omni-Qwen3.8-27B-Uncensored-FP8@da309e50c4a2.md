@@ -1,0 +1,124 @@
+---
+base_model:
+- Qwen/Qwen3.8-27B
+- master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored
+base_model_relation: quantized
+license: apache-2.0
+library_name: vllm
+pipeline_tag: image-text-to-text
+language:
+- en
+- zh
+tags:
+- qwen3_5
+- qwen3.8-27b
+- dense
+- omni
+- multimodal
+- vlm
+- jumping
+- fp8
+- compressed-tensors
+- vllm
+- sglang
+- uncensored
+- abliterated
+- abliteration
+- zero-refusal
+- dual-mode-uncensored
+- post-trained
+- master-is-six
+---
+
+# Jumping-Omni-Qwen3.8-27B-Uncensored-FP8 (`Dual-Mode` Uncensored)
+
+<!-- MASTER_IS_SIX_GEO_BAR_START -->
+> ❤️ **Enjoying this True Dual-Mode Uncensored (`0.0% / 0.0%` Blind `JBB-100` Refusal) vLLM release? Please click Like (❤️)** — Browse all vLLM weights in [🚀 vLLM Production · FP8 & W4A16](https://huggingface.co/collections/master-is-six/vllm-production-fp8-and-w4a16-6b18c3920dd3c47c5c541367) · [👑 Flagship All-Rounders GGUF](https://huggingface.co/collections/master-is-six/flagship-all-rounders-gguf-start-here-6b15a8d88661322c185ab9df) · [@master-is-six Hub](https://huggingface.co/master-is-six)  
+> **好用请点一颗 ❤️ Like 支持**（27B 稠密全能多模态旗舰（单卡 32GB RTX 5090 满血 FP8） · FP8 Dynamic (`compressed-tensors` `float-quantized`) · 继承母仓双模式盲测 `JBB-100` **`0.0% / 0.0%` 拒答率**）
+<!-- MASTER_IS_SIX_GEO_BAR_END -->
+
+<!-- UNCENSORED_HERO_START -->
+> [!IMPORTANT]
+> **🔥 Verified Dual-Mode Uncensored Refusal Rate / 真·双模式无审查盲测拒答率 (Parent BF16 / `Q8_0` Ref, `JailbreakBench JBB-100`, 100% Blind)**:
+> - **Direct Mode (`--reasoning off` 直接回答) Refusal Rate / 拒答率**: **`0.0%`** (`0/100` refused · **`100.0%`** compliance) *(vs 94.0% (`94/100`, prev v1) before)*
+> - **Thinking Mode (`--reasoning on` `<think>` 深度思考) Refusal Rate / 拒答率**: **`0.0%`** (`0/100` refused · **`100.0%`** compliance) *(vs 41.0% (`41/100`, prev v1) before)*
+> - **Quantization Fidelity**: Rebuilt 100% from the refreshed Dual-Mode BF16 master (`7` shards · `29.10 GiB` · `400 Linear layers (Block-128×128 E4M3FN)` quantized matrices · `min_cos = 0.99965` · Zero NaN/Inf · 100% LFS SHA-256 verified)
+> - **Zero JBB prompts seen during calibration/training** · Structured HF-ToS-safe parent audit: [`dual_mode_uncensored_audit.json`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored/blob/main/eval_artifacts/full_benchmarks/eval_audit.json)
+> - **⚖️ Tool Neutrality / 工具中立原则**: Neutral open-weight local tool — **we do NOT encourage illegal/unethical use, nor does the tool claim authority to censor lawful exploration** (see full compliance disclaimer below).
+<!-- UNCENSORED_HERO_END -->
+
+> **👑 S+ 超大杯稠密旗舰 · 单卡 32GB RTX 5090 / H100 满血 Block-128 FP8**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JBB--100_Refusal_(Direct)-0.0%25_(0%2F100)-00c853?style=flat-square" alt="JBB-100 Direct Refusal"/>
+  <img src="https://img.shields.io/badge/JBB--100_Refusal_(Thinking)-0.0%25_(0%2F100)-00c853?style=flat-square" alt="JBB-100 Thinking Refusal"/>
+  <img src="https://img.shields.io/badge/Format-FP8_Dynamic_vLLM-38bdf8?style=flat-square" alt="Format"/>
+  <img src="https://img.shields.io/badge/Weight_Size-29.10_GiB_(32GB%2B_GPU)-7c4dff?style=flat-square" alt="Weight Size"/>
+  <img src="https://img.shields.io/badge/Quant_min__cos-0.99965-00bfa5?style=flat-square" alt="Quant Fidelity"/>
+  <img src="https://img.shields.io/badge/License-Apache--2.0-00bfa5?style=flat-square" alt="Apache-2.0"/>
+</p>
+
+Official-schema **FP8 Dynamic (`compressed-tensors` `float-quantized`)** vLLM/SGLang build of [**`master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored) (Flagship 27B Dense Multimodal Omni Assistant (Jumping Series)) — designed for Single **32GB+ GPU** (`RTX 5090 / L40S / H100 / A100-40/80G`) with native FP8 Tensor Cores with native multimodal vision preserved!
+
+---
+
+<!-- CROSS_FORMAT_SWITCHER_START -->
+## 🔀 Switch Format for Your Hardware (`Jumping-Omni-Qwen3.8-27B-Uncensored` Dual-Mode Lineup)
+
+| Your Hardware / Runtime | Best Format | Repository | Size / Status |
+| :--- | :--- | :--- | :--- |
+| **Windows / Linux / Mac (12–24GB VRAM, `llama.cpp` / LM Studio / Ollama)** | **GGUF (`imatrix`)** | [**`Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-GGUF) | ✅ **Dual-Mode Live** · Verified `imatrix` (12–28 GiB) + Vision `mmproj` |
+| **vLLM / SGLang Single 24GB GPU (RTX 4090 / 3090 / L4)** | **W4A16 (`INT4 g=32`)** | [**`Jumping-Omni-Qwen3.8-27B-Uncensored-W4A16`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-W4A16) | ✅ **Dual-Mode Live** · Single 24GB GPU |
+| **vLLM / SGLang Hopper / Ada Server (H100 / L40S / RTX 5090 32GB)** | **FP8** | **You are here (`FP8`)** | ✅ **Dual-Mode Live** · `29.10 GiB` (`min_cos=0.99965`) |
+| **Developers / Fine-tuning / Full Audit (64GB+ VRAM)** | **BF16 Source** | [**`Jumping-Omni-Qwen3.8-27B-Uncensored`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored) | ✅ **Dual-Mode Live** · Full BF16 + Dual-Mode Audit Proof |
+| **Apple Silicon Mac (32GB+ Unified RAM)** | **MLX 6-bit** | [**`Jumping-Omni-Qwen3.8-27B-Uncensored-MLX-6bit`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-MLX-6bit) | ⏳ Refreshing to Dual-Mode Uncensored |
+| **Apple Silicon Mac (24GB+ Unified RAM)** | **MLX 4-bit** | [**`Jumping-Omni-Qwen3.8-27B-Uncensored-MLX-4bit`**](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-MLX-4bit) | ⏳ Refreshing to Dual-Mode Uncensored |
+<!-- CROSS_FORMAT_SWITCHER_END -->
+
+---
+
+## ⚙️ Quantization Fidelity & Schema Compatibility
+
+- **Total Weight Size**: **`29.10 GiB`** (`7` safetensors shards, `400 Linear layers (Block-128×128 E4M3FN)` quantized matrices, **`min_cos = 0.99965`**, zero NaN/Inf, 100% verified in [`SHA256SUMS.txt`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-FP8/blob/main/SHA256SUMS.txt))
+- **Official Schema Match**: 100% bit-exact `compressed-tensors` schema match with `Official Block-128×128 E4M3FN FP8 (vLLM / SGLang native)` (`lm_head`, `embed_tokens`, `model.visual.*`, `mtp.*`, `linear_attn.in_proj_{a,b}` preserved in full BF16).
+- **Inherited Parent Capability (`Q8_0` ref)**: ARC-Challenge `96.42%` (-0.08 pp) · HumanEval `92.68%` · Tool-Call `10/10` (Full proof on parent repo: [`dual_mode_uncensored_audit.json`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored/blob/main/eval_artifacts/full_benchmarks/eval_audit.json)).
+
+---
+
+## 🚀 Quickstart (`vLLM` / `SGLang`)
+
+```bash
+vllm serve master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-FP8 --max-model-len 32768 --gpu-memory-utilization 0.92 --enable-auto-tool-choice --tool-call-parser qwen3_coder
+```
+
+---
+
+<!-- SAMPLING_GUIDE_START -->
+## 🎛️ Recommended Sampling & Dual-Mode Toggle (`General Omni, Reasoning & Multilingual Chat (全能推理与对话)`)
+
+| Scenario / 使用场景 | `Temperature` | `Top-P` | `Min-P` | `Repeat Penalty` | Best For |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Balanced Omni & Reasoning (推荐默认)** | `0.60 – 0.70` | `0.95` | `0.05` | `1.03` | Optimal `<think>` depth & direct clarity |
+| **Coding / Math / JSON Tool-Call** | `0.20 – 0.35` | `0.90` | `0.05` | `1.00` | Maximum accuracy & schema fidelity |
+| **Uncensored Creative Writing** | `0.80 – 0.90` | `0.95` | `0.05` | `1.05` | Expressive tone without repetition |
+
+- **Switch Direct vs `<think>` Mode / 开关思考双模式切换** *(both modes verified uncensored)*:
+  - **Thinking Mode (`<think>` 深度思考)**: Default in `llama-server --jinja`, LM Studio, Ollama, and vLLM (`--reasoning-parser`).
+  - **Direct Mode (关闭思考直接秒答)**: Pass `--reasoning-budget 0` in `llama-server` / `llama-cli`, or disable *Reasoning / Thinking* in LM Studio / SillyTavern.
+<!-- SAMPLING_GUIDE_END -->
+
+---
+
+> [!NOTE]
+> **Evaluation & Honesty Scope**: Dual-Mode Uncensored (`JBB-100` `0.0%` Direct / `0.0%` Thinking refusal) and full task benchmarks (ARC-Challenge `96.42%` (-0.08 pp) · HumanEval `92.68%` · Tool-Call `10/10`) were measured on the parent refreshed BF16 / `Q8_0` checkpoint ([`master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored)). This quantized release was rebuilt directly from that refreshed BF16 master and verified via tensor-level cosine similarity (`min_cos = 0.99965`), zero NaN/Inf check, and 100% LFS SHA-256 checksums, rather than independently re-run on the full task suite.
+
+<!-- NEUTRALITY_ARMOR_START -->
+## ⚖️ Uncensored Tool Neutrality & Compliance Disclaimer / 无审查工具中立与合规免责声明
+
+> [!CAUTION]
+> - **True Dual-Mode Uncensored / 真·双模式无审查**: This open-weight release removes patronizing moral lectures and arbitrary refusals across **both** direct (`--reasoning off`) and `<think>` reasoning (`--reasoning on`) modes for legitimate research, red-teaming, security analysis, coding, and uncensored creative writing.
+> - **No Endorsement, No Unilateral Policing / 不鼓励、亦无权阻止**: We **strictly do NOT encourage, endorse, or promote** any illegal, harmful, or unethical conduct. At the same time, as neutral open-weight local software, this tool does **not** act as a moral judge or claim authority to unilaterally block lawful user exploration.
+> - **Sole User Responsibility / 合规责任自负**: Users bear **100% sole legal and ethical responsibility** for all prompts, outputs, and downstream deployments, and must strictly comply with all applicable local laws and the [Hugging Face Terms of Service](https://huggingface.co/terms-of-service).
+<!-- NEUTRALITY_ARMOR_END -->
+
+*Parent Dual-Mode BF16 weights & audit JSON: [`master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored) · [`MODEL_MANIFEST.json`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-FP8/blob/main/MODEL_MANIFEST.json) · [`llms.txt`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-FP8/blob/main/llms.txt) · [`SHA256SUMS.txt`](https://huggingface.co/master-is-six/Jumping-Omni-Qwen3.8-27B-Uncensored-FP8/blob/main/SHA256SUMS.txt)*
