@@ -1,0 +1,85 @@
+---
+base_model: Qwen/Qwen3.8-27B
+license: apache-2.0
+pipeline_tag: text-generation
+library_name: gguf
+tags:
+  - gguf
+  - pascal
+  - sm61
+  - dp4a
+  - imatrix
+  - q4_k
+  - q6_k
+  - q8_0
+  - llama-cpp
+  - sfnx
+  - polystrata
+---
+
+# Qwen3.8-27B-Pascal-GP102-GGUF
+
+Audited **NVIDIA Pascal (`sm_61`, `GP108` -> `GP102`)** GGUF release of [**`Qwen/Qwen3.8-27B`**](https://huggingface.co/Qwen/Qwen3.8-27B), produced by [**Pascal `sm_61` 18-Model LLM Training & Audited K-Quant Factory**](https://github.com/Hypo30285/Pascal-sm61-LLM-Training-Factory).
+
+- **Target Hardware Tier:** Tier 4 (`GP102` / `GP104` Dual or 24 GB Single)
+- **Audit Gate:** [`pascal_gguf_audit.py`](https://github.com/Hypo30285/Pascal-sm61-LLM-Training-Factory/blob/main/scripts/pascal_gguf_audit.py) **PASS — `0` `BF16`, `0` `F16`, `0` `IQ*`, `0` `Q3_K`, `0` `Q5_K`, `0` `MXFP4`** + `SHA256SUMS`
+
+---
+
+### What Was Done to `Qwen3.8-27B-Pascal-GP102-GGUF` (Coding `imatrix` + Strict K-Quant Audit — Zero Weight Fine-Tuning)
+
+1. **Zero Gradient Training (`do_lora = False`):** No LoRA or RL updates were applied to [`Qwen/Qwen3.8-27B`](https://huggingface.co/Qwen/Qwen3.8-27B). Keeping the upstream weights untouched avoids catastrophic forgetting or behavioral drift while converting native checkpoints (including `MXFP4` where present) cleanly for Pascal.
+2. **Coding & Tool-Calling `llama-imatrix` Calibration:** Calibrated importance activations over our leakage-checked `~630K`-token `imatrix_pascal_coding.txt` corpus (`40%` Python/C++17/CUDA `sm_61`, `25%` `<tool_call>`/JSON, `20%` math/reasoning, `15%` prose) so `Q4_K`/`Q6_K` rounding preserves high-energy coding and tool-calling weights.
+3. **Strict Pascal `sm_61` Linear K-Quantization & Audit:** Quantized exclusively to even-bitwidth linear K-quants (`Q4_K`, `Q6_K`, `Q8_0`) with `F32` norms/routers and verified **0 banned tensors** via [`pascal_gguf_audit.py`](https://github.com/Hypo30285/Pascal-sm61-LLM-Training-Factory/blob/main/scripts/pascal_gguf_audit.py) + `SHA256SUMS`.
+
+---
+
+## Why This Pipeline Exists for NVIDIA Pascal (`sm_61`) & Older `AVX1` Hosts
+
+Standard community GGUFs are typically tuned for Ampere/Hopper Tensor Cores and modern `AVX2`/`AVX-512` CPUs, leaving critical performance and accuracy gaps on Pascal (`GT 1030`, `GTX 1050 Ti`, `Quadro P2000/P2200`, `GTX 1070/1080`, `Quadro P5000`, `GTX 1080 Ti`, `Tesla P40`, `Quadro P6000`) and Ivy Bridge (`AVX1+F16C`, zero `AVX2`/`FMA`/`BMI2`) workstations:
+
+| Pipeline Layer | What It Changes | Why It Matters on Pascal `sm_61` |
+| :--- | :--- | :--- |
+| **1. Strict Linear K-Quant Profile & Audit** (`pascal_quantize.py` + `pascal_gguf_audit.py`) | Enforces **only** linear even-bitwidth `Q4_K`, `Q6_K`, `Q8_0` weights + `F32` norms/routers (`0` `BF16`/`F16`/`IQ*`/`Q3_K`/`Q5_K`/`MXFP4`) | Pascal `sm_61` has **zero Tensor Cores** and a **`1:64` native FP16 rate**, while supporting fast **INT8 `__dp4a`**. `block_q4_K` (`144 B`, `qs[128]`) aligns cleanly to **`128 B` GPU cache lines** and unpacks linear 4-bit nibbles in **2 ALU ops** before `__dp4a` (avoiding 9-op `IQ4_XS` lookup tables and extra `Q5_K` bitmask traffic). |
+| **2. Coding & Tool-Calling `imatrix` Calibration** (`llama-imatrix`) | Passes `~630K` leakage-checked tokens (`40%` Python/C++17/CUDA `sm_61`, `25%` `<tool_call>`/JSON, `20%` math, `15%` prose) to compute Fisher/activation importance weights | Guides `Q4_K`/`Q6_K` rounding away from weights most sensitive to syntax, tool schemas, and structured outputs — recovering quantization accuracy with **zero base-model drift**. |
+| **3. Targeted LoRA / Fake-`Q4_K` QAT-LoRA** | Runs coding/`<tool_call>` LoRA SFT on selected Worker Bees, and **Fake-`Q4_K` STE QAT-LoRA** on sparse MoE flagships (`Q4R 35B`, `Gemma-4-26B-A4B`, `Flint-v1.1`, `Ornith-1.5-35B`); intentionally skipped on base models where zero-drift conversion is preferred | Teaches attention and routing layers to compensate for `Q4_K` quantization noise and reinforces strict `<tool_call>` JSON formatting. |
+| **4. Execution-Reward GRPO & `DFlash2`** (Sparse MoE Flagships) | Compiler-verified Python/C++17 rewards + `<tool_call>`/`</think>` RL, plus `DFlash2` draft distillation (`Q4R 35B`) | Improves executable single-shot/self-repair code generation and speculative draft acceptance on Pascal `sFNX`. |
+
+---
+
+## Matched Pascal `sm_61` Inference Engines
+
+Full launch recipes across all 4 hardware quadrants: [**`ENGINE_MODEL_MATRIX.md`**](https://github.com/Hypo30285/Pascal-sm61-LLM-Training-Factory/blob/main/ENGINE_MODEL_MATRIX.md).
+
+| Hardware Quadrant | Recommended Pascal (`sm_61`) Engine(s) | Notes |
+| :--- | :--- | :--- |
+| **Single-GPU In-VRAM** (`<= 23.0 GiB`) | Custom `ik_llama.cpp` (`sm_61`), Custom `llama.cpp`, [`Pascal-GP102-sFNX-Port`](https://github.com/Hypo30285/Pascal-GP102-sFNX-Port) | Fastest zero-offload path (`Quadro P6000 24 GB (`Q4_K`/`Q6_K`), Dual GTX 1080 Ti, Tesla P40`) |
+| **Single-GPU Out-of-VRAM** (`4–16 GB` + Host RAM) | [**`PolyStrata`** (`strata-poly`)](https://github.com/Hypo30285/PolyStrata-on-13-year-old-Z420-with-RTX-1050Ti-4GB) | Required for any weights exceeding single-card VRAM (`PeerExpertCache` + Harmonic PLL) |
+| **Multi-GPU In-VRAM** (`<= 44.5 GiB` Dual P6000/P40) | [`Q4R sFNX Race`](https://github.com/Hypo30285/Qwen4-35B-A3B-Pascal-GP102-sFNX-Race), [`Qwen3.8-27B sFNX`](https://github.com/Hypo30285/Qwen-3.8-27B-Dense-sFNX-DFlash2-Inference-Engine), `ik_llama.cpp` | Dual-GPU TP=2 BAR1 P2P Ring & layer split with full KV headroom |
+| **Multi-GPU Out-of-VRAM** (`> 44.5 GiB`) | **`PolyStrata`** Dual-GPU `PeerExpertCache` + `sm61-fnx-moe` | Required whenever model + `131K` KV exceeds `44.5 GiB` usable dual-card VRAM |
+
+---
+
+## Audited GGUF Files in This Repository
+
+| File | Tensor Layout | Size | Recommended Pascal Fit |
+| :--- | :--- | :---: | :--- |
+| `qwen38_27b-pascal_q4k.gguf` | Q4_K weights + Q6_K embd/out + F32 norms/routers | `14.94 GiB` | Lowest VRAM fit — Quadro P6000 24 GB (`Q4_K`/`Q6_K`), Dual GTX 1080 Ti, Tesla P40 |
+| `qwen38_27b-pascal_q6k.gguf` | Q6_K weights/embd + Q8_0 out + F32 norms/routers | `21.18 GiB` | Balanced near-BF16 precision for 8–24 GB Pascal GPUs |
+
+> **Honest Verification Scope:** Every GGUF shard in this repository passed automated binary tensor inspection (`pascal_gguf_audit.py`) confirming strict linear K-quants + `F32` norms/routers (`banned=0`) and includes a matching entry in `SHA256SUMS`. On-hardware HP Z420 (`GP102` / `GP106` / `GP107` / `GP108`) prefill/decode tok/s and `coding_eval_v1` evaluations are conducted after cloud batch completion and logged in the upstream factory repository.
+
+---
+
+## Quickstart & Integrity Check
+
+```bash
+# 1. Verify download integrity
+sha256sum -c SHA256SUMS
+
+# 2. Run on Pascal-tuned llama.cpp / sFNX / PolyStrata (FlashAttention + KV reuse)
+./llama-server -m qwen38_27b-pascal_q4k.gguf -ngl 999 -fa on -c 32768 --host 127.0.0.1 --port 8080
+```
+
+- **Training Scripts & Notebooks:** [https://github.com/Hypo30285/Pascal-sm61-LLM-Training-Factory](https://github.com/Hypo30285/Pascal-sm61-LLM-Training-Factory)
+- **Build Manifests & Calibration Corpus Metadata:** [`Beer-Gut-Boomer/pascal-training-checkpoints`](https://huggingface.co/Beer-Gut-Boomer/pascal-training-checkpoints) *(private staging archive for factory runs)*

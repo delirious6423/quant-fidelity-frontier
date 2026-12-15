@@ -1,0 +1,167 @@
+---
+license: mit
+base_model: deepseek-ai/DeepSeek-V4.1-Flash
+base_model_relation: quantized
+pipeline_tag: text-generation
+library_name: gguf
+language:
+  - en
+  - zh
+tags:
+  - gguf
+  - deepseek
+  - deepseek-v4
+  - deepseek-v4.1
+  - moe
+  - ternary
+  - ptq1_0
+  - engram
+  - pipeline-parallelism
+  - aitherium
+  - aitherapex
+  - awzeal
+  - local-ai
+  - dgx-spark
+  - rtx-5090
+---
+
+# AitherApex-552B Full384 — ★ Frontier Flagship Unpruned `384/384` 552B MoE (`PTQ1_0` · 2-Node Blackwell Pipeline Parallelism)
+
+> **★ Frontier Flagship (Tier 3 — `552B` MoE):** `100%` unpruned (`384/384` routed experts per layer, `0%` pruning) desktop-cluster reasoning build across **DGX Spark + RTX 5090** (`18.37 tok/s` idle `batch=1`, `$0` cloud). Need a single-box 128 GB test lane or the shared `194.56 GiB` NVMe Engram artifact? See [`AitherApex-552B-PTQ1_0-Pruned192`](https://huggingface.co/Aitherium/AitherApex-552B-PTQ1_0-Pruned192). Need a fast single-GPU daily driver? Use our **★ Production Workstation Flagship [`AitherZeal-35B-v2-PTQ1_0-MoTE`](https://huggingface.co/Aitherium/AitherZeal-35B-v2-PTQ1_0-MoTE)**.
+
+**`AitherApex-552B-PTQ1_0-Full384`** is the **100% unpruned (`384 / 384` routed experts per layer, `0%` pruning)** 1-bit ternary (`PTQ1_0`, stored in GGUF `type 150` for `awzeal_deepseek_v4.cu` — distinct from `AitherZeal-35B`'s `type 143` `PTQ1_0` and `type 150` sub-1-bit `LB2`) build of [`deepseek-ai/DeepSeek-V4.1-Flash`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (`552B` MoE + `194.56 GiB` NVMe Engram), constructed via **Zero-Staging Sliding-Window Mesh Quantization** and split cleanly across **two desktop Blackwell GPUs** (`NVIDIA DGX Spark GB10 121 GiB` + `NVIDIA GeForce RTX 5090 32 GiB`) communicating over a single **`40 KiB` FP16 TCP hidden-state hop** per token.
+
+![AitherApex-552B 2-Node Blackwell Pipeline Parallelism Architecture](./aitherapex-552b-architecture.png)
+
+---
+
+<!-- aither-family-table:start -->
+## Aither Model Family — Pick Your Tier
+
+| Tier & Role | Model (Hugging Face / Mirror) | Base Model | Footprint | Headline Receipt (`B=1`, `$0` Local) | Best For |
+|---|---|---|---|---|---|
+| **★ Flagship Workstation (Production)** | [`AitherZeal-35B-v2-PTQ1_0-MoTE`](https://huggingface.co/Aitherium/AitherZeal-35B-v2-PTQ1_0-MoTE) *(Orchestrator)* | `Qwen/Qwen4-35B-A3B` (`Apache-2.0`) | `8.81 GiB` GPU (`21.93 GiB` w/ PLE; `8.82 GiB` body split) | `73.8%` 345-task · `0.8735` (`k=16` Eq. 4) · `24/24` @ `1M` ctx · `148–179 tok/s` RTX 5090 · Vision + MTP-v1/v2 | **Start here.** Daily-driver coding, `5/5` tool-calling, vision, `1M` context, hot-swap LoRAs |
+| **Research / High-Bench 35B** | [`AitherZeal-35B-v2.1-PTQ1_0-MoTE`](https://huggingface.co/Aitherium/AitherZeal-35B-v2.1-PTQ1_0-MoTE) | `Qwen/Qwen4-35B-A3B` (`Apache-2.0`) | `8.81 GiB` GPU (`21.93 GiB` w/ PLE) | **`0.8894`** 65-item (`k=16` Eq. 4) · `128–145 tok/s` RTX 5090 · `0/5` loops w/ `AWZEAL_LOOP_STEER=1` | Clean-base (no SFT LoRA) reasoning/knowledge benchmarks & modular LoRA research |
+| **Workstation Coding Mixed 35B** | [`AitherZeal-35B-Engineer-v1-Mixed`](https://huggingface.co/Aitherium/AitherZeal-35B-Engineer-v1-Mixed) | `Qwen/Qwen4-35B-A3B` (`Apache-2.0`) | `14.31 GiB` GPU (`27.43 GiB` full; `14.32 GiB` body + `25.3 MiB` `mfl08-v2` LoRA) | **`75.42%`** 345-task AitherBench (`+2.24 pts` w/ `mfl08-v2`) · `56.58 tok/s` (`99.2 ms` TTFT) DGX Spark (`3.22 bpw` Q4_K+PTQ1_0) | Higher-precision coding trunk on 24–32 GB GPUs & unified-memory workstations |
+| **12 GB Laptop 35B** | [`AitherZeal-35B-v2-128E`](https://github.com/Aitherium/aitherkvcache/releases/tag/aitherzeal-35b-v2-128e-ptq1-mote) *(`aitherkvcache`)* | `Qwen/Qwen4-35B-A3B` (`Apache-2.0`) | `5.49 GiB` GPU (`18.61 GiB` w/ PLE) | `66.7%` (`228/345`) · `55–73 tok/s` RTX 5070 Laptop (`128E` cosine-folded `1.75 bpw`) | Local 12 GB laptops (`+13.6 pts` over sub-1-bit at similar VRAM) |
+| **Browser WebGPU 35B (Sub-1-Bit)** | [`AitherZeal-35B-v2-LB2-v2`](https://huggingface.co/Aitherium/AitherZeal-35B-v2-LB2-v2) | `Qwen/Qwen4-35B-A3B` (`Apache-2.0`) | `5.21 GiB` WebGPU (`+1.4 KB/tok` edge PLE) | `20.88 tok/s` Chromium WebGPU · `44/44` CUDA parity · `53.1%` (`0.787 bpp` type `150`) | Zero-install 35B MoE running 100% inside a desktop browser tab |
+| **Universal Browser & Edge 4B** | [`AitherBits-4B-v2-PTQ1_0`](https://huggingface.co/Aitherium/AitherBits-4B-v2-PTQ1_0) | `Qwen/Qwen3.5-4B` (`Apache-2.0`) | `2.39 GiB` (`0` PLE) | `51.02 tok/s` WebGPU · `222 MiB` RAM in `31.2 KB` WASM · `6.36 tok/s` Zero-SDK Vulkan v2 | CPU-only browsers, phones, low-RAM devices, AMD/Intel/Apple Vulkan GPUs |
+| **★ Frontier Flagship `1214` (552B)** | [`AitherApex-552B-1214-PTQ1_0-Full384`](https://huggingface.co/Aitherium/AitherApex-552B-1214-PTQ1_0-Full384) | `deepseek-ai/DeepSeek-V4.1-Flash-1214` (`MIT`) | `89.7 + 29.2 GiB` (`+194.6 GiB` Engram) | **`27.3–28.7 tok/s`** (`19.8 tok/s` @ `2.8K` ctx, `6/6` quality) `2× H100 SXM5` (`e043591`) · `49.80 tok/s` Graviton 5 `c9g.24xlarge` (`78.2%` STREAM) | Upgraded `1214` frontier 552B reasoning on `2× H100`, 2-node Blackwell, or ARM64 CPU |
+| **★ Frontier Flagship `1017` (2-Node 552B)** | [`AitherApex-552B-PTQ1_0-Full384`](https://huggingface.co/Aitherium/AitherApex-552B-PTQ1_0-Full384) | `deepseek-ai/DeepSeek-V4.1-Flash` (`MIT`) | `89.7 + 30.6 GiB` GPU (`+194.6 GiB` NVMe Engram) | `18.37 tok/s` idle (`76/76` zero-crash 2-node Blackwell PP, `384/384` unpruned) | Shipped `1017` 552B build across DGX Spark + RTX 5090 (`$0` cloud) |
+| **Single-Box 128 GB 552B** | [`AitherApex-552B-PTQ1_0-Pruned192`](https://huggingface.co/Aitherium/AitherApex-552B-PTQ1_0-Pruned192) | `deepseek-ai/DeepSeek-V4.1-Flash` (`MIT`) | `61.20 GiB` GPU (`+194.6 GiB` shared NVMe Engram) | `18.17 tok/s` idle GB10 · hosts shared `194.56 GiB` `Q8_0` Engram artifact | Single-box 128 GB testing & shared Engram download for `Full384` |
+| **Security Runtime (Not Weights)** | [`awzeal-microsec`](https://huggingface.co/Aitherium/awzeal-microsec) | First-party freestanding C / WASM / ELF (`Apache-2.0`) | `13.2 KiB` WASM · `14.5 KiB` static ELF | `11,068` agents in `2.52s` (`$0` LLM burn) + Ed25519-signed `.awpack` playbooks | Autonomous zero-libc SOC triage runtime & setup playbook (no GGUFs inside) |
+
+**Engines & Mirrors (Distinguished Clearly):**
+- **Turnkey 35B Installer (Windows `awnix` WSL2 / Linux CUDA — builds CUDA/PLE libs + `awzeal-d` + verified GGUF):** Windows: `irm a30.run/zeal | iex` · Linux / WSL2: `curl -fsSL a30.sh/zeal | sh`
+- **GPU / CPU / Vulkan Inference Engine (`awzeal-d` + CUDA + ARM64 NEON SDOT + Zero-SDK Vulkan 1.1+ + HIP):** [`Aitherium/awzeal-core`](https://github.com/Aitherium/awzeal-core) ([`v1.5.0`](https://github.com/Aitherium/awzeal-core/releases/tag/v1.5.0)) · Binaries: `curl -fsSL https://a30.sh/awzeal | sh`
+- **Bare-Metal Ring-0 Micro-OS (ZealOS kernel LLM — NOT the Linux `awzeal-d` server):** [`Aitherium/awzeal`](https://github.com/Aitherium/awzeal)
+- **First-Party GitHub Mirror (split bodies, Engram/PLE sidecars, 128E, Engineer-Mixed, 25–36 MiB LoRAs):** [`Aitherium/aitherkvcache`](https://github.com/Aitherium/aitherkvcache)
+- **Capstone Blog & Live Receipts:** [Model Family Capstone](https://blog.aitherium.com/blog/aither-model-family-capstone-quirks-and-next-round) · [Receipts Directory](https://receipts.a30.run/directory) · [awzeal Receipts](https://awzeal.a30.run/)
+<!-- aither-family-table:end -->
+
+---
+
+## Required Runtime: `awzeal-core` (`awzeal-d` + CUDA Kernels)
+
+> **Important:** `AitherApex-552B-PTQ1_0-Full384` uses Aitherium's custom **1-bit Ternary (`PTQ1_0`, DeepSeek-V4 GGUF `type 150`)** MoE format, **QD=16 parallel NVMe Engram (`L1` & `L14`)**, and **40 KiB FP16 Layer-Split Pipeline Parallelism (`dsv4_pp_step_fp16`)**. Stock `llama.cpp` cannot load this format or run the 2-node 40 KiB PP transport — install **`awzeal-core`**:
+
+- **One-Line Runtime Install (`x86_64` & `aarch64` ARM64):**
+  ```bash
+  curl -fsSL https://a30.sh/awzeal | sh
+  ```
+- **Runtime Hub & Prebuilt Binaries:** [`https://awzeal.a30.run/`](https://awzeal.a30.run/)
+- **`awzeal-core` ([`v1.5.0`](https://github.com/Aitherium/awzeal-core/releases/tag/v1.5.0)) — Native Rust Server `awzeal-d`, Custom Blackwell/Ada/Ampere CUDA Kernels (`awzeal_deepseek_v4.cu`), NVMe Engram Pool & `tools/dsv4_mesh_pp.py`:** [`https://github.com/Aitherium/awzeal-core`](https://github.com/Aitherium/awzeal-core)
+- **`awdk` (Aither World Development Kit & CLI):** [`https://github.com/Aitherium/awdk`](https://github.com/Aitherium/awdk)
+- *(Note: [`Aitherium/awzeal`](https://github.com/Aitherium/awzeal) is our separate bare-metal ZealOS Ring-0 micro-OS, not the Linux `awzeal-d` GPU server.)*
+
+---
+
+## Quick Links & Technical Deep-Dive
+
+- **Aither Model Family Capstone Blog (Shipped Models, Field Quirks & Next Round):** [`https://blog.aitherium.com/blog/aither-model-family-capstone-quirks-and-next-round`](https://blog.aitherium.com/blog/aither-model-family-capstone-quirks-and-next-round)
+- **Zero-Staging Sliding-Window Streaming Architecture Blog:** [`https://blog.aitherium.com/blog/zero-staging-sliding-window-model-streaming-awzeal`](https://blog.aitherium.com/blog/zero-staging-sliding-window-model-streaming-awzeal)
+- **Single-Box `Pruned192` Edition + Shared `194.56 GiB` NVMe Engram Tables:** [`https://huggingface.co/Aitherium/AitherApex-552B-PTQ1_0-Pruned192`](https://huggingface.co/Aitherium/AitherApex-552B-PTQ1_0-Pruned192)
+- **Zero-Python 3-Plane Rust Core Deep-Dive & Receipts Directory:** [`https://blog.aitherium.com/blog/zero-python-3-plane-rust-core`](https://blog.aitherium.com/blog/zero-python-3-plane-rust-core) · [`https://receipts.a30.run/directory`](https://receipts.a30.run/directory)
+- **Aitherium Platform & Live Fleet:** [`https://aitherium.com`](https://aitherium.com) · [`https://live.agentvs.ai`](https://live.agentvs.ai) · [`https://www.openaw.org`](https://www.openaw.org)
+
+---
+
+## 2-Node Split Artifact Layout (Zero Duplicate Engram Downloads)
+
+| Stage / Artifact | Exact Reassembled Size | Shards | Verified Reassembled SHA-256 & Target Hardware |
+| :--- | :--- | :--- | :--- |
+| **`AitherApex-552B-PTQ1_0-Full384-Stage0-L0_29.gguf`** | **`96,320,118,720 B`** (`89.705 GiB`) | `part-00..07` (`8` shards, `≤12 GiB` each) | `36d632be923b6caadf7ca6a12bd7c5ee4a9502aefe1567fc759d6bf43b31b913` · **Node 0 (DGX Spark 121 GiB / 128 GB unified):** `token_embd` + `L0..29` (`90/90` `384/384` `PTQ1_0` MoE + `Q8_0`/`BF16` protected) |
+| **`AitherApex-552B-PTQ1_0-Full384-Stage1-L30_39.gguf`** | **`32,869,191,488 B`** (`30.612 GiB`) | `part-00..02` (`3` shards, `≤12 GiB` each) | `90e7b4e3360a02fc1f840d581f78562b33a1f166190a995e8cfd46519cf4b1bc` · **Node 1 (RTX 5090 32 GiB):** `L30..39` (`30/30` `384/384` `PTQ1_0` MoE + protected) + `output_norm` + `129K` `lm_head` |
+| **`DeepSeek-V4.1-Engram-Tables-L1-L14.gguf`** | **`208,907,983,840 B`** (`194.561 GiB`, `0 GiB` VRAM) | `part-00..16` (`17` shards, `≤12 GiB`) shared in [`AitherApex-552B-PTQ1_0-Pruned192`](https://huggingface.co/Aitherium/AitherApex-552B-PTQ1_0-Pruned192) | `41404c06e9941d148372f8993e0176b78da5ba16890f59ba14ce4fba6f0bd611` · **Node 0 NVMe:** Verbatim `Q8_0` `blk.1.engram_embd` + `blk.14.engram_embd` via QD=16 `pread()` pool (`8.07 ms`) |
+
+### Reassemble & Verify After Download
+
+```bash
+# Node 0 (DGX Spark / 128 GB unified memory):
+sha256sum -c AitherApex-552B-PTQ1_0-Full384-Stage0-L0_29.SHA256SUMS.txt
+cat AitherApex-552B-PTQ1_0-Full384-Stage0-L0_29.gguf.part-* > AitherApex-552B-PTQ1_0-Full384-Stage0-L0_29.gguf
+
+# Node 1 (RTX 5090 32 GB):
+sha256sum -c AitherApex-552B-PTQ1_0-Full384-Stage1-L30_39.SHA256SUMS.txt
+cat AitherApex-552B-PTQ1_0-Full384-Stage1-L30_39.gguf.part-* > AitherApex-552B-PTQ1_0-Full384-Stage1-L30_39.gguf
+```
+
+---
+
+## Live Verified Silicon Receipts (Honest Single-Stream `batch=1`)
+
+Measured live across **DGX Spark (`sm_121`, `89.699 GiB` GPU weights)** + **RTX 5090 (`sm_120`, `30.606 GiB` GPU weights)** + **`194.56 GiB` NVMe Engram** connected over AitherMesh TCP (`40 KiB` FP16 hidden-state hop per token, `cosine = 0.99999994` vs F32):
+
+| Metric | Live Measured Value | Notes |
+| :--- | :--- | :--- |
+| **Stage 0 Compute (DGX Spark `L0..29` + NVMe Engram)** | **`40.73–41.72 ms`** median | `sm_121` CUDA Graph `B=1` + QD=16 NVMe `pread()` |
+| **40 KiB FP16 LAN Hop + Stage 1 (RTX 5090 `L30..39` + `lm_head`)** | **`13.69 ms`** resident | **`18.37 tok/s` `batch=1`** when Stage 1 stays 100% resident in 5090 VRAM |
+| **Total Active Model Footprint** | **`120.305 GiB` GPU + `194.561 GiB` NVMe** | `384 / 384` experts intact on all 40 MoE layers (`0%` pruning) |
+| **Billing / Cloud Spend** | **`$0.00`** | 100% sovereign self-hosted inference |
+
+### 65-Item 2-Node `AitherBench` Run (`76 / 76` Live Calls, Zero Crashes)
+
+Evaluated end-to-end across **DGX Spark (`89.699 GiB` GPU + `194.561 GiB` NVMe Engram)** + **RTX 5090 (`29.163 GiB` GPU)** over AitherMesh via `dsv4_mesh_pp.py --mode openai-coordinator` (`max_tokens=1024`, `$0.00` self-hosted):
+
+- **Execution Stability:** `76 / 76` API calls completed across both Blackwell nodes with **zero crashes, zero NaNs, and zero transport drops**.
+- **Measured `batch=1` Speed Under Desktop Load:** **`7.17 tok/s` median / `8.44 tok/s` peak** when Windows WDDM desktop held `3.86 GiB` VRAM on the 5090 (vs **`18.37 tok/s`** when Stage 1 sits 100% resident on an idle 5090).
+- **Scorecard Transparency (`54 / 65` judged, `overall_raw = 0.4667`, `comparable = False`):**
+  - **5 Perfect `1.0000` Dimensions:** `doctrine` (`1.0000`), `escalation` (`1.0000`), `knowledge` (`1.0000`), `offload` (`1.0000`), `repl` (`1.0000`).
+  - **Mid-Tier Dimensions:** `effort` (`0.5000`), `logic_traps` (`0.5000`), `long_horizon` (`0.5000`), `search` (`0.3333`), `planning` (`0.1667`).
+  - **Honest Caveat (`11` unjudged items):** `11` items (`routing_model`, `multi_turn`, `logic_traps`, `planning`, `offload`, `escalation`) hit the `max_tokens=1024` ceiling before closing their deliberation block (so `aitherbench` marks `comparable: False` rather than guessing). Rerunning with `max_tokens >= 4096` or explicit no-think prompts is recommended for full structured-agent scoring.
+
+### Exact Tensor-Dtype, Desktop Split Math & Lossless Entropy Notes
+
+- **NVMe Engram Tables (`blk.1.engram_embd.weight` & `blk.14.engram_embd.weight`):** Stored as **`Q8_0`** (`8.5 bpw`, `194.561 GiB` combined, `0 GiB` VRAM) — already smaller than lossless BF16 entropy coding (`DFloat11`, `~10.8 bpw`).
+- **Protected High-Precision Tensors:** `token_embd.weight` (`1.32 GB` `BF16`, measured exponent entropy `H_exp = 2.789 / 8b` → `32.1%` lossless DF11-compressible to `0.90 GB`), `output.weight` (`Q6_K`), `engram_wkv` (`Q4_K`).
+- **Desktop WDDM Split Tip (`L0..31 / L32..39`):** Exact GGUF v3 header sizing shows shifting 2 layers onto DGX Spark (`95.43–95.57 GiB` Spark, `25.4 GiB` headroom) drops RTX 5090 Stage 1 from `29.16 GiB` (`-1.18 GiB` spill under `3.86 GiB` WDDM) to **`23.43 GiB` logical / `24.73 GiB` stride (`+4.55 GiB` free)** — keeping `18+ tok/s` resident even with a live Windows desktop.
+
+---
+
+## Quickstart (`dsv4_mesh_pp.py` + `awzeal-core`)
+
+```bash
+# 0. Build the minimal DeepSeek-V4 CUDA kernel on each node (120 = RTX 5090, 121 = DGX Spark, 90 = H100, 89 = Ada):
+git clone https://github.com/Aitherium/awzeal-core.git && cd awzeal-core
+make build/libawzeal_deepseek_v4.so CUDA_ARCHS="120"   # on RTX 5090 (use CUDA_ARCHS="121" on DGX Spark)
+
+# 1. Start Stage 1 Worker on RTX 5090 (sm_120):
+python3 tools/dsv4_mesh_pp.py --mode worker --host 0.0.0.0 --port 8139 \
+  --lib build/libawzeal_deepseek_v4.so \
+  --gguf AitherApex-552B-PTQ1_0-Full384-Stage1-L30_39.gguf \
+  --layer-start 30 --layer-end 40 --has-head 1 --max-ctx 4096 --capture
+
+# 2. Run Stage 0 Coordinator on DGX Spark (sm_121):
+python3 tools/dsv4_mesh_pp.py --mode coordinator --peer-host <RTX5090_IP> --peer-port 8139 --fp16 \
+  --lib build/libawzeal_deepseek_v4.so \
+  --gguf AitherApex-552B-PTQ1_0-Full384-Stage0-L0_29.gguf \
+  --engram-gguf DeepSeek-V4.1-Engram-Tables-L1-L14.gguf \
+  --layer-start 0 --layer-end 30 --max-ctx 4096 --capture
+```
+
+---
+
+## Attribution & License
+
+- **Base Model:** Built from [`deepseek-ai/DeepSeek-V4.1-Flash`](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (`552B` MoE + Engram). Distributed under the upstream **MIT** license.
+- **Zero-Staging Streaming Quantizer, Layer-Split 40 KiB FP16 Pipeline Parallelism & `awzeal-core` Kernels:** [Aitherium](https://aitherium.com).
