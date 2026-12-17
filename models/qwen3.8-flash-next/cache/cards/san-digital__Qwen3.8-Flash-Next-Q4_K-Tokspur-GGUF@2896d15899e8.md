@@ -1,0 +1,91 @@
+---
+license: other
+license_name: qwen-community-license-1.0
+license_link: https://huggingface.co/san-digital/Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF/blob/main/LICENSE
+base_model:
+  - Qwen/Qwen3.8-Flash-Next
+base_model_relation: quantized
+library_name: gguf
+pipeline_tag: text-generation
+tags:
+  - gguf
+  - apple-silicon
+  - metal
+  - tokspur
+  - qwen3.8-flash-next
+---
+
+# Qwen3.8 Flash-Next Q4_K for tokspur
+
+**Run the full 177B model on a Mac with 128 GB of unified memory.** Give Flash-Next a codebase to work through in Claude Code or Codex CLI. You can also [check a contract against your policies](https://tokspur.com/guides/review-a-contract/) and open the edits in Word.
+
+The 118.2 GB download includes all 512 routed experts and the built-in MTP drafter. The base GGUF holds the embeddings and vocabulary. The companion GPU file holds the rest of the model. You need both files and [tokspur](https://tokspur.com/).
+
+**Using a smaller Mac?** [Qwen4 with DFlash2](https://huggingface.co/san-digital/Qwen4-35B-A3B-tokspur-DFlash2) starts at 32 GB.
+
+## Run on your Mac
+
+[Install tokspur](https://tokspur.com/get-started/) on an Apple silicon Mac with macOS 26 or later. M1 to M4 Macs use Metal 3.2. For Metal 4 on M5, use macOS 27 or later.
+
+```sh
+tokspur --model flash-next pull
+tokspur --model flash-next serve --speed-preset
+```
+
+Already have the files? Keep the layout below and run `tokspur --model flash-next serve /path/to/model-folder --speed-preset`.
+
+In another terminal, run `tokspur --model flash-next key`. Use `tokspur` as the model name. Point Codex CLI at `http://127.0.0.1:18081/v1` or Claude Code at `http://127.0.0.1:18081`. [Client setup](https://tokspur.com/docs/integrations/agents/)
+
+## Files to keep together
+
+| File | Size | Contents |
+| --- | ---: | --- |
+| `Qwen3.8-Flash-Next-Q4_K.tokspur.gguf` | 85.9 GB | Planar Pack v3 with the GPU weights |
+| `Qwen3.8-Flash-Next-base.gguf` | 29.5 GB | Token embeddings, vocabulary, metadata and chat template |
+| `MTP/mtp-Qwen3.8-Flash-Next-shared-Q8_0.gguf` | 2.79 GB | The built-in MTP draft head |
+
+<details>
+<summary>File sizes and SHA-256 checksums</summary>
+
+| File | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `Qwen3.8-Flash-Next-Q4_K.tokspur.gguf` | 85,889,703,936 | `0967101337bbadc937e18a66b695a944bb1194f12d32bada66d6c0080fd51049` |
+| `Qwen3.8-Flash-Next-base.gguf` | 29,486,514,464 | `6e27f395dc7527953671f79f03b9554c6136062dbdc6128116f82e02d3cee36a` |
+| `MTP/mtp-Qwen3.8-Flash-Next-shared-Q8_0.gguf` | 2,786,568,256 | `5ff54097406a905cf3a724c709124ceb0e3e10235ee862298969e91c96fa96e6` |
+
+</details>
+
+## Give Flash-Next a million tokens
+
+The optional [DFlash2 drafter](https://huggingface.co/san-digital/Qwen3.8-Flash-Next-DFlash2) adds 1.21 GB. Keep your files in the same order and put each new question last. Flash-Next can reuse the part of the prompt it has already read.
+
+On M5 Macs with at least 128 GB and macOS 27 or later, try the experimental million-token window. Close other memory-heavy apps first. The limit includes the prompt and reply.
+
+```sh
+tokspur --model flash-next pull --dflash2
+tokspur --model flash-next serve --speed-preset --drafter dflash2 --shared-prefix-cache \
+  --context-length 1048576 --native-memory-gib 116 --kv-mode share --parked-lanes-mib 1024
+```
+
+## How fast is a follow-up?
+
+We asked 208 questions about 2 synthetic archives on a 128 GB M5 Max. Each archive held just over a million tokens. Both builds used DFlash2 and reused the text after the first question.
+
+| Build | Total time | Median cached reply | Exact answers |
+| --- | ---: | ---: | ---: |
+| [v0.12.0](https://github.com/san-digital/tokspur/releases/tag/v0.12.0) | 55m 10s | 931 ms | 122/208 |
+| [17th December 2026 test build](https://github.com/san-digital/tokspur/pull/42) | **24m 24s** | **435 ms** | **136/208** |
+
+The first answer took about 11 minutes per archive on the newer build. The median covers the 206 follow-ups. The newer build corrected 16 of v0.12.0’s mistakes and missed 2 questions that v0.12.0 answered correctly. [What we measured](https://tokspur.com/results/#flash-archive)
+
+## Coding speed
+
+With tokspur 0.11.0 and DFlash2, Flash-Next wrote 4 Rust programs at **232.4 tokens/s** across complete HTTP requests on a 128 GB M5 Max. Each reused 2,048 prompt tokens. All 4 compiled and passed execution tests. [Rust results and settings](https://tokspur.com/results/#flash-next-rust)
+
+## How it was made
+
+We converted Qwen's 131 original BF16 shards into Planar Pack v3. Routed experts use Q4_K while attention, routers and the output head retain Q8_0 or higher precision. Across 32 chunks of 2,048 tokens in `llama-perplexity`, this pack scored **4.539** perplexity against 4.565 for the 4-bit UD-Q4_K_XL reference, with 90.52% top-token agreement. [Original Qwen weights](https://huggingface.co/Qwen/Qwen3.8-Flash-Next/tree/34567a4712bc9766c4449e2e98e4468bfa24d915)
+
+## Licence
+
+The weights use the Qwen Community License 1.0. See sections 1 and 2 for commercial attribution thresholds and separate licensing for Model as a Service and AI Work Assistant products. The tokspur runtime uses Apache 2.0. [Weight licence](https://huggingface.co/san-digital/Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF/blob/main/LICENSE) | [Credits](https://huggingface.co/san-digital/Qwen3.8-Flash-Next-Q4_K-Tokspur-GGUF/blob/main/NOTICE) | [Custom engineering](https://tokspur.com/consulting/) | [Runtime on GitHub](https://github.com/san-digital/tokspur)
