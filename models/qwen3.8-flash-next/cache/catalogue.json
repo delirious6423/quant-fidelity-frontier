@@ -3,7 +3,7 @@
   "_id": "6a8edc2c225d22c0ee0fdab6",
   "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
   "lastModified": "2026-11-13T10:49:42.000Z",
-  "trendingScore": 37,
+  "trendingScore": 34,
   "sha": "f5d175de2cf7f720d45d6064019a81fcf056e986",
   "downloads": 9045536,
   "tags": [
@@ -41,7 +41,7 @@
   "_id": "6a9e86d1dab7f88030e2af20",
   "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
   "lastModified": "2026-09-29T10:28:23.000Z",
-  "trendingScore": 17,
+  "trendingScore": 16,
   "sha": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
   "downloads": 8400871,
   "tags": [
@@ -68,38 +68,10 @@
   "createdAt": "2026-09-07T09:41:37.000Z"
  },
  {
-  "_id": "6ac7c2c196215933e6db4535",
-  "id": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
-  "lastModified": "2026-12-16T21:29:15.000Z",
-  "trendingScore": 11,
-  "sha": "3c1a551a78413644741ed0057952b51e4d9df940",
-  "downloads": 34790,
-  "tags": [
-   "Model Optimizer",
-   "safetensors",
-   "qwen4_exp",
-   "nvidia",
-   "ModelOpt",
-   "Qwen3.8",
-   "quantized",
-   "FP4",
-   "fp4",
-   "image-text-to-text",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "8-bit",
-   "modelopt",
-   "region:us"
-  ],
-  "createdAt": "2026-10-08T16:20:17.000Z"
- },
- {
   "_id": "6a8ecac19808154a6906b9bd",
   "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
   "lastModified": "2026-12-17T07:30:47.000Z",
-  "trendingScore": 10.5,
+  "trendingScore": 11.2,
   "sha": "f82e5142add97d7e2d6279bc73527448dc36f9d7",
   "downloads": 252997,
   "tags": [
@@ -130,6 +102,34 @@
    "conversational"
   ],
   "createdAt": "2026-08-26T11:15:13.000Z"
+ },
+ {
+  "_id": "6ac7c2c196215933e6db4535",
+  "id": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
+  "lastModified": "2026-12-16T21:29:15.000Z",
+  "trendingScore": 11,
+  "sha": "3c1a551a78413644741ed0057952b51e4d9df940",
+  "downloads": 34790,
+  "tags": [
+   "Model Optimizer",
+   "safetensors",
+   "qwen4_exp",
+   "nvidia",
+   "ModelOpt",
+   "Qwen3.8",
+   "quantized",
+   "FP4",
+   "fp4",
+   "image-text-to-text",
+   "conversational",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "8-bit",
+   "modelopt",
+   "region:us"
+  ],
+  "createdAt": "2026-10-08T16:20:17.000Z"
  },
  {
   "_id": "6acbdd4b0fdd3575a61cc717",
@@ -886,6 +886,33 @@
   "createdAt": "2026-10-29T21:38:06.000Z"
  },
  {
+  "_id": "6ae5298d9baf2fc429d67def",
+  "id": "Jakevin/Qwen3.8-Flash-Next-mixed-mlx-K50-min3bit-oMLX",
+  "lastModified": "2026-11-01T13:49:59.000Z",
+  "trendingScore": 1,
+  "sha": "69187215507f754c672c164ceeecf5a8526c3c06",
+  "downloads": 460,
+  "tags": [
+   "mlx",
+   "safetensors",
+   "qwen4_exp",
+   "omlx",
+   "mixed-precision",
+   "quantized",
+   "pruned",
+   "3-bit",
+   "moe",
+   "apple-silicon",
+   "text-generation",
+   "conversational",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "region:us"
+  ],
+  "createdAt": "2026-10-30T23:34:37.000Z"
+ },
+ {
   "_id": "6aeb069b5ac774a3daa4d244",
   "id": "zephel01/Qwen3.8-Flash-Next-IQ3_M-16G64G-GGUF",
   "lastModified": "2026-11-16T23:30:14.000Z",
@@ -1230,33 +1257,6 @@
    "conversational"
   ],
   "createdAt": "2026-09-06T04:21:12.000Z"
- },
- {
-  "_id": "6aa3e55ae7162128b6eee82d",
-  "id": "apetersson/Qwen3.8-Flash-Next-Abliterated",
-  "lastModified": "2026-09-11T16:54:00.000Z",
-  "trendingScore": 0.7,
-  "sha": "89bb1c93f1954c3f53480527572f267ad43c1159",
-  "downloads": 1854,
-  "tags": [
-   "gguf",
-   "llama.cpp",
-   "qwen",
-   "abliterated",
-   "uncensored",
-   "refusal-removal",
-   "vision",
-   "video",
-   "image-text-to-text",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "region:us",
-   "imatrix",
-   "conversational"
-  ],
-  "createdAt": "2026-09-11T11:26:18.000Z"
  },
  {
   "_id": "6aaed541e87e84474bcd1db0",
@@ -1698,9 +1698,9 @@
  {
   "_id": "6a8efc3d35fc41f4d23f5dcb",
   "id": "infosave/Qwen3.8-Flash-Next-cmf",
-  "lastModified": "2026-10-17T21:46:46.000Z",
+  "lastModified": "2026-12-18T19:40:19.000Z",
   "trendingScore": 0,
-  "sha": "bdc853f4e5b28a3dcb0112d38b90fb6bbf0f2b3b",
+  "sha": "47d86227a440f1eb0f0932641822f003930c163f",
   "downloads": 4248,
   "tags": [
    "cortiq",
@@ -6212,6 +6212,33 @@
    "region:us"
   ],
   "createdAt": "2026-09-11T09:26:20.000Z"
+ },
+ {
+  "_id": "6aa3e55ae7162128b6eee82d",
+  "id": "apetersson/Qwen3.8-Flash-Next-Abliterated",
+  "lastModified": "2026-09-11T16:54:00.000Z",
+  "trendingScore": 0,
+  "sha": "89bb1c93f1954c3f53480527572f267ad43c1159",
+  "downloads": 1854,
+  "tags": [
+   "gguf",
+   "llama.cpp",
+   "qwen",
+   "abliterated",
+   "uncensored",
+   "refusal-removal",
+   "vision",
+   "video",
+   "image-text-to-text",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix",
+   "conversational"
+  ],
+  "createdAt": "2026-09-11T11:26:18.000Z"
  },
  {
   "_id": "6aa446ba5bf664c9616c76a6",
@@ -14684,33 +14711,6 @@
   "createdAt": "2026-10-30T23:12:05.000Z"
  },
  {
-  "_id": "6ae5298d9baf2fc429d67def",
-  "id": "Jakevin/Qwen3.8-Flash-Next-mixed-mlx-K50-min3bit-oMLX",
-  "lastModified": "2026-11-01T13:49:59.000Z",
-  "trendingScore": 0,
-  "sha": "69187215507f754c672c164ceeecf5a8526c3c06",
-  "downloads": 460,
-  "tags": [
-   "mlx",
-   "safetensors",
-   "qwen4_exp",
-   "omlx",
-   "mixed-precision",
-   "quantized",
-   "pruned",
-   "3-bit",
-   "moe",
-   "apple-silicon",
-   "text-generation",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "region:us"
-  ],
-  "createdAt": "2026-10-30T23:34:37.000Z"
- },
- {
   "_id": "6ae53ad37b5be2d991b43c29",
   "id": "bradharrison/Qwen3.8-Flash-Next-W4A8-INT4-PLE",
   "lastModified": "2026-12-06T16:05:37.000Z",
@@ -15891,9 +15891,9 @@
  {
   "_id": "6aeecaa5e0ea20813695f692",
   "id": "infosave/Qwen3.8-Flash-Next-hot-cmf",
-  "lastModified": "2026-11-07T14:40:09.000Z",
+  "lastModified": "2026-12-18T19:41:05.000Z",
   "trendingScore": 0,
-  "sha": "2c4a5c1e7a689f320f49f9cc7b1d6524779634ae",
+  "sha": "9883863738b8bb9219c368bf882ea53948fefc6e",
   "downloads": 22,
   "tags": [
    "cortiq",
@@ -16378,9 +16378,9 @@
  {
   "_id": "6af204319ba5237bdafcfeca",
   "id": "infosave/Qwen3.8-Flash-Next-Fast-Code-cmf",
-  "lastModified": "2026-11-12T20:27:41.000Z",
+  "lastModified": "2026-12-18T19:41:38.000Z",
   "trendingScore": 0,
-  "sha": "e685d2f886a58fdb352cb8397c12d3e89e3c92fa",
+  "sha": "dd984ae7250a9abe384165cb608f1cc40a18f449",
   "downloads": 31,
   "tags": [
    "cortiq",
@@ -21385,7 +21385,7 @@
  },
  {
   "_id": "6b24d59dc9589b855b1d1ebd",
-  "id": "kusuriya-labs/Huihui-Qwen3.8-Flash-Next-abliterated-EXL3-INT8",
+  "id": "kusurichan/Huihui-Qwen3.8-Flash-Next-abliterated-EXL3-INT8",
   "lastModified": "2026-12-18T07:24:45.000Z",
   "trendingScore": 0,
   "sha": "3659f6d8ae8e7846987d59af6682acde715d4b2c",
@@ -21408,5 +21408,25 @@
    "region:us"
   ],
   "createdAt": "2026-12-18T06:41:33.000Z"
+ },
+ {
+  "_id": "6b251c414d743023e77db615",
+  "id": "turtle0001/Qwen4-35B-A3B-Dual-PLE",
+  "lastModified": "2026-12-18T20:26:04.000Z",
+  "trendingScore": 0,
+  "sha": "42a4de6ab6e4e71eaa06ecfbecd1f592b2071b3f",
+  "downloads": 0,
+  "tags": [
+   "basalt",
+   "gguf",
+   "qwen4",
+   "dual-ple",
+   "llama.cpp",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:apache-2.0",
+   "region:us"
+  ],
+  "createdAt": "2026-12-18T11:42:57.000Z"
  }
 ]
