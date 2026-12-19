@@ -3,7 +3,7 @@
   "_id": "6b21abf09d18b37e4ef06561",
   "id": "perplexity-ai/hydra-1-flash",
   "lastModified": "2026-12-16T16:36:43.000Z",
-  "trendingScore": 106,
+  "trendingScore": 121,
   "sha": "0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
   "downloads": 508,
   "tags": [
@@ -27,7 +27,7 @@
   "_id": "6ab74f96122ef418c3a08839",
   "id": "huihui-ai/Huihui-GLM-5.3-Flash-abliterated-GGUF",
   "lastModified": "2026-10-09T11:24:45.000Z",
-  "trendingScore": 11.899999999999999,
+  "trendingScore": 11.2,
   "sha": "c43a994637c10f5c376b7a471b3afc7663f80b9b",
   "downloads": 442248,
   "tags": [
@@ -52,10 +52,38 @@
   "createdAt": "2026-09-26T04:52:38.000Z"
  },
  {
+  "_id": "6a9888fd292fb073925549dc",
+  "id": "nvidia/GLM-5.3-Flash-NVFP4",
+  "lastModified": "2026-10-28T06:23:03.000Z",
+  "trendingScore": 5,
+  "sha": "1d00738646cbb0c6d0a9eb403dac5f366f1473a7",
+  "downloads": 44976,
+  "tags": [
+   "Model Optimizer",
+   "safetensors",
+   "glm5_next",
+   "nvidia",
+   "ModelOpt",
+   "GLM-5",
+   "quantized",
+   "FP4",
+   "fp4",
+   "image-text-to-text",
+   "conversational",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:mit",
+   "8-bit",
+   "modelopt",
+   "region:us"
+  ],
+  "createdAt": "2026-09-02T20:37:17.000Z"
+ },
+ {
   "_id": "6a954c3292de0e20d7c5bc1c",
   "id": "orcarouter/GLM-5.3-Flash-Uncensored-GGUF",
   "lastModified": "2026-12-02T05:22:16.000Z",
-  "trendingScore": 6.3,
+  "trendingScore": 4.8999999999999995,
   "sha": "757602eea06ff79c532e39464bec5bd8dbd57326",
   "downloads": 19336,
   "tags": [
@@ -86,34 +114,6 @@
    "conversational"
   ],
   "createdAt": "2026-08-31T09:41:06.000Z"
- },
- {
-  "_id": "6a9888fd292fb073925549dc",
-  "id": "nvidia/GLM-5.3-Flash-NVFP4",
-  "lastModified": "2026-10-28T06:23:03.000Z",
-  "trendingScore": 5,
-  "sha": "1d00738646cbb0c6d0a9eb403dac5f366f1473a7",
-  "downloads": 44976,
-  "tags": [
-   "Model Optimizer",
-   "safetensors",
-   "glm5_next",
-   "nvidia",
-   "ModelOpt",
-   "GLM-5",
-   "quantized",
-   "FP4",
-   "fp4",
-   "image-text-to-text",
-   "conversational",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "license:mit",
-   "8-bit",
-   "modelopt",
-   "region:us"
-  ],
-  "createdAt": "2026-09-02T20:37:17.000Z"
  },
  {
   "_id": "6ac5f3fd20fe183e8274a45b",
@@ -183,6 +183,31 @@
    "conversational"
   ],
   "createdAt": "2026-09-05T16:42:32.000Z"
+ },
+ {
+  "_id": "6afe060e8aa9af5c2d3b6500",
+  "id": "mrfakename/GLM-5.3-Flash-abliterated",
+  "lastModified": "2026-11-29T03:49:28.000Z",
+  "trendingScore": 2.0999999999999996,
+  "sha": "ec505999d12079bf0222a35eda1b3eed7dc6266f",
+  "downloads": 3404,
+  "tags": [
+   "safetensors",
+   "gguf",
+   "glm5_next",
+   "lucid",
+   "abliterated",
+   "uncensored",
+   "image-text-to-text",
+   "conversational",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:mit",
+   "eval-results",
+   "fp8",
+   "region:us"
+  ],
+  "createdAt": "2026-11-18T20:09:50.000Z"
  },
  {
   "_id": "6a8ef65b58482bb8b9d2a681",
@@ -289,29 +314,42 @@
   "createdAt": "2026-11-24T15:55:33.000Z"
  },
  {
-  "_id": "6afe060e8aa9af5c2d3b6500",
-  "id": "mrfakename/GLM-5.3-Flash-abliterated",
-  "lastModified": "2026-11-29T03:49:28.000Z",
+  "_id": "6a9523f04e161efba951c3d9",
+  "id": "orcarouter/GLM-5.3-Flash-Uncensored-MLX",
+  "lastModified": "2026-12-02T05:22:20.000Z",
   "trendingScore": 1.4,
-  "sha": "ec505999d12079bf0222a35eda1b3eed7dc6266f",
-  "downloads": 3404,
+  "sha": "7d35ff1a25d224bc3e25d35cffed91003a4088e6",
+  "downloads": 241,
   "tags": [
+   "mlx",
    "safetensors",
-   "gguf",
    "glm5_next",
-   "lucid",
    "abliterated",
    "uncensored",
+   "glm",
+   "glm5",
+   "glm-5.3-flash",
+   "glm5-next",
+   "moe",
+   "vision-language",
+   "function-calling",
+   "reasoning",
+   "mtp",
+   "apple-silicon",
+   "4bit",
+   "ai-red-team",
+   "red-teaming",
    "image-text-to-text",
    "conversational",
+   "en",
+   "zh",
    "base_model:zai-org/GLM-5.3-Flash",
    "base_model:quantized:zai-org/GLM-5.3-Flash",
    "license:mit",
-   "eval-results",
-   "fp8",
+   "4-bit",
    "region:us"
   ],
-  "createdAt": "2026-11-18T20:09:50.000Z"
+  "createdAt": "2026-08-31T06:49:20.000Z"
  },
  {
   "_id": "6a8ef2ac4d0ee5cdc2f6229a",
@@ -338,35 +376,6 @@
    "region:us"
   ],
   "createdAt": "2026-08-26T14:05:32.000Z"
- },
- {
-  "_id": "6a8f9d42e8e799f329a2b38b",
-  "id": "RedHatAI/GLM-5.3-Flash-NVFP4",
-  "lastModified": "2026-12-18T15:59:56.000Z",
-  "trendingScore": 1,
-  "sha": "ac712b253f1a29b19eac05202a9f387550644f26",
-  "downloads": 13365,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "glm5_next",
-   "image-text-to-text",
-   "nvfp4",
-   "fp4",
-   "vllm",
-   "llm-compressor",
-   "compressed-tensors",
-   "conversational",
-   "en",
-   "zh",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "license:mit",
-   "endpoints_compatible",
-   "8-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-08-27T02:13:22.000Z"
  },
  {
   "_id": "6a91f119895929aacec1a008",
@@ -596,44 +605,6 @@
   "createdAt": "2026-12-15T10:23:17.000Z"
  },
  {
-  "_id": "6a9523f04e161efba951c3d9",
-  "id": "orcarouter/GLM-5.3-Flash-Uncensored-MLX",
-  "lastModified": "2026-12-02T05:22:20.000Z",
-  "trendingScore": 0.7,
-  "sha": "7d35ff1a25d224bc3e25d35cffed91003a4088e6",
-  "downloads": 241,
-  "tags": [
-   "mlx",
-   "safetensors",
-   "glm5_next",
-   "abliterated",
-   "uncensored",
-   "glm",
-   "glm5",
-   "glm-5.3-flash",
-   "glm5-next",
-   "moe",
-   "vision-language",
-   "function-calling",
-   "reasoning",
-   "mtp",
-   "apple-silicon",
-   "4bit",
-   "ai-red-team",
-   "red-teaming",
-   "image-text-to-text",
-   "conversational",
-   "en",
-   "zh",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "license:mit",
-   "4-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-08-31T06:49:20.000Z"
- },
- {
   "_id": "6aadc5994a43a3fea0715e98",
   "id": "genevera/GLM-5.3-Flash-Uncensored-EXL3-2.5bpw",
   "lastModified": "2026-09-19T05:05:28.000Z",
@@ -691,6 +662,29 @@
    "conversational"
   ],
   "createdAt": "2026-09-22T01:08:55.000Z"
+ },
+ {
+  "_id": "6b1afdffd934ef80d05c7275",
+  "id": "lyraaaa/glm-5.3-flash-ablit-nvfp4",
+  "lastModified": "2026-12-16T18:30:04.000Z",
+  "trendingScore": 0.7,
+  "sha": "4565da6e9022547b77856ef9d577e549642a72ab",
+  "downloads": 41,
+  "tags": [
+   "vllm",
+   "safetensors",
+   "glm5_next",
+   "glm",
+   "abliterated",
+   "nvfp4",
+   "modelopt",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:mit",
+   "8-bit",
+   "region:us"
+  ],
+  "createdAt": "2026-12-10T19:31:11.000Z"
  },
  {
   "_id": "6a8ef5998748889317646c34",
@@ -1278,6 +1272,35 @@
    "region:us"
   ],
   "createdAt": "2026-08-27T01:51:52.000Z"
+ },
+ {
+  "_id": "6a8f9d42e8e799f329a2b38b",
+  "id": "RedHatAI/GLM-5.3-Flash-NVFP4",
+  "lastModified": "2026-12-18T15:59:56.000Z",
+  "trendingScore": 0,
+  "sha": "ac712b253f1a29b19eac05202a9f387550644f26",
+  "downloads": 13365,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "glm5_next",
+   "image-text-to-text",
+   "nvfp4",
+   "fp4",
+   "vllm",
+   "llm-compressor",
+   "compressed-tensors",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:mit",
+   "endpoints_compatible",
+   "8-bit",
+   "region:us"
+  ],
+  "createdAt": "2026-08-27T02:13:22.000Z"
  },
  {
   "_id": "6a8fb4ac37b9debeaf145b1b",
@@ -5833,9 +5856,9 @@
  {
   "_id": "6ae24012216faa9b9a7d9c32",
   "id": "stealth-model/GLM-5.3-Flash-GGUF",
-  "lastModified": "2026-11-04T22:36:04.000Z",
+  "lastModified": "2026-12-19T05:06:29.000Z",
   "trendingScore": 0,
-  "sha": "b3c657e6baafe65cf68edd8dc9f237dfbc56d30a",
+  "sha": "059952d5fcb4ea0146dfa9ece18f85799fec9650",
   "downloads": 1089,
   "tags": [
    "gguf",
@@ -7680,29 +7703,6 @@
    "region:us"
   ],
   "createdAt": "2026-12-10T17:53:14.000Z"
- },
- {
-  "_id": "6b1afdffd934ef80d05c7275",
-  "id": "lyraaaa/glm-5.3-flash-ablit-nvfp4",
-  "lastModified": "2026-12-16T18:30:04.000Z",
-  "trendingScore": 0,
-  "sha": "4565da6e9022547b77856ef9d577e549642a72ab",
-  "downloads": 41,
-  "tags": [
-   "vllm",
-   "safetensors",
-   "glm5_next",
-   "glm",
-   "abliterated",
-   "nvfp4",
-   "modelopt",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "license:mit",
-   "8-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-12-10T19:31:11.000Z"
  },
  {
   "_id": "6b1b7bb35e163d73b136b45b",
