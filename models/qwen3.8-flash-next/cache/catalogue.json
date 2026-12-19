@@ -41,7 +41,7 @@
   "_id": "6a9e86d1dab7f88030e2af20",
   "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
   "lastModified": "2026-09-29T10:28:23.000Z",
-  "trendingScore": 16,
+  "trendingScore": 15,
   "sha": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
   "downloads": 8360580,
   "tags": [
@@ -135,7 +135,7 @@
   "_id": "6acbdd4b0fdd3575a61cc717",
   "id": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
   "lastModified": "2026-11-09T09:36:37.000Z",
-  "trendingScore": 9.799999999999999,
+  "trendingScore": 9.1,
   "sha": "cbc7fba13f1939ac3fa42b18d77ccf43847d74ef",
   "downloads": 1526050,
   "tags": [
@@ -197,6 +197,28 @@
   "createdAt": "2026-09-26T09:42:51.000Z"
  },
  {
+  "_id": "6a8bfff357482d2b4bb219de",
+  "id": "Qwen/Qwen3.8-Flash-Next-FP8",
+  "lastModified": "2026-11-07T04:42:53.000Z",
+  "trendingScore": 7,
+  "sha": "7fb48d708ca6cd8eeed8f4db0433be18af96984f",
+  "downloads": 314539,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen4_exp",
+   "image-text-to-text",
+   "conversational",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "endpoints_compatible",
+   "fp8",
+   "region:us"
+  ],
+  "createdAt": "2026-08-24T08:25:23.000Z"
+ },
+ {
   "_id": "6b1fdde7a666a8c2a8916542",
   "id": "Jundot/Qwen3.8-Flash-Next-oQ4h-ngram-mtp",
   "lastModified": "2026-12-14T12:16:10.000Z",
@@ -223,33 +245,11 @@
   "createdAt": "2026-12-14T12:15:35.000Z"
  },
  {
-  "_id": "6a8bfff357482d2b4bb219de",
-  "id": "Qwen/Qwen3.8-Flash-Next-FP8",
-  "lastModified": "2026-11-07T04:42:53.000Z",
-  "trendingScore": 6,
-  "sha": "7fb48d708ca6cd8eeed8f4db0433be18af96984f",
-  "downloads": 314539,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "qwen4_exp",
-   "image-text-to-text",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "fp8",
-   "region:us"
-  ],
-  "createdAt": "2026-08-24T08:25:23.000Z"
- },
- {
   "_id": "6a96270dc4422c95ad9cbfcb",
   "id": "peonist-ai/halogen-qwen3.8-flash-next",
-  "lastModified": "2026-12-19T00:46:11.000Z",
+  "lastModified": "2026-12-19T17:15:27.000Z",
   "trendingScore": 6,
-  "sha": "eea0f33a6f18e6de9183cc824ee4a2bbb0f716e5",
+  "sha": "34fbf9b06a5fe7e245bbfe336eb671be31909acf",
   "downloads": 0,
   "tags": [
    "halogen",
@@ -408,7 +408,7 @@
   "_id": "6b0608fc5554c506ffb1df66",
   "id": "Cracked-ANJ/Orca-Qwen3.8-Flash-Next-Abliterated-NVFP4-GPTQ-Strata",
   "lastModified": "2026-11-27T07:45:21.000Z",
-  "trendingScore": 2.0999999999999996,
+  "trendingScore": 2.8,
   "sha": "efa15fc708efa50453636b914ccbdca42371b7cf",
   "downloads": 6910,
   "tags": [
@@ -436,26 +436,44 @@
   "createdAt": "2026-11-24T22:00:28.000Z"
  },
  {
-  "_id": "6ad705910ce49bafa089ef9f",
-  "id": "incoai/Qwen3.8-Flash-Next-DFlash2-GGUF",
-  "lastModified": "2026-10-20T06:09:41.000Z",
-  "trendingScore": 2,
-  "sha": "4f5a39be8f0a9e9a573ac9824251830a8f4096d9",
-  "downloads": 12917,
+  "_id": "6a8ecaa984546c361a462de2",
+  "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-MLX",
+  "lastModified": "2026-12-17T07:31:13.000Z",
+  "trendingScore": 2.0999999999999996,
+  "sha": "5badb14d1cb99199f5a9fc0ae3283e7c1687f799",
+  "downloads": 303,
   "tags": [
-   "llama.cpp",
-   "gguf",
-   "dflash2",
-   "speculative-decoding",
-   "draft-model",
-   "text-generation",
+   "transformers",
+   "safetensors",
+   "qwen4_exp",
+   "image-text-to-text",
+   "abliterated",
+   "qwen",
+   "qwen4",
+   "qwen3.8",
+   "flash-next",
+   "uncensored",
+   "ai-red-team",
+   "red-teaming",
+   "moe",
+   "vision-language",
+   "function-calling",
+   "reasoning",
+   "mtp",
+   "mlx",
+   "apple-silicon",
+   "4bit",
+   "conversational",
+   "en",
+   "zh",
    "base_model:Qwen/Qwen3.8-Flash-Next",
    "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:apache-2.0",
-   "region:us",
-   "conversational"
+   "license:other",
+   "endpoints_compatible",
+   "4-bit",
+   "region:us"
   ],
-  "createdAt": "2026-10-20T06:09:21.000Z"
+  "createdAt": "2026-08-26T11:14:49.000Z"
  },
  {
   "_id": "6add7ca578dae10e7a616650",
@@ -602,46 +620,6 @@
   "createdAt": "2026-08-26T11:13:20.000Z"
  },
  {
-  "_id": "6a8ecaa984546c361a462de2",
-  "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-MLX",
-  "lastModified": "2026-12-17T07:31:13.000Z",
-  "trendingScore": 1.4,
-  "sha": "5badb14d1cb99199f5a9fc0ae3283e7c1687f799",
-  "downloads": 303,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "qwen4_exp",
-   "image-text-to-text",
-   "abliterated",
-   "qwen",
-   "qwen4",
-   "qwen3.8",
-   "flash-next",
-   "uncensored",
-   "ai-red-team",
-   "red-teaming",
-   "moe",
-   "vision-language",
-   "function-calling",
-   "reasoning",
-   "mtp",
-   "mlx",
-   "apple-silicon",
-   "4bit",
-   "conversational",
-   "en",
-   "zh",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "4-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-08-26T11:14:49.000Z"
- },
- {
   "_id": "6a8ee7c9cee02e94f11eb54d",
   "id": "AtomicChat/Qwen3.8-Flash-Next-GGUF",
   "lastModified": "2026-12-02T13:35:55.000Z",
@@ -723,49 +701,6 @@
   "createdAt": "2026-08-28T05:57:46.000Z"
  },
  {
-  "_id": "6aa9f169520eca1d750a6e33",
-  "id": "spiritfather/cyberneurova-Qwen3.8-Flash-Next-GGUF",
-  "lastModified": "2026-10-20T02:13:42.000Z",
-  "trendingScore": 1,
-  "sha": "0ed7a2e00bfb9a26239df03c28355fad04ba39e7",
-  "downloads": 40773,
-  "tags": [
-   "llama.cpp",
-   "gguf",
-   "creative-writing",
-   "text-generation",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:gemma",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-09-16T01:31:21.000Z"
- },
- {
-  "_id": "6aa9f169d7dba5be08e8fd78",
-  "id": "spiritfather/cyberneurova-Qwen3.8-Flash-Next-i1-GGUF",
-  "lastModified": "2026-10-23T21:05:05.000Z",
-  "trendingScore": 1,
-  "sha": "f200912b43899e8f53371825f76497f7bf2b61b2",
-  "downloads": 4723,
-  "tags": [
-   "llama.cpp",
-   "gguf",
-   "imatrix",
-   "creative-writing",
-   "text-generation",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-09-16T01:31:21.000Z"
- },
- {
   "_id": "6aaae8c8e6bfe68d03cdef81",
   "id": "groxaxo/Qwen3.8-Flash-Next-exl3-unsloth-shaped-h8-mtp5",
   "lastModified": "2026-09-16T20:27:51.000Z",
@@ -794,6 +729,28 @@
    "region:us"
   ],
   "createdAt": "2026-09-16T19:06:48.000Z"
+ },
+ {
+  "_id": "6ad705910ce49bafa089ef9f",
+  "id": "incoai/Qwen3.8-Flash-Next-DFlash2-GGUF",
+  "lastModified": "2026-10-20T06:09:41.000Z",
+  "trendingScore": 1,
+  "sha": "4f5a39be8f0a9e9a573ac9824251830a8f4096d9",
+  "downloads": 12917,
+  "tags": [
+   "llama.cpp",
+   "gguf",
+   "dflash2",
+   "speculative-decoding",
+   "draft-model",
+   "text-generation",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:apache-2.0",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-10-20T06:09:21.000Z"
  },
  {
   "_id": "6ad742303403b518815b2650",
@@ -7000,6 +6957,49 @@
    "region:us"
   ],
   "createdAt": "2026-09-15T21:44:12.000Z"
+ },
+ {
+  "_id": "6aa9f169520eca1d750a6e33",
+  "id": "spiritfather/cyberneurova-Qwen3.8-Flash-Next-GGUF",
+  "lastModified": "2026-10-20T02:13:42.000Z",
+  "trendingScore": 0,
+  "sha": "0ed7a2e00bfb9a26239df03c28355fad04ba39e7",
+  "downloads": 40773,
+  "tags": [
+   "llama.cpp",
+   "gguf",
+   "creative-writing",
+   "text-generation",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:gemma",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-09-16T01:31:21.000Z"
+ },
+ {
+  "_id": "6aa9f169d7dba5be08e8fd78",
+  "id": "spiritfather/cyberneurova-Qwen3.8-Flash-Next-i1-GGUF",
+  "lastModified": "2026-10-23T21:05:05.000Z",
+  "trendingScore": 0,
+  "sha": "f200912b43899e8f53371825f76497f7bf2b61b2",
+  "downloads": 4723,
+  "tags": [
+   "llama.cpp",
+   "gguf",
+   "imatrix",
+   "creative-writing",
+   "text-generation",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-09-16T01:31:21.000Z"
  },
  {
   "_id": "6aaac2b6a2117b8914ba7f7c",
@@ -18318,9 +18318,9 @@
  {
   "_id": "6b04331cdad5f9a6318644c4",
   "id": "Bleyn/Qwen3.8-Flash-Next-Gyro-Basalt",
-  "lastModified": "2026-12-19T15:07:29.000Z",
+  "lastModified": "2026-12-19T15:52:11.000Z",
   "trendingScore": 0,
-  "sha": "f4c53521a4a1b4522e5c5b092f46b05dac9406be",
+  "sha": "d7ccd1f452a561e5f379861b8dbb3cc26ade2d49",
   "downloads": 6059,
   "tags": [
    "basalt",
@@ -20208,9 +20208,9 @@
  {
   "_id": "6b175b291aeab07e4ad3e09d",
   "id": "Lumnus/Qwen3.8-Flash-Next-W4A8-AutoRound",
-  "lastModified": "2026-12-19T15:02:41.000Z",
+  "lastModified": "2026-12-19T15:22:07.000Z",
   "trendingScore": 0,
-  "sha": "d724ab50ad2e856083185619708ebe86b5834ee1",
+  "sha": "070cef4d257ad9751798e6e6cfe9f81f83c40746",
   "downloads": 44,
   "tags": [
    "safetensors",
@@ -20756,9 +20756,9 @@
  {
   "_id": "6b1e884902cea42b06842d1e",
   "id": "vok-sh/Qwen3.8-Flash-Next-Vok",
-  "lastModified": "2026-12-17T17:03:14.000Z",
+  "lastModified": "2026-12-19T16:33:38.000Z",
   "trendingScore": 0,
-  "sha": "1f44d52b831311c65b0df941eb7298ca3bddacd8",
+  "sha": "3517670779e95ee72fe5ce15cdee2dd160551fc0",
   "downloads": 45,
   "tags": [
    "safetensors",
@@ -20773,8 +20773,7 @@
    "openai-compatible",
    "anthropic-compatible",
    "mcp",
-   "gizlang",
-   "gizstack",
+   "vok",
    "image-text-to-text",
    "conversational",
    "en",
@@ -20786,6 +20785,7 @@
    "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
    "license:other",
    "8-bit",
+   "gizstack",
    "region:us"
   ],
   "createdAt": "2026-12-13T11:58:01.000Z"
