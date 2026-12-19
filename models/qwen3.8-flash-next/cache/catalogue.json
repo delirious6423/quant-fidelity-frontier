@@ -3,7 +3,7 @@
   "_id": "6a8edc2c225d22c0ee0fdab6",
   "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
   "lastModified": "2026-11-13T10:49:42.000Z",
-  "trendingScore": 34,
+  "trendingScore": 33,
   "sha": "f5d175de2cf7f720d45d6064019a81fcf056e986",
   "downloads": 9045536,
   "tags": [
@@ -23,9 +23,9 @@
  {
   "_id": "6ac57c57b4bc47752c0b5bab",
   "id": "jesdga/Qwen3.8-Flash-Next-Basalt",
-  "lastModified": "2026-12-15T21:58:27.000Z",
+  "lastModified": "2026-12-18T21:16:29.000Z",
   "trendingScore": 18,
-  "sha": "ed08fecacac75c3f948067e2a608a09251cd4e7f",
+  "sha": "b6a694483e1b7b5608b573830874ebaac1134359",
   "downloads": 8138160,
   "tags": [
    "basalt",
@@ -71,7 +71,7 @@
   "_id": "6a8ecac19808154a6906b9bd",
   "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
   "lastModified": "2026-12-17T07:30:47.000Z",
-  "trendingScore": 11.2,
+  "trendingScore": 12.6,
   "sha": "f82e5142add97d7e2d6279bc73527448dc36f9d7",
   "downloads": 252997,
   "tags": [
@@ -107,7 +107,7 @@
   "_id": "6ac7c2c196215933e6db4535",
   "id": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
   "lastModified": "2026-12-16T21:29:15.000Z",
-  "trendingScore": 11,
+  "trendingScore": 10,
   "sha": "3c1a551a78413644741ed0057952b51e4d9df940",
   "downloads": 34790,
   "tags": [
@@ -197,32 +197,10 @@
   "createdAt": "2026-09-26T09:42:51.000Z"
  },
  {
-  "_id": "6a8bfff357482d2b4bb219de",
-  "id": "Qwen/Qwen3.8-Flash-Next-FP8",
-  "lastModified": "2026-11-07T04:42:53.000Z",
-  "trendingScore": 6,
-  "sha": "7fb48d708ca6cd8eeed8f4db0433be18af96984f",
-  "downloads": 346610,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "qwen4_exp",
-   "image-text-to-text",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "fp8",
-   "region:us"
-  ],
-  "createdAt": "2026-08-24T08:25:23.000Z"
- },
- {
   "_id": "6b1fdde7a666a8c2a8916542",
   "id": "Jundot/Qwen3.8-Flash-Next-oQ4h-ngram-mtp",
   "lastModified": "2026-12-14T12:16:10.000Z",
-  "trendingScore": 6,
+  "trendingScore": 7,
   "sha": "a673593167128ac6a5a6477aaa860efbf201aedd",
   "downloads": 427,
   "tags": [
@@ -243,6 +221,28 @@
    "region:us"
   ],
   "createdAt": "2026-12-14T12:15:35.000Z"
+ },
+ {
+  "_id": "6a8bfff357482d2b4bb219de",
+  "id": "Qwen/Qwen3.8-Flash-Next-FP8",
+  "lastModified": "2026-11-07T04:42:53.000Z",
+  "trendingScore": 6,
+  "sha": "7fb48d708ca6cd8eeed8f4db0433be18af96984f",
+  "downloads": 346610,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen4_exp",
+   "image-text-to-text",
+   "conversational",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "endpoints_compatible",
+   "fp8",
+   "region:us"
+  ],
+  "createdAt": "2026-08-24T08:25:23.000Z"
  },
  {
   "_id": "6a96270dc4422c95ad9cbfcb",
@@ -837,34 +837,6 @@
    "region:us"
   ],
   "createdAt": "2026-10-25T03:51:01.000Z"
- },
- {
-  "_id": "6ae2b5856d03eb18f7c0de17",
-  "id": "neroued/Qwen3.8-Flash-Next-NInfer",
-  "lastModified": "2026-11-14T13:33:22.000Z",
-  "trendingScore": 1,
-  "sha": "d3bafd5a92ead0080f3406702a3cfd4d94d5c1bf",
-  "downloads": 3583,
-  "tags": [
-   "ninfer",
-   "qwen4-exp",
-   "nvfp4",
-   "q8",
-   "nf4",
-   "mtp",
-   "blackwell",
-   "dgx-spark",
-   "multimodal",
-   "conversational",
-   "cuda",
-   "image-text-to-text",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "model-index",
-   "region:us"
-  ],
-  "createdAt": "2026-10-29T02:55:01.000Z"
  },
  {
   "_id": "6ae3bcbedd92c50c979ecf2b",
@@ -14482,6 +14454,34 @@
   "createdAt": "2026-10-29T00:53:07.000Z"
  },
  {
+  "_id": "6ae2b5856d03eb18f7c0de17",
+  "id": "neroued/Qwen3.8-Flash-Next-NInfer",
+  "lastModified": "2026-11-14T13:33:22.000Z",
+  "trendingScore": 0,
+  "sha": "d3bafd5a92ead0080f3406702a3cfd4d94d5c1bf",
+  "downloads": 3583,
+  "tags": [
+   "ninfer",
+   "qwen4-exp",
+   "nvfp4",
+   "q8",
+   "nf4",
+   "mtp",
+   "blackwell",
+   "dgx-spark",
+   "multimodal",
+   "conversational",
+   "cuda",
+   "image-text-to-text",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "model-index",
+   "region:us"
+  ],
+  "createdAt": "2026-10-29T02:55:01.000Z"
+ },
+ {
   "_id": "6ae2fb22bac2d85bf9de74eb",
   "id": "xangel82/Qwen3.8-Flash-Next-NVFP4-Athena-Logos-GGUF",
   "lastModified": "2026-10-30T01:23:28.000Z",
@@ -21384,43 +21384,18 @@
   "createdAt": "2026-12-17T22:10:55.000Z"
  },
  {
-  "_id": "6b24d59dc9589b855b1d1ebd",
-  "id": "kusurichan/Huihui-Qwen3.8-Flash-Next-abliterated-EXL3-INT8",
-  "lastModified": "2026-12-18T07:24:45.000Z",
-  "trendingScore": 0,
-  "sha": "3659f6d8ae8e7846987d59af6682acde715d4b2c",
-  "downloads": 0,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "qwen4_exp",
-   "image-text-to-text",
-   "abliterated",
-   "uncensored",
-   "huihui",
-   "qwen3",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "exl3",
-   "region:us"
-  ],
-  "createdAt": "2026-12-18T06:41:33.000Z"
- },
- {
   "_id": "6b251c414d743023e77db615",
   "id": "turtle0001/Qwen4-35B-A3B-Dual-PLE",
-  "lastModified": "2026-12-18T20:26:04.000Z",
+  "lastModified": "2026-12-18T22:01:04.000Z",
   "trendingScore": 0,
-  "sha": "42a4de6ab6e4e71eaa06ecfbecd1f592b2071b3f",
+  "sha": "36c43b7e367fd5d40e5537a4efed23485696038a",
   "downloads": 0,
   "tags": [
    "basalt",
    "gguf",
    "qwen4",
    "dual-ple",
+   "moe",
    "llama.cpp",
    "base_model:Qwen/Qwen3.8-Flash-Next",
    "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
