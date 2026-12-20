@@ -3,7 +3,7 @@
   "_id": "6b21abf09d18b37e4ef06561",
   "id": "perplexity-ai/hydra-1-flash",
   "lastModified": "2026-12-16T16:36:43.000Z",
-  "trendingScore": 121,
+  "trendingScore": 128,
   "sha": "0932da0b01300e77c6e7fdbe536d16ab147b2a9f",
   "downloads": 862,
   "tags": [
@@ -119,7 +119,7 @@
   "_id": "6ac5f3fd20fe183e8274a45b",
   "id": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
   "lastModified": "2026-11-19T11:45:19.000Z",
-  "trendingScore": 4,
+  "trendingScore": 3,
   "sha": "6f6c6a8394c32f556c09bea0a06dce0b76a3dc37",
   "downloads": 2498175,
   "tags": [
@@ -138,51 +138,6 @@
    "feature-extraction"
   ],
   "createdAt": "2026-10-07T07:25:49.000Z"
- },
- {
-  "_id": "6b04616adc1f327811ceedc3",
-  "id": "TheDrummer/GLM-Steam-320B-A18B-v2-FP8",
-  "lastModified": "2026-11-30T00:33:45.000Z",
-  "trendingScore": 3,
-  "sha": "98febf2f96bf275ac9eea56ebb9ce5e413d0aa25",
-  "downloads": 1125,
-  "tags": [
-   "safetensors",
-   "glm5_next",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "fp8",
-   "region:us"
-  ],
-  "createdAt": "2026-11-23T15:53:14.000Z"
- },
- {
-  "_id": "6a9c46787c29eb4bc5bb2c7c",
-  "id": "BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF",
-  "lastModified": "2026-10-07T22:04:07.000Z",
-  "trendingScore": 2.8,
-  "sha": "be99016c76c70d84ed8eae126655449b677d0b10",
-  "downloads": 70231,
-  "tags": [
-   "llama.cpp",
-   "gguf",
-   "llama-cpp",
-   "abliteration",
-   "uncensored",
-   "glm",
-   "iq1_s",
-   "moe",
-   "expert-editing",
-   "image-text-to-text",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "license:mit",
-   "endpoints_compatible",
-   "region:us",
-   "imatrix",
-   "conversational"
-  ],
-  "createdAt": "2026-09-05T16:42:32.000Z"
  },
  {
   "_id": "6afe060e8aa9af5c2d3b6500",
@@ -234,6 +189,34 @@
   "createdAt": "2026-08-26T14:21:15.000Z"
  },
  {
+  "_id": "6ac7c2ada4cc3304ff38a812",
+  "id": "nvidia/GLM-5.3-Flash-FP4-Local",
+  "lastModified": "2026-10-16T20:28:36.000Z",
+  "trendingScore": 2,
+  "sha": "76348ddb2be2e35e39ecfc00e75dc07703f4f3d5",
+  "downloads": 4953,
+  "tags": [
+   "Model Optimizer",
+   "safetensors",
+   "glm5_next",
+   "nvidia",
+   "ModelOpt",
+   "GLM-5",
+   "quantized",
+   "FP4",
+   "fp4",
+   "image-text-to-text",
+   "conversational",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:other",
+   "8-bit",
+   "modelopt",
+   "region:us"
+  ],
+  "createdAt": "2026-10-08T16:19:57.000Z"
+ },
+ {
   "_id": "6ad252980c2e2bfcc4691e47",
   "id": "shashanth-27xA9/GLM-5.3-SuperExpert-v2-9.2GB",
   "lastModified": "2026-11-17T11:45:41.000Z",
@@ -282,6 +265,23 @@
    "region:us"
   ],
   "createdAt": "2026-10-16T16:36:40.000Z"
+ },
+ {
+  "_id": "6b04616adc1f327811ceedc3",
+  "id": "TheDrummer/GLM-Steam-320B-A18B-v2-FP8",
+  "lastModified": "2026-11-30T00:33:45.000Z",
+  "trendingScore": 2,
+  "sha": "98febf2f96bf275ac9eea56ebb9ce5e413d0aa25",
+  "downloads": 1125,
+  "tags": [
+   "safetensors",
+   "glm5_next",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "fp8",
+   "region:us"
+  ],
+  "createdAt": "2026-11-23T15:53:14.000Z"
  },
  {
   "_id": "6b05b3758a693b5679d4ac9e",
@@ -350,6 +350,34 @@
    "region:us"
   ],
   "createdAt": "2026-08-31T06:49:20.000Z"
+ },
+ {
+  "_id": "6a9c46787c29eb4bc5bb2c7c",
+  "id": "BoldingBuilds/GLM-5.3-Flash-Uncensored-GGUF",
+  "lastModified": "2026-10-07T22:04:07.000Z",
+  "trendingScore": 1.4,
+  "sha": "be99016c76c70d84ed8eae126655449b677d0b10",
+  "downloads": 70231,
+  "tags": [
+   "llama.cpp",
+   "gguf",
+   "llama-cpp",
+   "abliteration",
+   "uncensored",
+   "glm",
+   "iq1_s",
+   "moe",
+   "expert-editing",
+   "image-text-to-text",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:mit",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix",
+   "conversational"
+  ],
+  "createdAt": "2026-09-05T16:42:32.000Z"
  },
  {
   "_id": "6a8ef2ac4d0ee5cdc2f6229a",
@@ -477,34 +505,6 @@
    "conversational"
   ],
   "createdAt": "2026-09-13T11:10:33.000Z"
- },
- {
-  "_id": "6ac7c2ada4cc3304ff38a812",
-  "id": "nvidia/GLM-5.3-Flash-FP4-Local",
-  "lastModified": "2026-10-16T20:28:36.000Z",
-  "trendingScore": 1,
-  "sha": "76348ddb2be2e35e39ecfc00e75dc07703f4f3d5",
-  "downloads": 4953,
-  "tags": [
-   "Model Optimizer",
-   "safetensors",
-   "glm5_next",
-   "nvidia",
-   "ModelOpt",
-   "GLM-5",
-   "quantized",
-   "FP4",
-   "fp4",
-   "image-text-to-text",
-   "conversational",
-   "base_model:zai-org/GLM-5.3-Flash",
-   "base_model:quantized:zai-org/GLM-5.3-Flash",
-   "license:other",
-   "8-bit",
-   "modelopt",
-   "region:us"
-  ],
-  "createdAt": "2026-10-08T16:19:57.000Z"
  },
  {
   "_id": "6acb96851aeb4a9775cf8eab",
@@ -8216,6 +8216,32 @@
    "region:us"
   ],
   "createdAt": "2026-12-17T05:00:43.000Z"
+ },
+ {
+  "_id": "6b258dfd2a35b3eafce15fb0",
+  "id": "palimpsest-ai/GLM-5.3-Flash-palimpsest-CLEAR-FP8",
+  "lastModified": "2026-12-18T19:54:38.000Z",
+  "trendingScore": 0,
+  "sha": "5548e0b12a2a7e3a617001e486a619b6960a7a16",
+  "downloads": 2,
+  "tags": [
+   "vllm",
+   "safetensors",
+   "glm5_next",
+   "moe",
+   "fp8",
+   "palimpsest",
+   "clear",
+   "text-generation",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:zai-org/GLM-5.3-Flash",
+   "base_model:quantized:zai-org/GLM-5.3-Flash",
+   "license:mit",
+   "region:us"
+  ],
+  "createdAt": "2026-12-18T19:48:13.000Z"
  },
  {
   "_id": "6b26735d092425b27f501348",

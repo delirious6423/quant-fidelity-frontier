@@ -3,7 +3,7 @@
   "_id": "69cd2ed58fcb50f877e8912d",
   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
   "lastModified": "2026-07-17T13:00:49.000Z",
-  "trendingScore": 17,
+  "trendingScore": 16,
   "sha": "c099eb48e663fd284577b04978a94ffccb261841",
   "downloads": 5926078,
   "tags": [
@@ -341,15 +341,18 @@
  {
   "_id": "6b09058e06e083c253e048e4",
   "id": "Xylolabs/gemma-4-26B-A4B-it-GGUF",
-  "lastModified": "2026-12-19T02:32:04.000Z",
+  "lastModified": "2026-12-20T06:45:32.000Z",
   "trendingScore": 1,
-  "sha": "10bdf4487b3731365bf03d651bd2ce011936fdd9",
+  "sha": "eb90791debec6d667709c42b4ffffa8419f8c255",
   "downloads": 21964,
   "tags": [
    "gguf",
    "llama-cpp",
    "quantized",
-   "text-generation",
+   "gemma4",
+   "image-text-to-text",
+   "en",
+   "ko",
    "arxiv:2607.02770",
    "base_model:google/gemma-4-26B-A4B-it",
    "base_model:quantized:google/gemma-4-26B-A4B-it",
@@ -360,6 +363,36 @@
    "conversational"
   ],
   "createdAt": "2026-11-27T04:22:38.000Z"
+ },
+ {
+  "_id": "6b1588f4ba6da0bcc8f42f39",
+  "id": "aani-o/Aanio-Gemma-4-26B-A4B-GGUF",
+  "lastModified": "2026-12-06T16:11:02.000Z",
+  "trendingScore": 1,
+  "sha": "197620fa92685cf7700bb8adf99f2ca92d8a12c6",
+  "downloads": 1388,
+  "tags": [
+   "gguf",
+   "llama-cpp",
+   "gemma4",
+   "moe",
+   "multilingual",
+   "encyclopedic",
+   "tool-calling",
+   "text-generation",
+   "en",
+   "es",
+   "zh",
+   "pl",
+   "ru",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-12-06T16:10:28.000Z"
  },
  {
   "_id": "69d8ac32c3f18b2e83e2ad7c",
@@ -6258,9 +6291,9 @@
  {
   "_id": "6a293e5139148f39387dd031",
   "id": "SevenOfNine/Gemma-4-26B-A4B-It-Abliterated-GGUF",
-  "lastModified": "2026-06-10T22:40:23.000Z",
+  "lastModified": "2026-12-20T05:54:37.000Z",
   "trendingScore": 0,
-  "sha": "59f956d2755acd79d1951a97306794aabdac1e1c",
+  "sha": "df25969622d6089c253350d1c477f2b81cf850fb",
   "downloads": 7715,
   "tags": [
    "gguf",
@@ -11811,9 +11844,9 @@
  {
   "_id": "6b08f7fd43193d89742ef192",
   "id": "Xylolabs/gemma-4-26B-A4B-it-MLX-8bit",
-  "lastModified": "2026-12-19T02:58:41.000Z",
+  "lastModified": "2026-12-20T05:56:58.000Z",
   "trendingScore": 0,
-  "sha": "c52121998e5cd95f7193420eaf5831af9cb78231",
+  "sha": "6b15bf3e14f397267587393d1849a51f7b98f8f4",
   "downloads": 380,
   "tags": [
    "mlx",
@@ -11833,9 +11866,9 @@
  {
   "_id": "6b08f7fdc3cd23c501fc705f",
   "id": "Xylolabs/gemma-4-26B-A4B-it-MLX-4bit",
-  "lastModified": "2026-12-19T02:58:31.000Z",
+  "lastModified": "2026-12-20T05:56:55.000Z",
   "trendingScore": 0,
-  "sha": "577f1d7dce2945573be1512fb207c5ea9466351a",
+  "sha": "ae630107ff29203cd6011d56318bd94321b53f84",
   "downloads": 392,
   "tags": [
    "mlx",
@@ -12026,9 +12059,9 @@
  {
   "_id": "6b0bbfe6f9d501e3a85e7afd",
   "id": "Xylolabs/gemma-4-26B-A4B-it-Tenstorrent-Tensix",
-  "lastModified": "2026-12-17T17:16:35.000Z",
+  "lastModified": "2026-12-20T04:22:53.000Z",
   "trendingScore": 0,
-  "sha": "831fc29e02bcb69140e91c6bf6eae23d4d11f3e7",
+  "sha": "bb575287f6e4009c0757864b522f706cb779e803",
   "downloads": 0,
   "tags": [
    "transformers",
@@ -12660,36 +12693,6 @@
    "conversational"
   ],
   "createdAt": "2026-12-06T15:57:16.000Z"
- },
- {
-  "_id": "6b1588f4ba6da0bcc8f42f39",
-  "id": "aani-o/Aanio-Gemma-4-26B-A4B-GGUF",
-  "lastModified": "2026-12-06T16:11:02.000Z",
-  "trendingScore": 0,
-  "sha": "197620fa92685cf7700bb8adf99f2ca92d8a12c6",
-  "downloads": 1388,
-  "tags": [
-   "gguf",
-   "llama-cpp",
-   "gemma4",
-   "moe",
-   "multilingual",
-   "encyclopedic",
-   "tool-calling",
-   "text-generation",
-   "en",
-   "es",
-   "zh",
-   "pl",
-   "ru",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-12-06T16:10:28.000Z"
  },
  {
   "_id": "6b1598ac081f6c966bf04156",
@@ -13424,9 +13427,9 @@
  {
   "_id": "6b1c3b6fa5fe652cbda06d14",
   "id": "Xylolabs/gemma-4-26B-A4B-it-MLX-6bit",
-  "lastModified": "2026-12-19T03:06:32.000Z",
+  "lastModified": "2026-12-20T05:46:57.000Z",
   "trendingScore": 0,
-  "sha": "763f75d7c938c9647f080d88692c536e098b9b18",
+  "sha": "477d6eaad709486af21f3ffd121269e85e4c0276",
   "downloads": 221,
   "tags": [
    "mlx",
@@ -13447,9 +13450,9 @@
  {
   "_id": "6b1c3c255ea2028446825c5e",
   "id": "Xylolabs/gemma-4-26B-A4B-it-MLX-3bit",
-  "lastModified": "2026-12-19T03:04:59.000Z",
+  "lastModified": "2026-12-20T04:22:48.000Z",
   "trendingScore": 0,
-  "sha": "8ed0582ed74a2a7f6238993f1f5b48d4f322094a",
+  "sha": "eb6d663e75d7c50ea9fd7a6a3548b75f773e010c",
   "downloads": 256,
   "tags": [
    "mlx",
@@ -13535,9 +13538,9 @@
  {
   "_id": "6b1de66b1be747ba0bfd8337",
   "id": "Xylolabs/gemma-4-26B-A4B-it-NVFP4",
-  "lastModified": "2026-12-19T02:46:00.000Z",
+  "lastModified": "2026-12-20T04:22:53.000Z",
   "trendingScore": 0,
-  "sha": "8c81092ca8c93301759cc6f5e79a3d7c5b8b3d4e",
+  "sha": "9356696ca0d8e7e69feb91779317fe39c42b28d5",
   "downloads": 117,
   "tags": [
    "transformers",
@@ -13810,9 +13813,9 @@
  {
   "_id": "6b25644f4af2cb38555d69ef",
   "id": "hletrd/gemma-4-26B-A4B-it-Uncensored-GGUF",
-  "lastModified": "2026-12-19T03:39:51.000Z",
+  "lastModified": "2026-12-20T06:00:03.000Z",
   "trendingScore": 0,
-  "sha": "b21fa0feaca5f985124bbe8022d365902da6e659",
+  "sha": "b6788b7d85733270c75e0f54a4deeb1e8c4c5f50",
   "downloads": 1595,
   "tags": [
    "gguf",
@@ -13864,9 +13867,9 @@
  {
   "_id": "6b25814f8ba8e5954204e0a1",
   "id": "hletrd/gemma-4-26B-A4B-it-Uncensored-MLX-8bit",
-  "lastModified": "2026-12-19T03:40:20.000Z",
+  "lastModified": "2026-12-20T06:00:10.000Z",
   "trendingScore": 0,
-  "sha": "0e871184c63b4009794628cf2fc8104a39935dd2",
+  "sha": "382bb5132cb0ba77b30322ea6aa31ecd06d33ff6",
   "downloads": 18,
   "tags": [
    "mlx",
@@ -13891,9 +13894,9 @@
  {
   "_id": "6b25855fac074a08e1b44a02",
   "id": "hletrd/gemma-4-26B-A4B-it-Uncensored-MLX-4bit",
-  "lastModified": "2026-12-19T03:40:04.000Z",
+  "lastModified": "2026-12-20T06:00:07.000Z",
   "trendingScore": 0,
-  "sha": "c178cec862bcfcffd1a0bc5a29d9d00bd51026af",
+  "sha": "ebf1237bb80037f9bcdb2acc1ed1196995479b10",
   "downloads": 16,
   "tags": [
    "mlx",
@@ -13918,9 +13921,9 @@
  {
   "_id": "6b2587beaf7c7852adf8bdc5",
   "id": "hletrd/gemma-4-26B-A4B-it-Uncensored-NVFP4",
-  "lastModified": "2026-12-19T03:40:35.000Z",
+  "lastModified": "2026-12-20T05:42:24.000Z",
   "trendingScore": 0,
-  "sha": "b6678b30b8d40a3750ffa8aadf559b08d65f5feb",
+  "sha": "3adf58c2a3381f72ad6124682f0b6a30e9127a77",
   "downloads": 18,
   "tags": [
    "transformers",
