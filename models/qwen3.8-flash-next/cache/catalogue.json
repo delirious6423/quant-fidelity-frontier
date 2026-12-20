@@ -3,7 +3,7 @@
   "_id": "6a8edc2c225d22c0ee0fdab6",
   "id": "unsloth/Qwen3.8-Flash-Next-GGUF",
   "lastModified": "2026-11-13T10:49:42.000Z",
-  "trendingScore": 31,
+  "trendingScore": 30,
   "sha": "f5d175de2cf7f720d45d6064019a81fcf056e986",
   "downloads": 9188353,
   "tags": [
@@ -41,7 +41,7 @@
   "_id": "6a9e86d1dab7f88030e2af20",
   "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
   "lastModified": "2026-09-29T10:28:23.000Z",
-  "trendingScore": 15,
+  "trendingScore": 14,
   "sha": "ed59f92082b1e93c0e96d60a8b11aab089b52f09",
   "downloads": 8360580,
   "tags": [
@@ -71,7 +71,7 @@
   "_id": "6a8ecac19808154a6906b9bd",
   "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
   "lastModified": "2026-12-17T07:30:47.000Z",
-  "trendingScore": 11.2,
+  "trendingScore": 11.899999999999999,
   "sha": "f82e5142add97d7e2d6279bc73527448dc36f9d7",
   "downloads": 248660,
   "tags": [
@@ -107,7 +107,7 @@
   "_id": "6ac7c2c196215933e6db4535",
   "id": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
   "lastModified": "2026-12-16T21:29:15.000Z",
-  "trendingScore": 11,
+  "trendingScore": 10,
   "sha": "3c1a551a78413644741ed0057952b51e4d9df940",
   "downloads": 34366,
   "tags": [
@@ -135,7 +135,7 @@
   "_id": "6acbdd4b0fdd3575a61cc717",
   "id": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
   "lastModified": "2026-11-09T09:36:37.000Z",
-  "trendingScore": 9.1,
+  "trendingScore": 9.799999999999999,
   "sha": "cbc7fba13f1939ac3fa42b18d77ccf43847d74ef",
   "downloads": 1526050,
   "tags": [
@@ -405,6 +405,45 @@
   "createdAt": "2026-11-17T16:49:15.000Z"
  },
  {
+  "_id": "6a8eca50b033f157ab2b0d1a",
+  "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-FP8",
+  "lastModified": "2026-12-17T07:30:53.000Z",
+  "trendingScore": 2.8,
+  "sha": "fe0e0ca5c13a6ae157b1237da2aaa1496ba01b8e",
+  "downloads": 13886,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "qwen4_exp",
+   "image-text-to-text",
+   "abliterated",
+   "qwen",
+   "qwen4",
+   "qwen3.8",
+   "flash-next",
+   "uncensored",
+   "ai-red-team",
+   "red-teaming",
+   "moe",
+   "vision-language",
+   "function-calling",
+   "reasoning",
+   "mtp",
+   "fp8",
+   "block-fp8",
+   "vllm",
+   "conversational",
+   "en",
+   "zh",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "createdAt": "2026-08-26T11:13:20.000Z"
+ },
+ {
   "_id": "6b0608fc5554c506ffb1df66",
   "id": "Cracked-ANJ/Orca-Qwen3.8-Flash-Next-Abliterated-NVFP4-GPTQ-Strata",
   "lastModified": "2026-11-27T07:45:21.000Z",
@@ -579,45 +618,6 @@
    "region:us"
   ],
   "createdAt": "2026-12-02T14:26:14.000Z"
- },
- {
-  "_id": "6a8eca50b033f157ab2b0d1a",
-  "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-FP8",
-  "lastModified": "2026-12-17T07:30:53.000Z",
-  "trendingScore": 1.4,
-  "sha": "fe0e0ca5c13a6ae157b1237da2aaa1496ba01b8e",
-  "downloads": 13886,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "qwen4_exp",
-   "image-text-to-text",
-   "abliterated",
-   "qwen",
-   "qwen4",
-   "qwen3.8",
-   "flash-next",
-   "uncensored",
-   "ai-red-team",
-   "red-teaming",
-   "moe",
-   "vision-language",
-   "function-calling",
-   "reasoning",
-   "mtp",
-   "fp8",
-   "block-fp8",
-   "vllm",
-   "conversational",
-   "en",
-   "zh",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "region:us"
-  ],
-  "createdAt": "2026-08-26T11:13:20.000Z"
  },
  {
   "_id": "6a8ee7c9cee02e94f11eb54d",
@@ -1217,36 +1217,6 @@
    "conversational"
   ],
   "createdAt": "2026-09-19T18:32:33.000Z"
- },
- {
-  "_id": "6b0d76552cbcb3cea9edfef9",
-  "id": "jcartu/WARMIND-Qwen3.8-Flash-Next-DUO-FLARE-gb202",
-  "lastModified": "2026-12-13T17:26:05.000Z",
-  "trendingScore": 0.7,
-  "sha": "5ecab82483be16b9873540ef655823300818afd2",
-  "downloads": 0,
-  "tags": [
-   "flare",
-   "safetensors",
-   "warmind",
-   "duo",
-   "core-parameters",
-   "per-request-steering",
-   "abliterated",
-   "uncensored",
-   "qwen3.8",
-   "qwen3.8-flash-next",
-   "gb202",
-   "sm120",
-   "csf",
-   "image-text-to-text",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "8-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-11-30T13:12:53.000Z"
  },
  {
   "_id": "6b201981a1a0e9a6b680dd4c",
@@ -16892,9 +16862,9 @@
  {
   "_id": "6af936670a621b28fe079067",
   "id": "Maximilian228/Geode-Qwen3.8-Flash-Next",
-  "lastModified": "2026-12-15T07:59:12.000Z",
+  "lastModified": "2026-12-20T00:16:39.000Z",
   "trendingScore": 0,
-  "sha": "ead065f058e9d67b978e185d9e60620ff946cdac",
+  "sha": "b82ca6749dc8b1f842557b3dfbb93f932dfcb988",
   "downloads": 189,
   "tags": [
    "gguf",
@@ -18584,32 +18554,6 @@
   "createdAt": "2026-11-24T17:20:13.000Z"
  },
  {
-  "_id": "6b05c74d1cc89aec6141a38c",
-  "id": "darrellbest/Qwen3.8-Flash-Next-Magma-Coder-W4A16",
-  "lastModified": "2026-11-26T12:19:59.000Z",
-  "trendingScore": 0,
-  "sha": "b57d2a617808122d4c5f24c082a7125278639710",
-  "downloads": 76,
-  "tags": [
-   "vllm",
-   "safetensors",
-   "qwen4_exp",
-   "compressed-tensors",
-   "w4a16",
-   "int4",
-   "qwen4exp",
-   "coding",
-   "agent",
-   "tool-calling",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "region:us"
-  ],
-  "createdAt": "2026-11-24T17:20:13.000Z"
- },
- {
   "_id": "6b05c74de23374fe5b23ba46",
   "id": "darrellbest/Qwen3.8-Flash-Next-Magma-Coder-MLX",
   "lastModified": "2026-11-26T12:21:27.000Z",
@@ -18728,58 +18672,6 @@
    "region:us"
   ],
   "createdAt": "2026-11-25T18:09:26.000Z"
- },
- {
-  "_id": "6b07612f309758df2d9858ad",
-  "id": "darrellbest/Qwen3.8-Flash-Next-Magma-Coder-MLX-PerExpert",
-  "lastModified": "2026-11-26T12:21:28.000Z",
-  "trendingScore": 0,
-  "sha": "1e47d037d868cfdd4c3f146690c7169830a59191",
-  "downloads": 296,
-  "tags": [
-   "mlx",
-   "safetensors",
-   "qwen4_exp",
-   "imatrix",
-   "magma",
-   "experimental",
-   "qwen4exp",
-   "coding",
-   "agent",
-   "tool-calling",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "4-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-11-25T22:29:03.000Z"
- },
- {
-  "_id": "6b077a1bab380775446f8485",
-  "id": "darrellbest/Qwen3.8-Flash-Next-Magma-Coder-GGUF-PerExpert",
-  "lastModified": "2026-11-26T12:19:58.000Z",
-  "trendingScore": 0,
-  "sha": "9b6b4d63519c585c3c2e18013a81826e9a57e582",
-  "downloads": 503,
-  "tags": [
-   "gguf",
-   "imatrix",
-   "magma",
-   "experimental",
-   "qwen4exp",
-   "coding",
-   "agent",
-   "tool-calling",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "region:us"
-  ],
-  "createdAt": "2026-11-26T00:15:23.000Z"
  },
  {
   "_id": "6b08a820a4b5dfd0415a86cb",
@@ -19268,6 +19160,36 @@
    "region:us"
   ],
   "createdAt": "2026-11-30T12:28:22.000Z"
+ },
+ {
+  "_id": "6b0d76552cbcb3cea9edfef9",
+  "id": "jcartu/WARMIND-Qwen3.8-Flash-Next-DUO-FLARE-gb202",
+  "lastModified": "2026-12-13T17:26:05.000Z",
+  "trendingScore": 0,
+  "sha": "5ecab82483be16b9873540ef655823300818afd2",
+  "downloads": 0,
+  "tags": [
+   "flare",
+   "safetensors",
+   "warmind",
+   "duo",
+   "core-parameters",
+   "per-request-steering",
+   "abliterated",
+   "uncensored",
+   "qwen3.8",
+   "qwen3.8-flash-next",
+   "gb202",
+   "sm120",
+   "csf",
+   "image-text-to-text",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "8-bit",
+   "region:us"
+  ],
+  "createdAt": "2026-11-30T13:12:53.000Z"
  },
  {
   "_id": "6b0db10758018ad9bacb9594",
