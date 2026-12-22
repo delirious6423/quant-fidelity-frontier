@@ -74,6 +74,26 @@
   "createdAt": "2026-10-13T14:19:48.000Z"
  },
  {
+  "_id": "6ad0e0971b32f13a90b9df8a",
+  "id": "ggml-org/LFM2.5-24B-A2B-GGUF",
+  "lastModified": "2026-11-12T09:58:36.000Z",
+  "trendingScore": 1,
+  "sha": "06fd877f89aff75ad7f874f9cda22e7e71fbb910",
+  "downloads": 7926,
+  "tags": [
+   "gguf",
+   "quantized",
+   "text-generation",
+   "base_model:LiquidAI/LFM2.5-24B-A2B",
+   "base_model:quantized:LiquidAI/LFM2.5-24B-A2B",
+   "license:other",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-10-15T14:17:59.000Z"
+ },
+ {
   "_id": "6ae0f3ece66502ba50258028",
   "id": "abenzerps/LFM2.5-24B-A2B-Uncensored-GSQ-RCO-GGUF",
   "lastModified": "2026-10-29T00:40:57.000Z",
@@ -1894,26 +1914,6 @@
   "createdAt": "2026-10-15T14:06:19.000Z"
  },
  {
-  "_id": "6ad0e0971b32f13a90b9df8a",
-  "id": "ggml-org/LFM2.5-24B-A2B-GGUF",
-  "lastModified": "2026-11-12T09:58:36.000Z",
-  "trendingScore": 0,
-  "sha": "06fd877f89aff75ad7f874f9cda22e7e71fbb910",
-  "downloads": 7926,
-  "tags": [
-   "gguf",
-   "quantized",
-   "text-generation",
-   "base_model:LiquidAI/LFM2.5-24B-A2B",
-   "base_model:quantized:LiquidAI/LFM2.5-24B-A2B",
-   "license:other",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-10-15T14:17:59.000Z"
- },
- {
   "_id": "6ad0f773c51f1a47f853ba85",
   "id": "Starw1/LFM2.5-24B-A2B-QAD-MLX-4bit",
   "lastModified": "2026-10-15T16:40:38.000Z",
@@ -2569,9 +2569,9 @@
  {
   "_id": "6ade6d4beb1f2ac4e4acc975",
   "id": "kingjones777/LFM2.5-24B-A2B-ROCmFP4-GGUF",
-  "lastModified": "2026-12-21T13:10:05.000Z",
+  "lastModified": "2026-12-22T02:13:20.000Z",
   "trendingScore": 0,
-  "sha": "8ae6f96eb713e603b6708316a87137bf7838da7a",
+  "sha": "cfb56a6cb3568228fae6aafe2baa757e639156fa",
   "downloads": 453,
   "tags": [
    "gguf",
@@ -2796,9 +2796,9 @@
  {
   "_id": "6af94b14c0f1dc548b969449",
   "id": "goodmai/LFM2.5-24B-A2B-MLX-4bit",
-  "lastModified": "2026-11-17T14:55:52.000Z",
+  "lastModified": "2026-12-22T02:51:39.000Z",
   "trendingScore": 0,
-  "sha": "17de434e2ef00a5b53fa36257ff08c256e562793",
+  "sha": "190f8fe10d9d0389d0d2fcdbe19fe11bbf801ad4",
   "downloads": 98,
   "tags": [
    "mlx",
@@ -2808,6 +2808,8 @@
    "lfm2.5",
    "edge",
    "moe",
+   "basalt",
+   "apple-silicon",
    "text-generation",
    "conversational",
    "en",
@@ -2923,5 +2925,69 @@
    "conversational"
   ],
   "createdAt": "2026-12-21T04:46:54.000Z"
+ },
+ {
+  "_id": "6b29d7b858ce9498f64c3754",
+  "id": "amd/LFM2.5-24B-A2B-w8a8-llmcompressor",
+  "lastModified": "2026-12-22T01:53:38.000Z",
+  "trendingScore": 0,
+  "sha": "4fb8fc5d4e90ca6fcca4acf56164ab2d14befa20",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "lfm2_moe",
+   "text-generation",
+   "quantized",
+   "int8",
+   "w8a8",
+   "dynamic-quantization",
+   "8-bit",
+   "llm-compressor",
+   "zendnn",
+   "compressed-tensors",
+   "amd",
+   "cpu-inference",
+   "conversational",
+   "en",
+   "base_model:LiquidAI/LFM2.5-24B-A2B",
+   "base_model:quantized:LiquidAI/LFM2.5-24B-A2B",
+   "license:other",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "createdAt": "2026-12-22T01:51:52.000Z"
+ },
+ {
+  "_id": "6b29ddfaa1d8f1ab26293c04",
+  "id": "amd/LFM2.5-24B-A2B-w4a16-llmcompressor",
+  "lastModified": "2026-12-22T02:20:01.000Z",
+  "trendingScore": 0,
+  "sha": "4c235c7ff4edeb35719f878ed01e0f2915201f55",
+  "downloads": 0,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "lfm2_moe",
+   "text-generation",
+   "quantized",
+   "int4",
+   "w4a16",
+   "weight-only",
+   "4-bit",
+   "llm-compressor",
+   "zendnn",
+   "compressed-tensors",
+   "amd",
+   "cpu-inference",
+   "conversational",
+   "en",
+   "base_model:LiquidAI/LFM2.5-24B-A2B",
+   "base_model:quantized:LiquidAI/LFM2.5-24B-A2B",
+   "license:other",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "createdAt": "2026-12-22T02:18:34.000Z"
  }
 ]

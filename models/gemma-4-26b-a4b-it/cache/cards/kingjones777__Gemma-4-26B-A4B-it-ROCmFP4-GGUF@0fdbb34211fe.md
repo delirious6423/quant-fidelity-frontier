@@ -1,0 +1,90 @@
+---
+license: gemma
+base_model: google/gemma-4-26B-A4B-it
+base_model_relation: quantized
+pipeline_tag: image-text-to-text
+library_name: gguf
+tags: [gguf, rocmfp4, rocmfpx, strix-halo, gfx1151, amd, rocm, gemma, moe, multimodal, quantized]
+---
+
+# Gemma 4 26B-A4B IT · Super Roc for AMD Strix Halo
+
+I built these GGUFs from Google's [instruction-tuned Gemma 4 26B-A4B](https://huggingface.co/google/gemma-4-26B-A4B-it) for the Ryzen AI Max+ 395 with Radeon 8060S graphics and 128 GB of unified memory. This is the 26B mixture-of-experts model with about 4B active parameters per token.
+
+**Start with [Q4 COHERENT](https://huggingface.co/kingjones777/Gemma-4-26B-A4B-it-ROCmFP4-GGUF/resolve/main/gemma-4-26B-A4B-it-Q4_0_ROCMFP4_COHERENT.gguf) (13.45 GiB)** for text. For speculative decoding, also download the [matching Q8 MTP assistant](https://huggingface.co/kingjones777/Gemma-4-26B-A4B-it-ROCmFP4-GGUF/resolve/main/mtp-gemma-4-26B-A4B-it-Q8_0.gguf). The model can also run without the assistant. For image input, see the separate vision instructions below.
+
+These are post-training quantizations of the standard IT checkpoint. Google's [QAT release](https://huggingface.co/google/gemma-4-26B-A4B-it-qat-q4_0-gguf) uses separately trained weights. Keep each target with its corresponding assistant.
+
+## Super Roc measurements · December 2026
+
+I tested Q4 COHERENT on one GPU with a single request at a time. Rates are tokens per second. Prompt processing and generation are timed separately. Prompt length, output and runtime affect speed.
+
+### With the files in this repository
+
+| Input tokens | Warm prefill | Generation without MTP | Generation with the included Q8 MTP |
+|---:|---:|---:|---:|
+| 2,048 | 1,977.7 | 59.85 | 69.08 |
+| 8,192 | 1,757.6 | 58.62 | 59.65 |
+
+The prefill and undrafted columns are medians of three runs. The MTP column uses two proposals on a separate fixed continuation at each length, with 128 timed output tokens. Those two drafted continuations matched their respective greedy controls.
+
+### Development results
+
+A separate development build with an adapted [Oneiron MTP assistant](https://huggingface.co/oneiron-dev/gemma-4-26B-A4B-it-MTP-v1-GGUF) produced the following completed answers. That assistant is separate from the Q8 file in this repository.
+
+| Task | Input tokens | Output tokens | Prefill | Generation | End to end |
+|---|---:|---:|---:|---:|---:|
+| Write an announcement from notes | 2,102 | 91 | 2,330.55 | 76.66 | 2.23 s |
+| Explain lunar phases | 51 | 93 | 350.96 | 81.74 | 1.30 s |
+| Write a Python function | 54 | 103 | 375.72 | 135.96 | 0.91 s |
+
+These are medians of three runs per task. All three answers matched their target-only controls. The Python function passed 3,280 inputs. The coding rate applies to this function only. On two prose prompts of 2,030 and 2,038 tokens, four-run mean prefill ranged from 2,388 to 2,472 tok/s and generation from 72.07 to 74.35 tok/s with output capped at 128 tokens.
+
+## Run a text server
+
+Install [Super Roc](https://github.com/kingjones30/superroc/releases) and run this command in the directory containing the two files. Use a build with Gemma 4 26B-A4B support. This is a starting configuration for text generation. The experimental measurements above use development builds.
+
+```bash
+superroc serve llm -m gemma-4-26B-A4B-it-Q4_0_ROCMFP4_COHERENT.gguf \
+  --host 127.0.0.1 --port 8080 -c 10240 \
+  --speculative mtp --mtp-model mtp-gemma-4-26B-A4B-it-Q8_0.gguf --draft-tokens 2
+```
+
+Send requests to `http://127.0.0.1:8080/v1/chat/completions`. To run without drafting, omit the last line and remove the preceding continuation backslash.
+
+## Other quantizations and compatibility
+
+These files use custom ROCmFP4 or ROCmFPX tensor types. A generic GGUF loader may reject them. The table below preserves the original ROCmFPX llama.cpp measurements for choosing among the files. These are older 300-token decode tests on ROCm 7.2.4, in tok/s, with the first warm-up discarded. They used a different engine and workload from the Super Roc tests above.
+
+| file | ftype | size | BPW | `token_embd` | decode + MTP | decode alone |
+|---|---|---|---|---|---|---|
+| `gemma-4-26B-A4B-it-Q4_0_ROCMFP4_COHERENT.gguf` | 102 | 13.45 GiB | 4.57 | q6_K | **60.11 t/s** | 54.39 |
+| `gemma-4-26B-A4B-it-Q4_0_ROCMFP4_FAST_COHERENT.gguf` | 104 | 12.73 GiB | 4.33 | q6_K | 55.50 t/s | **58.33 t/s** |
+| `gemma-4-26B-A4B-it-Q6_0_ROCMFPX_AGENT.gguf` | 114 | 21.81 GiB | 7.42 | q8_0 | 45.33 t/s | 43.39 |
+| `gemma-4-26B-A4B-it-Q8_0_ROCMFPX.gguf` | 111 | 24.30 GiB | 8.27 | q8_0 | 46.50 t/s | 41.84 |
+| `gemma-4-26B-A4B-it-Q8_0_ROCMFPX_AGENT.gguf` | 115 | 24.67 GiB | 8.39 | q8_0 | **47.58 t/s** | 41.34 |
+
+### ROCmFPX text example
+
+```bash
+llama-server -m gemma-4-26B-A4B-it-Q4_0_ROCMFP4_COHERENT.gguf \
+  --spec-type draft-mtp --model-draft mtp-gemma-4-26B-A4B-it-Q8_0.gguf \
+  --spec-draft-ngl 999 --spec-draft-n-max 3 \
+  -ngl 999 -c 4096 -fa on -fit off -np 1
+```
+
+### Vision
+
+Download [mmproj-BF16.gguf](https://huggingface.co/kingjones777/Gemma-4-26B-A4B-it-ROCmFP4-GGUF/resolve/main/mmproj-BF16.gguf) for images. **Run vision without MTP.** The ROCmFPX build used here can abort when image input and drafting are enabled together. Start a separate server for vision.
+
+```bash
+llama-server -m gemma-4-26B-A4B-it-Q4_0_ROCMFP4_COHERENT.gguf \
+  --mmproj mmproj-BF16.gguf -ngl 999 -c 4096 -fa off -fit off
+```
+
+## Sources and verification
+
+- Google DeepMind provided [Gemma 4 26B-A4B IT](https://huggingface.co/google/gemma-4-26B-A4B-it) and its [assistant](https://huggingface.co/google/gemma-4-26B-A4B-it-assistant). The upstream model card lists Apache 2.0.
+- I used the [ROCmFPX](https://github.com/charlie12345/ROCmFPX) quantization tools and tested text generation with [Super Roc](https://github.com/kingjones30/superroc).
+- [Original measurements and vision checks](https://huggingface.co/kingjones777/Gemma-4-26B-A4B-it-ROCmFP4-GGUF/blob/48f2f3b290d121a1014f87879d02681fc944a0cf/README.md) include the earlier per-run data. The December update refreshes the documentation and measurements. The GGUF files are unchanged.
+- [Gemma 4 31B IT for Strix Halo](https://huggingface.co/kingjones777/Gemma-4-31B-it-ROCmFP4-GGUF) is the other size in this comparison.
