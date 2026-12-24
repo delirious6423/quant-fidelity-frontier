@@ -3,7 +3,7 @@
   "_id": "69cd2ed58fcb50f877e8912d",
   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
   "lastModified": "2026-07-17T13:00:49.000Z",
-  "trendingScore": 20,
+  "trendingScore": 19,
   "sha": "c099eb48e663fd284577b04978a94ffccb261841",
   "downloads": 4863858,
   "tags": [
@@ -27,7 +27,7 @@
   "_id": "6a3c6bacea38e2f7f216ce43",
   "id": "HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP",
   "lastModified": "2026-06-25T00:22:39.000Z",
-  "trendingScore": 10.5,
+  "trendingScore": 11.2,
   "sha": "f9093662a2e7ae0503f637088bc96f77a1a70c83",
   "downloads": 604073,
   "tags": [
@@ -57,7 +57,7 @@
   "_id": "6a05f7507c68f7caa0f17290",
   "id": "HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced",
   "lastModified": "2026-05-14T17:07:52.000Z",
-  "trendingScore": 5.6,
+  "trendingScore": 4.8999999999999995,
   "sha": "96c11c22b1128c3c8c655b21557b409f307c557f",
   "downloads": 203672,
   "tags": [
@@ -80,6 +80,26 @@
    "conversational"
   ],
   "createdAt": "2026-05-14T16:24:48.000Z"
+ },
+ {
+  "_id": "69ccf47089c66121f3470bbf",
+  "id": "ggml-org/gemma-4-26B-A4B-it-GGUF",
+  "lastModified": "2026-11-12T09:56:35.000Z",
+  "trendingScore": 4,
+  "sha": "1ca99aae748b4b01f609fa51eb23682ee5f00b85",
+  "downloads": 455619,
+  "tags": [
+   "gguf",
+   "quantized",
+   "image-text-to-text",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-04-01T10:33:20.000Z"
  },
  {
   "_id": "6a51aa283a4b75151ba86a3c",
@@ -120,26 +140,6 @@
    "conversational"
   ],
   "createdAt": "2026-12-04T05:55:06.000Z"
- },
- {
-  "_id": "69ccf47089c66121f3470bbf",
-  "id": "ggml-org/gemma-4-26B-A4B-it-GGUF",
-  "lastModified": "2026-11-12T09:56:35.000Z",
-  "trendingScore": 3,
-  "sha": "1ca99aae748b4b01f609fa51eb23682ee5f00b85",
-  "downloads": 455619,
-  "tags": [
-   "gguf",
-   "quantized",
-   "image-text-to-text",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-04-01T10:33:20.000Z"
  },
  {
   "_id": "69cea443f501de9d605b209a",
@@ -328,6 +328,50 @@
    "conversational"
   ],
   "createdAt": "2026-12-22T07:09:11.000Z"
+ },
+ {
+  "_id": "6b2caea36dfd7add8980c78d",
+  "id": "luluw/Gemma-4-26B-A4B-NVFP4-en-ne-latin_ne-80k-trim",
+  "lastModified": "2026-12-24T05:44:30.000Z",
+  "trendingScore": 1,
+  "sha": "603be14aac4bc3bd77e6406721ff5840b5853f71",
+  "downloads": 0,
+  "tags": [
+   "Model Optimizer",
+   "safetensors",
+   "gemma4",
+   "vocabulary-trimming",
+   "english",
+   "nepali",
+   "romanized-nepali",
+   "code",
+   "emoji",
+   "trimmed-vocab",
+   "nvidia",
+   "ModelOpt",
+   "quantized",
+   "NVFP4",
+   "gemma4-26b-A4B-it",
+   "text-generation",
+   "conversational",
+   "en",
+   "ne",
+   "dataset:lbourdois/fineweb-2-trimming",
+   "dataset:codeparrot/codeparrot-clean",
+   "dataset:ise-uiuc/Magicoder-OSS-Instruct-75K",
+   "dataset:m-a-p/CodeFeedback-Filtered-Instruction",
+   "dataset:nvidia/OpenCodeReasoning",
+   "dataset:meta-math/MetaMathQA",
+   "dataset:open-r1/OpenR1-Math-220k",
+   "arxiv:2607.02770",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "8-bit",
+   "modelopt",
+   "region:us"
+  ],
+  "createdAt": "2026-12-24T05:33:23.000Z"
  },
  {
   "_id": "69d8ac32c3f18b2e83e2ad7c",
@@ -13246,9 +13290,9 @@
  {
   "_id": "6b1a8f577b08bfa90b9d883f",
   "id": "citavyn/Citavyn-Ent-G4-26B-A4B-FP8-dynamic",
-  "lastModified": "2026-12-10T12:55:55.000Z",
+  "lastModified": "2026-12-24T04:19:25.000Z",
   "trendingScore": 0,
-  "sha": "5bdafee1c529fd3bc6da6878eca172b4c6f82090",
+  "sha": "d47d5ef25be37f90bd6c09c405757aca6a3c0175",
   "downloads": 14,
   "tags": [
    "safetensors",
@@ -13258,7 +13302,7 @@
    "moe",
    "rag",
    "enterprise-governance",
-   "text-generation",
+   "image-text-to-text",
    "conversational",
    "en",
    "base_model:google/gemma-4-26B-A4B-it",
@@ -13302,9 +13346,9 @@
  {
   "_id": "6b1aa3e1c00331c55299ae37",
   "id": "citavyn/Citavyn-Ent-G4-26B-A4B-GGUF",
-  "lastModified": "2026-12-10T13:11:53.000Z",
+  "lastModified": "2026-12-24T04:19:22.000Z",
   "trendingScore": 0,
-  "sha": "09449061ecb705a17d32e469f936aa0f2bf07f43",
+  "sha": "f8ceba770f4d1766bba981f58b066be1d67c2349",
   "downloads": 266,
   "tags": [
    "gguf",
@@ -13313,7 +13357,7 @@
    "moe",
    "rag",
    "enterprise-governance",
-   "text-generation",
+   "image-text-to-text",
    "en",
    "base_model:google/gemma-4-26B-A4B-it",
    "base_model:quantized:google/gemma-4-26B-A4B-it",
@@ -13536,9 +13580,9 @@
  {
   "_id": "6b1de66b1be747ba0bfd8337",
   "id": "Xylolabs/gemma-4-26B-A4B-it-NVFP4",
-  "lastModified": "2026-12-23T23:42:38.000Z",
+  "lastModified": "2026-12-24T03:16:09.000Z",
   "trendingScore": 0,
-  "sha": "486298c167a36387da549324a2c16fb514523307",
+  "sha": "8c13b671bf7a14f37320f6b76b8ad9f3079243e5",
   "downloads": 214,
   "tags": [
    "transformers",
@@ -14013,34 +14057,5 @@
    "conversational"
   ],
   "createdAt": "2026-12-22T09:22:27.000Z"
- },
- {
-  "_id": "6b2c4ba1f491d2aac721dfe7",
-  "id": "asf0/gemma-4-26B-A4B-it-GSQ-W4A16",
-  "lastModified": "2026-12-24T00:24:25.000Z",
-  "trendingScore": 0,
-  "sha": "b2c01d7c97e2872413bd6d9afd8a2e3daf271fbd",
-  "downloads": 0,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "gemma4",
-   "image-text-to-text",
-   "compressed-tensors",
-   "w4a16",
-   "w8a16",
-   "gsq-rco",
-   "kl-qad",
-   "moe",
-   "vllm",
-   "multimodal",
-   "conversational",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us"
-  ],
-  "createdAt": "2026-12-23T22:30:57.000Z"
  }
 ]
