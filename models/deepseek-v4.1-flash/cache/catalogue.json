@@ -33,7 +33,7 @@
   "_id": "6aa49210e29d415b0d586896",
   "id": "antirez/deepseek-v4.1-flash-gguf",
   "lastModified": "2026-12-16T10:31:11.000Z",
-  "trendingScore": 3,
+  "trendingScore": 2,
   "sha": "430c6440ef58ddb561e43d8e7b13ecc0e4a8cc2a",
   "downloads": 871751,
   "tags": [
@@ -77,56 +77,24 @@
   "createdAt": "2026-09-13T01:38:34.000Z"
  },
  {
-  "_id": "6aaafe16381ccf4e5e515ffa",
-  "id": "nvidia/DeepSeek-V4.1-Flash-NVFP4",
-  "lastModified": "2026-10-14T16:40:46.000Z",
+  "_id": "6aabcf64864d0babce06e8d0",
+  "id": "Lucebox/DeepSeek-V4.1-Flash-ROCMFP23-GGUF",
+  "lastModified": "2026-10-18T12:24:45.000Z",
   "trendingScore": 1,
-  "sha": "c48dca0146b56d64c8116dbb6fcace8b7cc835f8",
-  "downloads": 4355,
-  "tags": [
-   "Model Optimizer",
-   "safetensors",
-   "deepseek_v41",
-   "nvidia",
-   "ModelOpt",
-   "DeepSeekV4",
-   "quantized",
-   "FP4",
-   "fp4",
-   "image-text-to-text",
-   "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
-   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
-   "license:mit",
-   "8-bit",
-   "fp8",
-   "region:us"
-  ],
-  "createdAt": "2026-09-16T20:37:42.000Z"
- },
- {
-  "_id": "6ac511c9efa1cc2258256b69",
-  "id": "pokey2025/DeepSeek-V4.1-Flash-ik-llama-GGUF",
-  "lastModified": "2026-10-11T01:01:20.000Z",
-  "trendingScore": 1,
-  "sha": "065fbe83c619a89ff219544fe0c23801f1a83737",
-  "downloads": 875,
+  "sha": "f50369398ceae97730a0ad4771c770331fc08a11",
+  "downloads": 186897,
   "tags": [
    "gguf",
-   "ik_llama.cpp",
    "deepseek",
-   "vision",
-   "mmproj",
-   "dspark",
-   "speculative-decoding",
-   "text-generation",
-   "conversational",
+   "lucebox",
+   "rocmfp",
    "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
    "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
    "license:mit",
-   "endpoints_compatible",
-   "region:us"
+   "region:us",
+   "imatrix"
   ],
-  "createdAt": "2026-10-06T15:20:41.000Z"
+  "createdAt": "2026-09-17T11:30:44.000Z"
  },
  {
   "_id": "6af310cf68e9bb891062b369",
@@ -207,6 +175,38 @@
    "conversational"
   ],
   "createdAt": "2026-12-16T18:06:04.000Z"
+ },
+ {
+  "_id": "6b24b1ffc529998aca987b69",
+  "id": "AXERA-TECH/DeepSeek-V4.1-Flash-AX8860-llama.cpp",
+  "lastModified": "2026-12-23T08:06:10.000Z",
+  "trendingScore": 1,
+  "sha": "94dec024d641bb9cdc2dd093e2a33a123f919473",
+  "downloads": 1211,
+  "tags": [
+   "llama.cpp",
+   "gguf",
+   "axera",
+   "ax8860",
+   "deepseek-v4.1-flash",
+   "moe",
+   "nvfp4",
+   "speculative-decoding",
+   "dspark",
+   "axshmem",
+   "neulink",
+   "ced",
+   "text-generation",
+   "zh",
+   "en",
+   "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
+   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
+   "license:mit",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-12-18T04:09:35.000Z"
  },
  {
   "_id": "6aa262fa6a491fa5b8af320a",
@@ -1494,6 +1494,33 @@
   "createdAt": "2026-09-16T14:20:38.000Z"
  },
  {
+  "_id": "6aaafe16381ccf4e5e515ffa",
+  "id": "nvidia/DeepSeek-V4.1-Flash-NVFP4",
+  "lastModified": "2026-10-14T16:40:46.000Z",
+  "trendingScore": 0,
+  "sha": "c48dca0146b56d64c8116dbb6fcace8b7cc835f8",
+  "downloads": 4355,
+  "tags": [
+   "Model Optimizer",
+   "safetensors",
+   "deepseek_v41",
+   "nvidia",
+   "ModelOpt",
+   "DeepSeekV4",
+   "quantized",
+   "FP4",
+   "fp4",
+   "image-text-to-text",
+   "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
+   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
+   "license:mit",
+   "8-bit",
+   "fp8",
+   "region:us"
+  ],
+  "createdAt": "2026-09-16T20:37:42.000Z"
+ },
+ {
   "_id": "6aab0d14d49178e986cc6349",
   "id": "luganoquant/DeepSeek-V4.1-Flash-UNCENSORED-FP8",
   "lastModified": "2026-09-16T21:41:41.000Z",
@@ -1625,26 +1652,6 @@
    "region:us"
   ],
   "createdAt": "2026-09-17T10:45:03.000Z"
- },
- {
-  "_id": "6aabcf64864d0babce06e8d0",
-  "id": "Lucebox/DeepSeek-V4.1-Flash-ROCMFP23-GGUF",
-  "lastModified": "2026-10-18T12:24:45.000Z",
-  "trendingScore": 0,
-  "sha": "f50369398ceae97730a0ad4771c770331fc08a11",
-  "downloads": 186897,
-  "tags": [
-   "gguf",
-   "deepseek",
-   "lucebox",
-   "rocmfp",
-   "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
-   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
-   "license:mit",
-   "region:us",
-   "imatrix"
-  ],
-  "createdAt": "2026-09-17T11:30:44.000Z"
  },
  {
   "_id": "6aabee3396c53073aa5a4fb9",
@@ -2359,6 +2366,31 @@
    "region:us"
   ],
   "createdAt": "2026-10-03T07:43:49.000Z"
+ },
+ {
+  "_id": "6ac511c9efa1cc2258256b69",
+  "id": "pokey2025/DeepSeek-V4.1-Flash-ik-llama-GGUF",
+  "lastModified": "2026-10-11T01:01:20.000Z",
+  "trendingScore": 0,
+  "sha": "065fbe83c619a89ff219544fe0c23801f1a83737",
+  "downloads": 875,
+  "tags": [
+   "gguf",
+   "ik_llama.cpp",
+   "deepseek",
+   "vision",
+   "mmproj",
+   "dspark",
+   "speculative-decoding",
+   "text-generation",
+   "conversational",
+   "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
+   "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
+   "license:mit",
+   "endpoints_compatible",
+   "region:us"
+  ],
+  "createdAt": "2026-10-06T15:20:41.000Z"
  },
  {
   "_id": "6ac5eb27da2f0f4b3c85216d",
@@ -3928,35 +3960,33 @@
   "createdAt": "2026-12-11T22:29:30.000Z"
  },
  {
-  "_id": "6b24b1ffc529998aca987b69",
-  "id": "AXERA-TECH/DeepSeek-V4.1-Flash-AX8860-llama.cpp",
-  "lastModified": "2026-12-23T08:06:10.000Z",
+  "_id": "6b2c6d7baaabf4dc2d081854",
+  "id": "cklxx/DeepSeek-V4.1-Flash-TierVQ-MoE-v2-3Tier",
+  "lastModified": "2026-12-24T00:59:45.000Z",
   "trendingScore": 0,
-  "sha": "94dec024d641bb9cdc2dd093e2a33a123f919473",
-  "downloads": 1211,
+  "sha": "e96852572ea411490118c23d2c164fb59898ea2b",
+  "downloads": 0,
   "tags": [
-   "llama.cpp",
-   "gguf",
-   "axera",
-   "ax8860",
-   "deepseek-v4.1-flash",
-   "moe",
-   "nvfp4",
-   "speculative-decoding",
-   "dspark",
-   "axshmem",
-   "neulink",
-   "ced",
+   "transformers",
+   "safetensors",
+   "deepseek_v41",
    "text-generation",
-   "zh",
-   "en",
+   "deepseek",
+   "moe",
+   "vector-quantization",
+   "tiervq-moe",
+   "3-tier-quantization",
+   "mxfp4",
+   "self-distillation",
+   "local-ai",
+   "conversational",
    "base_model:deepseek-ai/DeepSeek-V4.1-Flash",
    "base_model:quantized:deepseek-ai/DeepSeek-V4.1-Flash",
    "license:mit",
    "endpoints_compatible",
-   "region:us",
-   "conversational"
+   "fp8",
+   "region:us"
   ],
-  "createdAt": "2026-12-18T04:09:35.000Z"
+  "createdAt": "2026-12-24T00:55:23.000Z"
  }
 ]
