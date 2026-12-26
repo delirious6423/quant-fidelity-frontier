@@ -1,0 +1,137 @@
+---
+license: apache-2.0
+library_name: mtplx
+pipeline_tag: image-text-to-text
+base_model: Qwen/Qwen3.8-27B
+base_model_relation: quantized
+tags:
+- mlx
+- mtplx
+- apple-silicon
+- macos
+- mac
+- qwen
+- qwen3.8
+- qwen3.8-27b
+- 27b
+- speculative-decoding
+- multi-token-prediction
+- mtp
+- 4-bit
+- vision
+- image-text-to-text
+- tool-calling
+- coding
+- agents
+- local-ai
+- local-llm
+- llm
+- chat
+- quantized
+- bf16
+- m3
+- m4
+- m5
+- m5-max
+- m5-ultra
+- macbook-pro
+- mac-studio
+- claude-code
+- codex
+- opencode
+- pi
+- hermes
+---
+
+# Qwen 3.8 27B for Mac: Bare Speed (4-bit, MLX)
+
+Qwen 3.8 27B is Qwen's open-weight model for coding, reasoning and pictures, and this is the smallest pack of it: 16.31 GB for Macs with Apple Silicon, vision included. It runs with [MTPLX](https://mtplx.com) on M3, M4 and M5 Macs with 32 GB of memory or more.
+
+**[MTPLX](https://mtplx.com): the fastest way to run Qwen 3.8 on a Mac.**
+
+The fastest of the three MTPLX Qwen 3.8 builds and the smallest download.
+
+This is a Qwen3.8-27B MLX pack for MTPLX, the fastest way to run Qwen 3.8 27B on a Mac. The original, [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B), has 27 billion parameters, a draft head of its own and a context window of 262,144 tokens. All of its 27 billion parameters work on every token, so it is slower than a Mixture-of-Experts model of the same size.
+
+## Which pack for which Mac
+
+| Memory | M3, M4 or M5 | M1 or M2 |
+|---|---|---|
+| 64 GB or more | [Optimized Speed](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed), or [Optimized Quality](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Quality) for the closest match | [Optimized Speed FP16](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed-FP16), or [Optimized Quality FP16](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Quality-FP16) for the closest match |
+| 48 GB | [Optimized Speed](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed) | no such Mac |
+| 32 or 36 GB | [Bare Speed](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Bare-Speed); [Optimized Speed](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed) is a tight fit | [Bare Speed FP16](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Bare-Speed-FP16); [Optimized Speed FP16](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed-FP16) is a tight fit |
+| 16 to 31 GB | [Bonsai 2 27B](https://huggingface.co/Youssofal/Ternary-Bonsai-2-27B-MTPLX-Optimized-Speed), the same model in half the memory | [Qwen 3.5 9B FP16](https://huggingface.co/Youssofal/Qwen3.5-9B-MTPLX-Optimized-Speed-FP16) |
+
+The MTPLX app and `mtplx start` read your chip and your memory and offer what fits. From 36 GB on they suggest [Qwen 4 35B-A3B](https://huggingface.co/Youssofal/Qwen4-35B-A3B-MTPLX-Bare-Speed) first. MTPLX in comparison: [mtplx.com/compare](https://mtplx.com/compare/).
+
+## Start in two commands
+
+```bash
+brew install youssofal/mtplx/mtplx
+mtplx start claude-code --model Youssofal/Qwen3.8-27B-MTPLX-Bare-Speed
+```
+
+The second command downloads the pack, starts it and opens Claude Code on it. `codex`, `opencode`, `pi` and `hermes` work the same way. You need the current MTPLX and macOS 14 or later; `pip install mtplx` works too.
+
+- **As an app:** get MTPLX at [mtplx.com](https://mtplx.com), open it and pick **Qwen 3.8 27B Bare Speed**.
+- **For any other program:** `mtplx serve --model Youssofal/Qwen3.8-27B-MTPLX-Bare-Speed` offers the OpenAI and Anthropic APIs on `127.0.0.1:8000`.
+
+Qwen's own sampling is the default: temperature 1.0, top-p 0.95, top-k 20. Reasoning effort can be low, medium or xhigh.
+
+## Speed
+
+MacBook Pro with M5 Max, MTPLX 2.7.0, Qwen's own sampling, answers of any length. This pack has not been measured again on a newer version:
+
+| Test | Tokens a second |
+|---|---:|
+| A coding task, medium effort | 65.2 |
+| Answers of 34,000 and 37,000 tokens at the highest effort | 35.7 and 32.0 |
+| One answer of 52,740 tokens | 32.4 |
+
+Longest conversation MTPLX plans for this pack:
+
+| Memory | Longest conversation |
+|---|---:|
+| 32 GB | 77,824 tokens |
+| 36 GB | 126,976 tokens |
+| 48 GB or more | 262,144 tokens |
+
+## Quality
+
+Compared with Qwen's original in BF16. For the mean KL divergence 0 is identical; "same first word" is how often the most likely next word is the same. The mixed texts are 2,389 places of code, prose, JSON and other languages.
+
+| Pack | Download | Rounded to | Mean KL, coding texts | Mean KL, mixed texts | Same first word (top-1), mixed texts |
+|---|---:|---|---:|---:|---:|
+| **Bare Speed** | 16.31 GB | 4-bit | 0.0376 | not measured | not measured |
+| [Optimized Speed](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed) | 20.70 GB | 4-bit, sensitive parts 8-bit | 0.0220 | 0.012 | 96.0% |
+| [Optimized Quality](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Quality) | 29.97 GB | 8-bit | 0.00105 | 0.0005 | 99.3% |
+
+**What is rounded, and how:** Every matrix of the language model and of the draft head is 4-bit in groups of 64. The convolutions, the norms and the vision tower (333 tensors) stay in 16 bits.
+
+## What MTPLX does not do by default
+
+- **Unchecked guesses.** MTPLX drafts up to three tokens ahead with the model's own draft head. Every drafted word is checked by the full model, by the exact rejection rule. A wrong draft costs a little time and is thrown away, so the answers keep the model's own odds.
+- **Leaving out the pictures.** The whole vision tower is in the pack.
+- **Trading exactness for speed.** That is S-Mode. It is off until you switch it on (`--s-mode`).
+
+## Pictures, tools and coding agents
+
+It reads screenshots, diagrams and photos, calls tools, and works with Claude Code, OpenCode, Codex, Pi and Hermes. A chat keeps what it has read: the next message reads only what is new.
+
+## Questions
+
+**Can my Mac run Qwen 3.8 27B?** With 32 GB of memory or more, yes. With 16 to 31 GB and an M3, M4 or M5 take [Bonsai 2 27B](https://huggingface.co/Youssofal/Ternary-Bonsai-2-27B-MTPLX-Optimized-Speed): the same model, rebuilt by Prism ML with three-valued weights.
+
+**Which of the three sizes should I take?** Bare Speed is for 32 GB Macs and quick chats. For coding take [Optimized Speed](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Speed) if it fits: it is 1.7 times closer to the original. [Optimized Quality](https://huggingface.co/Youssofal/Qwen3.8-27B-MTPLX-Optimized-Quality) is the closest.
+
+**What is the difference between the BF16 and the FP16 packs?** The GPUs of M3, M4 and M5 compute in BF16, those of M1 and M2 do not. The compressed weights are the same. MTPLX picks the right pack for your Mac.
+
+**May I use it at work?** Yes. It is under Apache 2.0.
+
+**Does drafting change the answers?** No. The full model decides on every word.
+
+**Does it run in other MLX programs?** The pack is made for MTPLX. We have not tested it anywhere else.
+
+## License
+
+Apache 2.0, like the original. Made from [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B). MTPLX is an independent project. More models for your Mac: [all MTPLX packs](https://huggingface.co/Youssofal).
