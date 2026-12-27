@@ -3,7 +3,7 @@
   "_id": "69cd2ed58fcb50f877e8912d",
   "id": "unsloth/gemma-4-26B-A4B-it-GGUF",
   "lastModified": "2026-07-17T13:00:49.000Z",
-  "trendingScore": 17,
+  "trendingScore": 19,
   "sha": "c099eb48e663fd284577b04978a94ffccb261841",
   "downloads": 4716994,
   "tags": [
@@ -27,7 +27,7 @@
   "_id": "6a3c6bacea38e2f7f216ce43",
   "id": "HauhauCS/Gemma4-26B-A4B-QAT-Uncensored-HauhauCS-Balanced-MTP",
   "lastModified": "2026-06-25T00:22:39.000Z",
-  "trendingScore": 8.399999999999999,
+  "trendingScore": 9.1,
   "sha": "f9093662a2e7ae0503f637088bc96f77a1a70c83",
   "downloads": 636683,
   "tags": [
@@ -72,6 +72,34 @@
    "conversational"
   ],
   "createdAt": "2026-04-01T10:33:20.000Z"
+ },
+ {
+  "_id": "6a05f7507c68f7caa0f17290",
+  "id": "HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced",
+  "lastModified": "2026-05-14T17:07:52.000Z",
+  "trendingScore": 2.8,
+  "sha": "96c11c22b1128c3c8c655b21557b409f307c557f",
+  "downloads": 215183,
+  "tags": [
+   "gguf",
+   "uncensored",
+   "gemma4",
+   "moe",
+   "vision",
+   "multimodal",
+   "agentic",
+   "coding",
+   "image-text-to-text",
+   "en",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "imatrix",
+   "conversational"
+  ],
+  "createdAt": "2026-05-14T16:24:48.000Z"
  },
  {
   "_id": "6b1255ba9e07c3d0546687fb",
@@ -175,48 +203,31 @@
   "createdAt": "2026-05-01T01:26:06.000Z"
  },
  {
-  "_id": "6a51aa283a4b75151ba86a3c",
-  "id": "litert-community/gemma-4-26B-A4B-it-litert-lm",
-  "lastModified": "2026-12-19T08:22:07.000Z",
+  "_id": "6aca5dd26fa844eabe62e516",
+  "id": "axteam/gemma-4-26B-A4B-it-AWQ-4bit",
+  "lastModified": "2026-11-02T04:23:14.000Z",
   "trendingScore": 2,
-  "sha": "788bd329d7d49457da2750fc83897fb99abce641",
-  "downloads": 26595,
+  "sha": "8c3be456947020ed8829eaa9687ff9aa7d355fd2",
+  "downloads": 1139,
   "tags": [
-   "litert-lm",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "region:us"
-  ],
-  "createdAt": "2026-07-11T02:27:52.000Z"
- },
- {
-  "_id": "6a05f7507c68f7caa0f17290",
-  "id": "HauhauCS/Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced",
-  "lastModified": "2026-05-14T17:07:52.000Z",
-  "trendingScore": 1.4,
-  "sha": "96c11c22b1128c3c8c655b21557b409f307c557f",
-  "downloads": 215183,
-  "tags": [
-   "gguf",
-   "uncensored",
+   "transformers",
+   "safetensors",
    "gemma4",
-   "moe",
-   "vision",
-   "multimodal",
-   "agentic",
-   "coding",
    "image-text-to-text",
-   "en",
+   "gemma",
+   "compressed-tensors",
+   "vllm",
+   "quantized",
+   "awq",
+   "int4",
+   "conversational",
    "base_model:google/gemma-4-26B-A4B-it",
    "base_model:quantized:google/gemma-4-26B-A4B-it",
    "license:apache-2.0",
    "endpoints_compatible",
-   "region:us",
-   "imatrix",
-   "conversational"
+   "region:us"
   ],
-  "createdAt": "2026-05-14T16:24:48.000Z"
+  "createdAt": "2026-10-10T15:46:26.000Z"
  },
  {
   "_id": "69cea443f501de9d605b209a",
@@ -282,6 +293,22 @@
   "createdAt": "2026-05-24T01:09:11.000Z"
  },
  {
+  "_id": "6a51aa283a4b75151ba86a3c",
+  "id": "litert-community/gemma-4-26B-A4B-it-litert-lm",
+  "lastModified": "2026-12-19T08:22:07.000Z",
+  "trendingScore": 1,
+  "sha": "788bd329d7d49457da2750fc83897fb99abce641",
+  "downloads": 26595,
+  "tags": [
+   "litert-lm",
+   "base_model:google/gemma-4-26B-A4B-it",
+   "base_model:quantized:google/gemma-4-26B-A4B-it",
+   "license:apache-2.0",
+   "region:us"
+  ],
+  "createdAt": "2026-07-11T02:27:52.000Z"
+ },
+ {
   "_id": "6ac0dd9ca71a1c451c9df24c",
   "id": "PixilabAI/Blink-v0.5-26B-A4B-NVFP4",
   "lastModified": "2026-10-31T04:05:01.000Z",
@@ -316,33 +343,6 @@
    "region:us"
   ],
   "createdAt": "2026-10-03T10:49:00.000Z"
- },
- {
-  "_id": "6aca5dd26fa844eabe62e516",
-  "id": "axteam/gemma-4-26B-A4B-it-AWQ-4bit",
-  "lastModified": "2026-11-02T04:23:14.000Z",
-  "trendingScore": 1,
-  "sha": "8c3be456947020ed8829eaa9687ff9aa7d355fd2",
-  "downloads": 1139,
-  "tags": [
-   "transformers",
-   "safetensors",
-   "gemma4",
-   "image-text-to-text",
-   "gemma",
-   "compressed-tensors",
-   "vllm",
-   "quantized",
-   "awq",
-   "int4",
-   "conversational",
-   "base_model:google/gemma-4-26B-A4B-it",
-   "base_model:quantized:google/gemma-4-26B-A4B-it",
-   "license:apache-2.0",
-   "endpoints_compatible",
-   "region:us"
-  ],
-  "createdAt": "2026-10-10T15:46:26.000Z"
  },
  {
   "_id": "6aed93be09af05c0577f7f59",
