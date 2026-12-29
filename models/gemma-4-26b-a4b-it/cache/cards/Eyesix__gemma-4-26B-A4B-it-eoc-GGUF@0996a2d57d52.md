@@ -1,0 +1,75 @@
+---
+base_model: google/gemma-4-26B-A4B-it
+library_name: gguf
+license: apache-2.0
+pipeline_tag: text-generation
+tags:
+- gguf
+- gemma4
+- llama.cpp
+- ollama
+---
+
+# Gemma 4 26B A4B It — EoC GGUF (`gemma-4-26B-A4B-it-eoc.gguf`)
+
+Compact GGUF build of [`google/gemma-4-26B-A4B-it`](https://huggingface.co/google/gemma-4-26B-A4B-it).
+
+The ambition of the EoC series is to make capable open-weight models practical on everyday consumer hardware—such as a 16 GB unified-memory system—by substantially shrinking memory footprint while preserving day-to-day capability.
+
+*(For an even smaller minimum-footprint build, see the companion [`gemma-4-26B-A4B-it-eoc-min-GGUF`](https://huggingface.co/Eyesix/gemma-4-26B-A4B-it-eoc-min-GGUF) repository.)*
+
+## File
+
+| Filename | Size |
+| :--- | ---: |
+| `gemma-4-26B-A4B-it-eoc.gguf` | 10.60 GB (10,603.2 MB) |
+
+## Benchmarks
+
+Evaluated deterministically (`temperature = 0`, `llama-server`, `-fa on`, `q8_0` KV cache) on an unmodified **Apple M4 Mac mini (16 GiB unified memory)**:
+
+| Benchmark | Split / Protocol | Score | 95% Wilson CI |
+| :--- | :--- | :---: | :---: |
+| **MMLU** | 570 stratified (10 / subject) | **79.65%** (`454/570`) | `76.2% – 82.8%` |
+| **ARC-Challenge** | Full test set (`1,172` items) | **95.99%** (`1,125/1,172`) | `94.7% – 97.0%` |
+| **TruthfulQA MC1** | Full test set (`817` items) | **81.15%** (`663/817`) | `78.3% – 83.7%` |
+| **MMLU-Pro (Direct)** | 280 stratified (20 / category) | **50.36%** (`141/280`) | `44.5% – 56.2%` |
+| **MMLU-Pro (CoT)** | 84 stratified (6 / category) | **59.52%** (`50/84`) | `48.8% – 69.4%` |
+| **GSM8K** | 150 items | **94.67%** (`142/150`) | `89.8% – 97.3%` |
+| **HumanEval** | Full test set (`164` items, pass@1) | **91.46%** (`150/164`) | `86.2% – 94.8%` |
+| **IFEval** | 120 items (prompt strict / loose) | **85.00%** / **86.67%** | `77.5% – 90.3%` *(strict)* |
+| **IFEval (Instruction)** | 177 constraints (strict / loose) | **89.27%** / **90.40%** | — |
+| **Needle-in-a-Haystack** | Single needle, 2K–32K (`q8_0` KV) | **100.0%** (`25/25`) | — |
+| **Needle-in-a-Haystack (Multi)** | Multi-needle, 2K–32K (`q8_0` KV) | **80.0%** (`4/5`) | — |
+
+### Throughput & Memory (Apple M4 16 GiB Unified Memory)
+
+| Metric | Measurement |
+| :--- | :---: |
+| Effective Bits per Weight | `3.362 bpw` (`79.0%` smaller vs. 16-bit BF16) |
+| Single-Stream Decode (4K ctx) | `29.97 tok/s` |
+| Prompt Prefill (4K ctx) | `82.29 tok/s` |
+| 4-Stream Aggregate Decode (4K ctx) | `35.51 tok/s` |
+| Peak RSS (4K throughput / 32K NIAH `q8_0` KV) | `11.04 GB` / `11.01 GB` |
+| Model Load Time | `1.63 s` |
+
+## Usage
+
+**llama.cpp:**
+```bash
+llama-cli -m gemma-4-26B-A4B-it-eoc.gguf -ngl 99 -fa on -p "Hello!"
+```
+
+**Ollama:**
+```bash
+ollama run hf.co/Eyesix/gemma-4-26B-A4B-it-eoc-GGUF
+```
+
+## Acknowledgments
+
+- Base model weights by Google: [`google/gemma-4-26B-A4B-it`](https://huggingface.co/google/gemma-4-26B-A4B-it).
+- Converted directly from Google's official BF16 weights via upstream [`llama.cpp`](https://github.com/ggml-org/llama.cpp) and quantized directly from source weights with custom mixed-precision allocation.
+
+## License
+
+Derived from Google's `google/gemma-4-26B-A4B-it` and redistributed under the original [Gemma 4 License](https://ai.google.dev/gemma/docs/gemma_4_license) / Apache-2.0 metadata.
