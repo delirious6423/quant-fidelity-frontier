@@ -1,15 +1,39 @@
 [
  {
   "type": "directory",
-  "oid": "b5282d766ef145244ccd6c9cc1cb6841c2789017",
+  "oid": "081d76075278a3866670386491c2cbe4cda0058d",
   "size": 0,
   "path": "bin"
  },
  {
   "type": "directory",
-  "oid": "f95ee4535059c734982ba6dffb34e94f690eae51",
+  "oid": "7e2d1b967327e43f3d4f76019652cd1f2973f83a",
   "size": 0,
   "path": "kernels"
+ },
+ {
+  "type": "directory",
+  "oid": "3f56e26b381ee4b65dc8ce1dbf38fc2c518cc9a2",
+  "size": 0,
+  "path": "mega_kernels"
+ },
+ {
+  "type": "directory",
+  "oid": "1cbd5dcf3d54039625828ae54384820f3af6c5e0",
+  "size": 0,
+  "path": "mega_kernels/prefill"
+ },
+ {
+  "type": "directory",
+  "oid": "7662c01888cb56e1799565199ed39e57bcbf4306",
+  "size": 0,
+  "path": "mega_kernels/verify"
+ },
+ {
+  "type": "directory",
+  "oid": "29b27cceb372ae4155bd9ef557a2e1d4699498ba",
+  "size": 0,
+  "path": "mega_kernels/verify_v8"
  },
  {
   "type": "directory",
@@ -25,13 +49,13 @@
  },
  {
   "type": "file",
-  "oid": "c7d4bb9f4754c1ec50dd61bd5990646005c1d297",
+  "oid": "adb53b498f127bf38117ed00db7d6836703d3c6b",
   "size": 41,
   "path": "BIN_COMMIT"
  },
  {
   "type": "file",
-  "oid": "05714d287ff5ffc9f34e15375ea84c06261f49e7",
+  "oid": "6bf836eb4d3b2df70ff5a61ace625949b75c9d36",
   "size": 41,
   "path": "KERNELS_COMMIT"
  },
@@ -49,20 +73,20 @@
  },
  {
   "type": "file",
-  "oid": "8a51192e8804ba38c9d4f3cc19ecde0e0d1096db",
-  "size": 16081,
+  "oid": "fbcabbfc0d24ad9680ffc0284850a35c0f8dffde",
+  "size": 11068,
   "path": "README.md"
  },
  {
   "type": "file",
-  "oid": "2dcee74bcd7a59babc9f33fbeb16571cbdf28ae6",
-  "size": 11961,
+  "oid": "656563d98ca9461eabcaf5f1fc589d83bc92c179",
+  "size": 10130,
   "path": "README_EN.md"
  },
  {
   "type": "file",
-  "oid": "a1a88f4b368c032f21bf14d8c040b763c535806d",
-  "size": 765,
+  "oid": "110c513db54957e0a5ed7d0038fcbb850cfc4b35",
+  "size": 1487,
   "path": "SHA256SUMS"
  },
  {
@@ -79,26 +103,26 @@
  },
  {
   "type": "file",
-  "oid": "daf9e2a68de14570002f9609f34e880d406ef89c",
-  "size": 20248816,
+  "oid": "3d47a90e1885095bf90db415ebf7d3e8f8dd49c9",
+  "size": 21592264,
   "lfs": {
-   "oid": "0f018d6d34f275f2a4440278918a544306a3a1fd69aa53e1619cae2961a5db31",
-   "size": 20248816,
+   "oid": "9f5bbfca47c1b0dd72e25ed680df733cda424106d6a99d5dccc2f5a041a0025d",
+   "size": 21592264,
    "pointerSize": 133
   },
-  "xetHash": "007f25f5043ca6f6d326ab670f1c7d0892786fb22c2ff489fd889342c31ff174",
+  "xetHash": "09c937d8ba1a552c4a2188f1817d82b225f4a286ac10ce316f1b44ef25b351c5",
   "path": "bin/llama-cli"
  },
  {
   "type": "file",
-  "oid": "3e252aa302fb83c3c3d8b7dbd7a80f169f4d73db",
-  "size": 20089040,
+  "oid": "828eb8f0df7d3c265dad95a089097d5474a6646a",
+  "size": 21420200,
   "lfs": {
-   "oid": "45361000b31015e784b5d4a0b3fb7d712faa0606ee6b0db55bf4b62f2b4c2673",
-   "size": 20089040,
+   "oid": "882d706890065c50c749f144d41121c20d0d573014f767dc71b67cb16dd78083",
+   "size": 21420200,
    "pointerSize": 133
   },
-  "xetHash": "b574bed33473a0451508c74b5c3d8b22eaf3a986751037b5e06d06d42288b626",
+  "xetHash": "83d6628dffdc1c16970c2d4a9b7ce229d5102f3c7804f68a283f2b919e35377b",
   "path": "bin/llama-server"
  },
  {
@@ -118,78 +142,6 @@
   },
   "xetHash": "a5615736cdf7063bc87fe066d76e432a5248a3d590716adb4e8404f314c0ad2d",
   "path": "dsv41_shell_256k_v41.gguf"
- },
- {
-  "type": "file",
-  "oid": "e364b996f68bfa5dec6f2203077149357e8fbbd9",
-  "size": 6587,
-  "lfs": {
-   "oid": "7bc0992fc45e4314b42f57ca76ab57c6a8bff3bc864d2a10aa627c4ddf18babd",
-   "size": 6587,
-   "pointerSize": 129
-  },
-  "xetHash": "057e706c909d67711207594c13b0ced3b8689b0455081aaac6b596eb5ad9ad95",
-  "path": "kernels/c256_neulink_ag_even_t2048_r0.axmodel"
- },
- {
-  "type": "file",
-  "oid": "672db11c78edaf2c3b6ae1b67caa4b64564acf2d",
-  "size": 1636,
-  "path": "kernels/c256_neulink_ag_even_t2048_r0.axmodel.patch_table.txt"
- },
- {
-  "type": "file",
-  "oid": "184363de191c9eca1e53a325cb8f8ae1c9617b27",
-  "size": 6587,
-  "lfs": {
-   "oid": "e01756dedf46fbd14c9d0665265533a01b448bcd04653df33abaaba1c39d1f48",
-   "size": 6587,
-   "pointerSize": 129
-  },
-  "xetHash": "1e45aebd8256002a2f417b054bba7ca01bdddf182ac3a5cbedc5306a87d1282c",
-  "path": "kernels/c256_neulink_ag_even_t2048_r1.axmodel"
- },
- {
-  "type": "file",
-  "oid": "4ca9cf4730c45a24aa3f5debd04f97d150426707",
-  "size": 1636,
-  "path": "kernels/c256_neulink_ag_even_t2048_r1.axmodel.patch_table.txt"
- },
- {
-  "type": "file",
-  "oid": "9d8a995d6d6aaa7796e54208e0557995ce6ff39c",
-  "size": 6587,
-  "lfs": {
-   "oid": "021ecb75d7dc851b03508262ffdc12be68a521cb3fcd65c52cddea40c9ec599e",
-   "size": 6587,
-   "pointerSize": 129
-  },
-  "xetHash": "2cc5b4fe559d0a5b2f2f358dca75cf400dff58a19762ea7bce2324860d5dbd4e",
-  "path": "kernels/c256_neulink_ag_even_t2048_r2.axmodel"
- },
- {
-  "type": "file",
-  "oid": "658cbb59ce8a7022e1a92b6f7777396dacb762c4",
-  "size": 1638,
-  "path": "kernels/c256_neulink_ag_even_t2048_r2.axmodel.patch_table.txt"
- },
- {
-  "type": "file",
-  "oid": "caf95165bd03adab58200fe84e2ca3d92daccc71",
-  "size": 6587,
-  "lfs": {
-   "oid": "17d1d6977b84244b115beee1d2168b982db498852d73ec8fd2b2082186340c06",
-   "size": 6587,
-   "pointerSize": 129
-  },
-  "xetHash": "1ac520874b3d0c45f27352fe46a65a50bd8cb8c2b64066cb83202ec7cd7cf99d",
-  "path": "kernels/c256_neulink_ag_even_t2048_r3.axmodel"
- },
- {
-  "type": "file",
-  "oid": "67c1e466722601c6813ac1edeb1b0e48789fd191",
-  "size": 1638,
-  "path": "kernels/c256_neulink_ag_even_t2048_r3.axmodel.patch_table.txt"
  },
  {
   "type": "file",
@@ -265,32 +217,8 @@
  },
  {
   "type": "file",
-  "oid": "dcf40d29759baceb1f5223c7538e2bccd9411466",
-  "size": 396536,
-  "lfs": {
-   "oid": "3d4bcaa86a8eb2b4f1563f655df90049d0899147dd373eea3f6d4dd20b420265",
-   "size": 396536,
-   "pointerSize": 131
-  },
-  "xetHash": "61d5fda949d3ac2a0922ee01f6d6a0afea2cb1028cf5b5ea830fe118b9d3a50f",
-  "path": "kernels/dspark_mtp_attn_batched_c4.008d5b51f55fa37748261d0a7d2a7ff8.compiled.axmodel"
- },
- {
-  "type": "file",
-  "oid": "795f7450403009c810d25d2943ddb62437172b11",
-  "size": 347186,
-  "lfs": {
-   "oid": "09464a2321a54da3e40dc0322a0842bec93f8805ee378fc06b43e369e2c491c4",
-   "size": 347186,
-   "pointerSize": 131
-  },
-  "xetHash": "fb0fea06d066665fced06b08e8afae0e1b4f9708231d28ddbee1ee8d99d07b6a",
-  "path": "kernels/dspark_mtp_attn_c4.8f032beccaff4085ea9b600e039d144b.compiled.axmodel"
- },
- {
-  "type": "file",
-  "oid": "7b289ecab4767fc9bda958de5f5d9a50e75a5566",
-  "size": 33484,
+  "oid": "5b7ff62b4b45b70e99e024bc01eab70e2e8919ff",
+  "size": 32618,
   "path": "kernels/kernels.md5"
  },
  {
@@ -679,8 +607,8 @@
  },
  {
   "type": "file",
-  "oid": "4627e215fb12e27d039a61fcd12a2459dadbd3e7",
-  "size": 100535,
+  "oid": "711924448c7328fb40c6b838284dd828820133c9",
+  "size": 97376,
   "path": "kernels/manifest.json"
  },
  {
@@ -1114,18 +1042,6 @@
   "oid": "d3501e24ae0444d56f12e4e05518b2a73a2fbc4f",
   "size": 2688,
   "path": "kernels/mtp_3l_super_mx8_top256_t7_r3.axmodel.patch_table.txt"
- },
- {
-  "type": "file",
-  "oid": "2c7bea7ef88c3a294124080528598e471fa2e329",
-  "size": 706402,
-  "lfs": {
-   "oid": "80cdbe9db75bc839a65ed7e6755dbbc533cbea81e04f5e99128d1c97422fb0c1",
-   "size": 706402,
-   "pointerSize": 131
-  },
-  "xetHash": "ebd53d787281382e1628bb9bbd0e6c4c5e913075899f19388d713f70557dfea3",
-  "path": "kernels/mtp_head_mxfp8_t5.axmodel"
  },
  {
   "type": "file",
@@ -4273,8 +4189,4916 @@
  },
  {
   "type": "file",
-  "oid": "6a5de78cb6a032d6c6d7e3a5d1ab3013f73fc51a",
-  "size": 6280,
+  "oid": "2af4fe18487a467944f31719b9ccac703fc8d391",
+  "size": 40560,
+  "path": "mega_kernels/kernels.md5"
+ },
+ {
+  "type": "file",
+  "oid": "81fbb08a651188e1e9edc63d596d65b0a360b9ca",
+  "size": 135461,
+  "path": "mega_kernels/manifest.json"
+ },
+ {
+  "type": "file",
+  "oid": "79961eb286d0b7d05a14024d9c83f0610972a37e",
+  "size": 6151608,
+  "lfs": {
+   "oid": "fa4c59b9df201574d1623856e5efb535ec7721769a00eb3f35c880edd1a4e081",
+   "size": 6151608,
+   "pointerSize": 132
+  },
+  "xetHash": "13747c337367878c0b8580fc6e74d278daa7c074c58171169ad907ba06535764",
+  "path": "mega_kernels/prefill/full_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "fd8b71f9135ee602b556035bfacccf57d3e52ea6",
+  "size": 2016,
+  "path": "mega_kernels/prefill/full_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "362c3f71985d38c135db86305d136dde601d171b",
+  "size": 6319640,
+  "lfs": {
+   "oid": "d8aa5dd15ecdf0fc18c69f0355d313bec6fb1ebb0148920b0ee9b9a36991610c",
+   "size": 6319640,
+   "pointerSize": 132
+  },
+  "xetHash": "6d75cd10a501a00fb392a3f22406796e26be24928f75b4a989a7df5b1182ce11",
+  "path": "mega_kernels/prefill/full_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "695f06f6a7e4c0eb47ec30578d2b8acc12648d85",
+  "size": 2016,
+  "path": "mega_kernels/prefill/full_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "87d32f0b4e3c3891aabd676fd6d8431f919015b4",
+  "size": 6318296,
+  "lfs": {
+   "oid": "a53122b8db9dcb4b3e68a3552cf6cd8887448524640bc30bdfc82e0c508c1189",
+   "size": 6318296,
+   "pointerSize": 132
+  },
+  "xetHash": "5d32ee14aa877119e6eec35faf2dd61f71ab70cb5f442c8c7c7cde9ff5eca979",
+  "path": "mega_kernels/prefill/full_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d098ab3e5b8c5dda50ea992c06655bc9f4e02550",
+  "size": 2020,
+  "path": "mega_kernels/prefill/full_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "70ef64d79b591385bf20f4d4a1f73264e01dd72e",
+  "size": 6458360,
+  "lfs": {
+   "oid": "98f136ef17ea7abf7975d22ac73a844043e078193830d63619072fa5ad5bbedc",
+   "size": 6458360,
+   "pointerSize": 132
+  },
+  "xetHash": "a5111ea22cf366eb02d271798fa7b2acef9482b2b341ee158bec13911299255d",
+  "path": "mega_kernels/prefill/full_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "7746194f6ef2ae614c96dadce8a0dc2c95c9f2f9",
+  "size": 2016,
+  "path": "mega_kernels/prefill/full_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f104a752c286be5919491fee03e5957097138356",
+  "size": 4061217,
+  "lfs": {
+   "oid": "6df2b6be1ddd779ce2cc23764a2ed6e0dc70789a53cc6d15ec03cb28f9d9ae29",
+   "size": 4061217,
+   "pointerSize": 132
+  },
+  "xetHash": "50378bcc27be0c72655a820cd348544a2980b062398f1b3171aaf38452aa2701",
+  "path": "mega_kernels/prefill/moe_t2048_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a78f9b30253f775d73313695fff40f9279ff6455",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_t2048_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "eb8db829ae458f775a8c44fc9cbc97728a254933",
+  "size": 4061217,
+  "lfs": {
+   "oid": "426f6b260439c777ae008d92fce9c8d24ab73bc925cd4b2e50bab20f936b19d6",
+   "size": 4061217,
+   "pointerSize": 132
+  },
+  "xetHash": "728f3dbd3b2f398646949bf407563209a2ddf302d4eb7095d2e2eefb54eaf329",
+  "path": "mega_kernels/prefill/moe_t2048_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2f6affa6c298077a24bd7666253c2465d95365be",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_t2048_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "031ab0ba822bec83c4c38e0ab42511e88bd113fe",
+  "size": 4061217,
+  "lfs": {
+   "oid": "e389e448532ac9bbba70781cc110b25a4663758f6544351886d60399364115ac",
+   "size": 4061217,
+   "pointerSize": 132
+  },
+  "xetHash": "df3c28bf33076d6d2c84c870b124a1c05558b0a94a2918a0a4c0ade28eb1cfdf",
+  "path": "mega_kernels/prefill/moe_t2048_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c0aca812cca44f1e02b8a2873332cfb6f133bdf7",
+  "size": 2982,
+  "path": "mega_kernels/prefill/moe_t2048_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8a2b2b074294ca2bfd5aa8b53a7bc162bad0a3c0",
+  "size": 4061217,
+  "lfs": {
+   "oid": "7e9ade4179f52ceaed6173d5da453bcf55b9b663ea2c6d9df2fedb0659b89be1",
+   "size": 4061217,
+   "pointerSize": 132
+  },
+  "xetHash": "979233031e1351645924c417a9c64f10a5d361c0f5f0bfea8dde4d0f24b0a1ee",
+  "path": "mega_kernels/prefill/moe_t2048_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "cb0d0edf47f6fa5469071c988e1509eeaabac4a0",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_t2048_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "af7dad9da8d8f3826010ca7332b3b6acd8eb0e57",
+  "size": 3068194,
+  "lfs": {
+   "oid": "77010f843d665225388e4c7dfc365035e451176ecaecc604bdd869bb85425bd7",
+   "size": 3068194,
+   "pointerSize": 132
+  },
+  "xetHash": "785f74be83eec0ba6b7edc9ae160b50177ef5e6b221517c640af04ef3a451120",
+  "path": "mega_kernels/prefill/moe_v2_t16384_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d4937df531c19714fcd22dad6425d4141908ac49",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t16384_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "23afea887c9b73bf10db57b2bfc56e1ba4fa8f81",
+  "size": 3068194,
+  "lfs": {
+   "oid": "6a06dfa0ca84e0cab2d139f08a462d79811f43de70bb3e54112faad79158770c",
+   "size": 3068194,
+   "pointerSize": 132
+  },
+  "xetHash": "6dc3ae08b075fc32ad7f2c06d1e924ffb1fcab152b88a6f317bee0d07f26ea4b",
+  "path": "mega_kernels/prefill/moe_v2_t16384_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1abef3bcc6f098d58708b339ff209dd85b8a5811",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t16384_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "3759e2eedd2ab835745d05aab003492f4af5aae9",
+  "size": 3068194,
+  "lfs": {
+   "oid": "fb90cc3051948241195ad61faf0b879214f86aa5c92bcfbc09aae77e4b2fe143",
+   "size": 3068194,
+   "pointerSize": 132
+  },
+  "xetHash": "8ccfa2be0b8d218aee6bb5d4d52d26ed85c379f5f34fb92f69eefd94d3a05538",
+  "path": "mega_kernels/prefill/moe_v2_t16384_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "cd293dbcfc93c6aa9ec5f320a42ff37964a39e18",
+  "size": 2982,
+  "path": "mega_kernels/prefill/moe_v2_t16384_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "bd5baee62d900269706d69b5c94dd76c5e806a99",
+  "size": 3068194,
+  "lfs": {
+   "oid": "b3a8552859714490728c6b974bc0ebfb12e47fedae00a79949425ff264023cf5",
+   "size": 3068194,
+   "pointerSize": 132
+  },
+  "xetHash": "4ad719bfd8a2be894f6107feabd027ac643217c230581cb4583f2a3a84d5c404",
+  "path": "mega_kernels/prefill/moe_v2_t16384_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3181e1f9127815382bdd4e2f1e8632f484742e99",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t16384_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b614383427a577ce5a5736273c8bf1a112cbeaac",
+  "size": 1067861,
+  "lfs": {
+   "oid": "4685efa0798e49152201525f949ee783fd05782a2f8eab3f5fdc1fef2f2b55bd",
+   "size": 1067861,
+   "pointerSize": 132
+  },
+  "xetHash": "197e2e8d1d440777b6d982f5a6a4347c633814d27e61787fc4d9232305350f78",
+  "path": "mega_kernels/prefill/moe_v2_t4096_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0f488a57231c87bac7dbc5198ff4bfa5e91b0a05",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t4096_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "37497b065120eac45054ff411f7da4300fb96adc",
+  "size": 1067861,
+  "lfs": {
+   "oid": "ac9808f5eecac6bf65a028998fb81e20b7ef450284288299ea23848161b89ac0",
+   "size": 1067861,
+   "pointerSize": 132
+  },
+  "xetHash": "6da7b911735c651a9f9a9c8f64177efa03f46141220e1d9fdc9cb61079ba8797",
+  "path": "mega_kernels/prefill/moe_v2_t4096_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "20126e1b0508c7a186f79d2c0e5b955f1ffb67d8",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t4096_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2863b782e000da9f5c96c90e6816031a0a263ba3",
+  "size": 1067861,
+  "lfs": {
+   "oid": "84871396856bc01147f1757239118f356fcb08d88518b805f93861cb2822f9e3",
+   "size": 1067861,
+   "pointerSize": 132
+  },
+  "xetHash": "c7d60decb1f5b26ffcf2992dbae94c92cada50b7dcfd90e0b07cf65125cc962a",
+  "path": "mega_kernels/prefill/moe_v2_t4096_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2508cee44c0911ed940816a2e965a10d807523be",
+  "size": 2982,
+  "path": "mega_kernels/prefill/moe_v2_t4096_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1c8b65b9145fe0b1fff58fc5154f1306c3e96433",
+  "size": 1067861,
+  "lfs": {
+   "oid": "649c8634c5f737ff6699cda8ddc369de482fd149626544bb42cee9f61fd674b1",
+   "size": 1067861,
+   "pointerSize": 132
+  },
+  "xetHash": "69115e7bd5bc710a9af8b3137b531511784d119dcaf2f7a6b195ff67b454ee70",
+  "path": "mega_kernels/prefill/moe_v2_t4096_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2335a5434147640f3ba6d2d410e28ff582044b78",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t4096_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "32205641a2954a1ac6c7ee322ad813e0948c9507",
+  "size": 1587669,
+  "lfs": {
+   "oid": "312b85b87dfbecdabb3bbf064e9d7ff8037053a0c62e11ea86409ad7bfdb93e4",
+   "size": 1587669,
+   "pointerSize": 132
+  },
+  "xetHash": "aa829aee5a86d03477a9502a5f410ed5e49b6e4117bfa02711338ecf206523a9",
+  "path": "mega_kernels/prefill/moe_v2_t8192_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9c8f8714ee6613e58c26697e26a24def5d9c0428",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t8192_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6aa24fb0e24c2eb78ac3fd67126ceff26f0caf7a",
+  "size": 1587669,
+  "lfs": {
+   "oid": "40663dce89f2ffd3f32ba86402a18f55626afd6bbcf85513a1be7e570016dee7",
+   "size": 1587669,
+   "pointerSize": 132
+  },
+  "xetHash": "bf6540103843f78c4329a0ac782f6b90607ba1f99149afa68f65207c48585be1",
+  "path": "mega_kernels/prefill/moe_v2_t8192_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b3bf019610e888ca7680a5529195207be7c80a03",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t8192_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2a1346ed4d0972c4ef9fa16a2b35f2ad532eeaf9",
+  "size": 1587669,
+  "lfs": {
+   "oid": "a0a5bf1422241a773718f6d2e1f9a506769c969c4099e7fc0b19e9a521665384",
+   "size": 1587669,
+   "pointerSize": 132
+  },
+  "xetHash": "94937ae55639ac8ebf2db5d331062319a18381c5083ba5887b279294be217775",
+  "path": "mega_kernels/prefill/moe_v2_t8192_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "60a56d8d27ca3239eb0fcc36718770071a7e7ad5",
+  "size": 2982,
+  "path": "mega_kernels/prefill/moe_v2_t8192_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e2bbfd7eff8a531aeeecffaa6deb7b3fce7e3864",
+  "size": 1587669,
+  "lfs": {
+   "oid": "143a37cbc628d799985216fde3fa6727104214ef0c75fc2b281d76623d4524f7",
+   "size": 1587669,
+   "pointerSize": 132
+  },
+  "xetHash": "dec2ebd631a73589e47458660332e7ffa4a7c69b4b7281dbcaf159689b2ff191",
+  "path": "mega_kernels/prefill/moe_v2_t8192_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1ffa9ad82206724517e9b9a92349956167803cc0",
+  "size": 2978,
+  "path": "mega_kernels/prefill/moe_v2_t8192_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5a0aa19f5eae57846eaff7e9ba31acd091d33e11",
+  "size": 239176,
+  "lfs": {
+   "oid": "cffcc104c90d346f71192f831b7e06b0e36bb6bb107eb493b32746e0933b04e9",
+   "size": 239176,
+   "pointerSize": 131
+  },
+  "xetHash": "cbd5bcc35758b0db29a0f096e4880c677771fb4c2ce0fb64ad650987205bc8c6",
+  "path": "mega_kernels/prefill/publish_kv_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "7dceec60a52b76b1089f0358c9a8eae66f1f0f13",
+  "size": 1448,
+  "path": "mega_kernels/prefill/publish_kv_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f53f4789b0ba5bf14a9dd7b78ad8b8b0443b3c78",
+  "size": 239176,
+  "lfs": {
+   "oid": "4ee0a1f25170ba05eb4bbc35044f316ee389587b8d9fecb515c4d93ed56bc09b",
+   "size": 239176,
+   "pointerSize": 131
+  },
+  "xetHash": "b4c8833b423ce0bbe7fe7adad7064102c5dcbc09e24874788dcc1f985c259a3a",
+  "path": "mega_kernels/prefill/publish_kv_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c46d89dd28427521d601bd98e1f6734c6153dc0a",
+  "size": 1448,
+  "path": "mega_kernels/prefill/publish_kv_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "61572ed424d5c454fc59b8f8b01ec6365df413ca",
+  "size": 239208,
+  "lfs": {
+   "oid": "63c2471655862c98d8bcddcb63aa8ec56abff8be8bb6f99710a92f672c2a2ef9",
+   "size": 239208,
+   "pointerSize": 131
+  },
+  "xetHash": "958888bdb6bb7a8a7a7f250ce2211644f943b8827e6105d4b9e64f6ce982464c",
+  "path": "mega_kernels/prefill/publish_kv_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d4fc70e8152880389aa293caa77d9a908d882813",
+  "size": 1450,
+  "path": "mega_kernels/prefill/publish_kv_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a6f86b1a3c5b3fad171fb844eba0f7d7a82f14b8",
+  "size": 239208,
+  "lfs": {
+   "oid": "a0eae9dad37933e14034a91fe1859ec11dd26448cc95eb3b93cb7b6e29f3935c",
+   "size": 239208,
+   "pointerSize": 131
+  },
+  "xetHash": "785031f5e489e17986000760d65aa248c80c2d5678aa85efcd7556622fdc7314",
+  "path": "mega_kernels/prefill/publish_kv_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b7d694a1609a4bab3203335b0894fa0d4b387336",
+  "size": 1450,
+  "path": "mega_kernels/prefill/publish_kv_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4d55273edd84bc2b3db175998514edb1820a94d3",
+  "size": 7539980,
+  "lfs": {
+   "oid": "9ad9449cd4956f3739d08cd91d6cead0e9fae78941ad96163cf390144dd0eaec",
+   "size": 7539980,
+   "pointerSize": 132
+  },
+  "xetHash": "a2a38044b2573e855ac17e0882595ea03dee3dae436a73aabf8be0631df75ee6",
+  "path": "mega_kernels/prefill/publish_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "215b29589a2b7e015cb5ceb32f7db89c1e9f2cb3",
+  "size": 1454,
+  "path": "mega_kernels/prefill/publish_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "27224aff68653b01f34dc106481bcf3d508e2cb8",
+  "size": 7016620,
+  "lfs": {
+   "oid": "ed97c30742ba431c0d9b9e19d8dc9fadb4ff3843ecfc94404cea3a4ee5e63f60",
+   "size": 7016620,
+   "pointerSize": 132
+  },
+  "xetHash": "5b8ac44bbd7834bf5507c4262bd79fea67719ad8106d6150054c8f4323f00734",
+  "path": "mega_kernels/prefill/publish_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1c73d7a7edc1f548d0714340700d46c3572d54cc",
+  "size": 1456,
+  "path": "mega_kernels/prefill/publish_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "62a1472117d8fe8746161773d7ed39a0d574b6cd",
+  "size": 7189068,
+  "lfs": {
+   "oid": "014ecc1c7f1db32806d4acef707536e45b2cf2dfb8489cf5dd56620d6d76006f",
+   "size": 7189068,
+   "pointerSize": 132
+  },
+  "xetHash": "a7afd3f7efdbeba4c6f5b951324d519712bf0558a4ed6164dc55ca19553048dd",
+  "path": "mega_kernels/prefill/publish_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0e269d0672286d555c0efb42b3bd0c127c66114f",
+  "size": 1456,
+  "path": "mega_kernels/prefill/publish_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8300204f5b2d5c00894cb5c15ab8b23d44bd1337",
+  "size": 7189324,
+  "lfs": {
+   "oid": "aa0254c69fe1f6c13e1a10b63d4784210f75c3c98def6c2bb8a6e03c3346e6df",
+   "size": 7189324,
+   "pointerSize": 132
+  },
+  "xetHash": "e222627a8b77686fac8c08d8b0a854b588c3f3525044ace558241ccbcdad479f",
+  "path": "mega_kernels/prefill/publish_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0b8f10351df8e21f4182a01ee7a110a6102f4303",
+  "size": 1454,
+  "path": "mega_kernels/prefill/publish_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b001e63fed3fbb695e4632df6debccbb21c4a350",
+  "size": 6602877,
+  "lfs": {
+   "oid": "17e3476d1eda2e257e8686ff6361923aeb971c050b912c6eccbc6d41ae17cd8a",
+   "size": 6602877,
+   "pointerSize": 132
+  },
+  "xetHash": "c60181c4c77c696c4ac32135af5119a9b78170ee085e634e96600798a9c47c5f",
+  "path": "mega_kernels/prefill/reindex_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "4d23f1e759e68582de904013efe0c7ca4b64e66a",
+  "size": 1454,
+  "path": "mega_kernels/prefill/reindex_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "949421ed07c47ef07ce009f040ace86c708d6e87",
+  "size": 6347261,
+  "lfs": {
+   "oid": "edfad9fe0bf05062f37b0fdb9566bfb35fc8681fcb5802deb30f361843ad7af1",
+   "size": 6347261,
+   "pointerSize": 132
+  },
+  "xetHash": "b9b078f7cd6cc8800fb3db0438185d3d754f90fe8c5c0cbb1b4b3f88eeec9979",
+  "path": "mega_kernels/prefill/reindex_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "62640e02f3ba15b18a167884f247d30a250cbeb3",
+  "size": 1456,
+  "path": "mega_kernels/prefill/reindex_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "06278f62e187d5e1885f0a7f4b2a9cb0d4e2e1f5",
+  "size": 6346813,
+  "lfs": {
+   "oid": "0357c1627a17cb0ae8fd46f5426a72a4073be2a54501804fa26f9fde770f6fbf",
+   "size": 6346813,
+   "pointerSize": 132
+  },
+  "xetHash": "4f2db09f313885071003c2df706802da01f465984bb98e891aacc0541899e089",
+  "path": "mega_kernels/prefill/reindex_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "07cd2479ea3fd4b5fbc7fc67ae4df4b5d031262e",
+  "size": 1456,
+  "path": "mega_kernels/prefill/reindex_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "dc4065027614509c6022242203935b35b4fe46f4",
+  "size": 6347261,
+  "lfs": {
+   "oid": "6e8bfaba259b8a4cc8e2962fc683bfd377f60b9a157bad509fa0c286cad59c5f",
+   "size": 6347261,
+   "pointerSize": 132
+  },
+  "xetHash": "841b3ea299fe810b51c7c1cbf07828df70873e74a1322d394d243bc5f5216f42",
+  "path": "mega_kernels/prefill/reindex_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "432b259ed2c8d582802561f5feb03899d76fc5ae",
+  "size": 1454,
+  "path": "mega_kernels/prefill/reindex_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d97319fa7af1375bced96ed845e3eab18eeb0ca3",
+  "size": 4487113,
+  "lfs": {
+   "oid": "d58e37f6c621448e929de5e7474c8daeb9188cb07953921f3930b09e117b69af",
+   "size": 4487113,
+   "pointerSize": 132
+  },
+  "xetHash": "7871f41c817e7a93a3dc8040b9f022947b8cd40b816f628d2bc6e28115d81fdc",
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f7a5bd3ad128afc12303f86e7d92dad2005a6103",
+  "size": 1454,
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e51bef10ad7a383bd8fdda6a92ae9d8d01efa7ea",
+  "size": 4433481,
+  "lfs": {
+   "oid": "9e85a1a1ebba02813605f9c9b8174c4cbc38690eda586d6563c09de73344ecbb",
+   "size": 4433481,
+   "pointerSize": 132
+  },
+  "xetHash": "5afd2bec0f64484a0b101ece7a54a7175479ff073a0cc6ec85a2e7c1349ad779",
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "25001faf57f075799f7a973420b47e9c7d02b0d7",
+  "size": 1456,
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "55cfe56bb3e712898820f1ed796e0a510cf0fef0",
+  "size": 4434697,
+  "lfs": {
+   "oid": "f7b80b83c11bb82ce537ef4e9fc4198bec932e0bca6d3a4ad2ffccf38e9cadf1",
+   "size": 4434697,
+   "pointerSize": 132
+  },
+  "xetHash": "841dc6851f26578174d3c25da77a191ddbcf1b1bebdade5f1d371f4f8a825b7c",
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "251951e4949f9b86931d700f66f4ba1c700e790e",
+  "size": 1456,
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7f5bc5d0482f4081ec0bb10d941cf307cf3d4dca",
+  "size": 4432361,
+  "lfs": {
+   "oid": "763fcb5c64e9c5ed0095cd67da804cb523bd9913119325cd718c77e436158e36",
+   "size": 4432361,
+   "pointerSize": 132
+  },
+  "xetHash": "24c6b4721da536c3f4a0b656f0d20c7182762dc1b6776de123a28eaf96344462",
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ad6e8e8aa5c1b407d65db774057504c8234b270d",
+  "size": 1454,
+  "path": "mega_kernels/prefill/reuse_r1_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7c1400fe5484388392992d83be6b0035274faced",
+  "size": 4464521,
+  "lfs": {
+   "oid": "21346f23d4c17df455cd1e7a0358531009095a66f20db083d84e17dc9e076a39",
+   "size": 4464521,
+   "pointerSize": 132
+  },
+  "xetHash": "fff7776dc03dcad24d1f325e32718b1811a6710eed3a4cc9aefa23da3b78b7ba",
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f7a5bd3ad128afc12303f86e7d92dad2005a6103",
+  "size": 1454,
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b5201d7074c3d7fc80fcb994ec61f34bcaa575a9",
+  "size": 4438537,
+  "lfs": {
+   "oid": "56e2e1d53b58a30a1441f38da9447027edf326548b6ed3bae622b4bbe33c201b",
+   "size": 4438537,
+   "pointerSize": 132
+  },
+  "xetHash": "6e72f2713b6d2eff0125bea011522cd91803c1c88c2fc90850ff97d47bba60b1",
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1741d6ad2361a3f41d94399464d46a4dac6fd3e5",
+  "size": 1456,
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b3754c65346850c5c69abe9a80a8c3bd50938b68",
+  "size": 4437833,
+  "lfs": {
+   "oid": "32af24f917fb55bb06d4fef656b22cdde8c2bd9602de9169b764f04c1a0bd6d3",
+   "size": 4437833,
+   "pointerSize": 132
+  },
+  "xetHash": "04ba8b5bc7ab0310f0dbf5c9141e7c37520d16ed580dc8546320a60915bae934",
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "dd8d0e937a0bdf95cb4f42b5ec7b8f4d73e0eb4b",
+  "size": 1456,
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2d17886b229451d5246088388a25d10d02faf19a",
+  "size": 4437161,
+  "lfs": {
+   "oid": "0455aaaf0bb9f3705c26df53a56b5bc930f636cd7c76158a56920b442adf11e2",
+   "size": 4437161,
+   "pointerSize": 132
+  },
+  "xetHash": "783e9428c473f484eda427c002472bf8fc91a451aa78e0708957a94c15c4c127",
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "8127123c007b55b7e93d69d4656bcb57f2c017da",
+  "size": 1454,
+  "path": "mega_kernels/prefill/reuse_r2_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "320220e2b8ef78b2ba934a2cb26b7dfa3326aab7",
+  "size": 2222290,
+  "lfs": {
+   "oid": "362ab2f76407ed671b0b969e0d897678a2d6f0963701fd7cf9d886e42a6143c2",
+   "size": 2222290,
+   "pointerSize": 132
+  },
+  "xetHash": "6fb8f062acac214a89650899d2470e00b8687e8e8ba6aa86da2fbfb54aadcca7",
+  "path": "mega_kernels/prefill/swa_l0_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "71927a12b6d3041aa8e2f5646a0605172540fa09",
+  "size": 1454,
+  "path": "mega_kernels/prefill/swa_l0_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "049f25358ad7e45f64c735787b4f4fcac024b505",
+  "size": 2240810,
+  "lfs": {
+   "oid": "0a9677ba59073a0d20654be9b86ff07ed36a990766cdaa76df6a134d739b7062",
+   "size": 2240810,
+   "pointerSize": 132
+  },
+  "xetHash": "4c3710bc738f9a3fdc38d1f668810e501bc3214f46a1394da26876c14e052f58",
+  "path": "mega_kernels/prefill/swa_l0_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6562beabe897d85de7a7b62c278c776550c579ab",
+  "size": 1456,
+  "path": "mega_kernels/prefill/swa_l0_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "26fa3d22fc5c1fe10bf7b917a0501286a666aba1",
+  "size": 2228554,
+  "lfs": {
+   "oid": "51afb687c56ce875bb66062f4c167550a803137661706709de487550e8cd3b05",
+   "size": 2228554,
+   "pointerSize": 132
+  },
+  "xetHash": "cbd77e2b66f02a564a5992d5d86f3eb837a77877227a9d5f12cbcaa16cb3869c",
+  "path": "mega_kernels/prefill/swa_l0_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "bbc90bdbf618795a21eddc8e0729e88f407d623e",
+  "size": 1456,
+  "path": "mega_kernels/prefill/swa_l0_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5d3bf7493852aebb48c4bb4c4ea71924858a2984",
+  "size": 2227114,
+  "lfs": {
+   "oid": "c3fb4cc9c50f52fafcca50189ce109f67a64ee43f07241c3948fc5177c6f3c6b",
+   "size": 2227114,
+   "pointerSize": 132
+  },
+  "xetHash": "a40f35330fe6853b07ef93d0558f9125505c80b299ed860b80ce764a1fa58f03",
+  "path": "mega_kernels/prefill/swa_l0_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "49853194556f7325b67c800c07ba391141daa66f",
+  "size": 1454,
+  "path": "mega_kernels/prefill/swa_l0_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0250dc1861979ff53dce911bd0f4d0dbe5ab54f2",
+  "size": 2400659,
+  "lfs": {
+   "oid": "d3e313ec1a374f6398c56e928dd4d82ef90f849b7c2903e1886ed5b47145f85b",
+   "size": 2400659,
+   "pointerSize": 132
+  },
+  "xetHash": "193636bd74283ff7854f42c35ea94f2a3cf3a413f1f4f672cc0c0445da7c0c4d",
+  "path": "mega_kernels/prefill/swa_t1024_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0c885b2fead11baf6d5215ac1dd6ca474287d4e5",
+  "size": 1454,
+  "path": "mega_kernels/prefill/swa_t1024_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "796d55e1f960aeae9e2d12073912099988d9b2de",
+  "size": 2387891,
+  "lfs": {
+   "oid": "235f993783f241b7b2de43b64dffdbb4fc9ed9ca85b2344acaf16f335c95993c",
+   "size": 2387891,
+   "pointerSize": 132
+  },
+  "xetHash": "d623d0cff40f1ff30bbfc4a8f15615f625dcbd1955a7b94185a30b700fdbda6b",
+  "path": "mega_kernels/prefill/swa_t1024_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d4a26664395ef7d15e4c770c7462b5447d005789",
+  "size": 1456,
+  "path": "mega_kernels/prefill/swa_t1024_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "32661fb4617d03456388bc7a3f76f837834e3350",
+  "size": 2387827,
+  "lfs": {
+   "oid": "c7407e9d3e594142894406d9dc44bb736852141fceaf3caa16b258e40f253f88",
+   "size": 2387827,
+   "pointerSize": 132
+  },
+  "xetHash": "806ab6244d804b3650f049a97e611ccf5891ad6a118d1c2df68c94fab4f8ac11",
+  "path": "mega_kernels/prefill/swa_t1024_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "01489dc4eff5a9e48242c6737eedb5b1b13b1da4",
+  "size": 1456,
+  "path": "mega_kernels/prefill/swa_t1024_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "3e6cbc209b93b56dc601035a3df45039f27b16dc",
+  "size": 2401299,
+  "lfs": {
+   "oid": "cdd4d758563a074454c03f391f42210e8c7adf279e9e605e900e3f55e2b62386",
+   "size": 2401299,
+   "pointerSize": 132
+  },
+  "xetHash": "66a119ee099bd61f7f9f4e264d3367363484fad19e5a6e971203f031255175dc",
+  "path": "mega_kernels/prefill/swa_t1024_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "13435ae4b6945a5775ba9c589ce4d16e774b6f74",
+  "size": 1454,
+  "path": "mega_kernels/prefill/swa_t1024_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0ed9e83eafc402f196ed9d5a27a9eb4265b225c8",
+  "size": 3175027,
+  "lfs": {
+   "oid": "281ac967ee933eb06f5f214a15642a3cfdcb8fd6895d0cd86d6b51c863539041",
+   "size": 3175027,
+   "pointerSize": 132
+  },
+  "xetHash": "1237739e0d9eff80a5e544eaa35efd1248ebd517c5fa76f94322c45c051c7ff7",
+  "path": "mega_kernels/verify/full_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e3cb99aee7796c72c3a929a0eb7b4b64bad702e9",
+  "size": 5455,
+  "path": "mega_kernels/verify/full_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4d1344d2f12ab59844582670c0203d95585c452f",
+  "size": 3175059,
+  "lfs": {
+   "oid": "53d1dbf783112c04bacd2409c7e53b3ac7396623505ae4e0806259b65f3b36dc",
+   "size": 3175059,
+   "pointerSize": 132
+  },
+  "xetHash": "e2b74fe3099976201f2b1538ceb778e5c5f8deccdd3d0125b7448abc424f4494",
+  "path": "mega_kernels/verify/full_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "8b58629f9d7050547fc7f227d88df52f2c650a09",
+  "size": 5457,
+  "path": "mega_kernels/verify/full_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "20ee9e3e4561502cf596a28f1a8a4ea893baab1b",
+  "size": 3175059,
+  "lfs": {
+   "oid": "a7510b06214e5a0ea4f71cafd1e96f3b2d040c42d3f29e8fb36f2d71c6c2465b",
+   "size": 3175059,
+   "pointerSize": 132
+  },
+  "xetHash": "fcf2ce97ddde648d65c2720e15477d4322dbdc566b71efceb50201612b354731",
+  "path": "mega_kernels/verify/full_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "82ca1f9d1db7ea23d335b1ca383653e27f1550b5",
+  "size": 5461,
+  "path": "mega_kernels/verify/full_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c12b7c78287195894139a763b70f022013415bcf",
+  "size": 3175091,
+  "lfs": {
+   "oid": "16709f0dd8eb2570f4844563a47ce2ccddd675d2b41602ad73dd5c6f987c2109",
+   "size": 3175091,
+   "pointerSize": 132
+  },
+  "xetHash": "e7697598d29142d92230962a0d0b9220af13f37da6345ffd0b9e9086f5889532",
+  "path": "mega_kernels/verify/full_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "7c9af6cc0130744431ecd2005f1a56009420c382",
+  "size": 5459,
+  "path": "mega_kernels/verify/full_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d1a8bb53b429d5eb582e59ba542c27f31eb5f5c8",
+  "size": 1318786,
+  "lfs": {
+   "oid": "eedb81354b8c5ad1694de8ff9a10430b287d73884c8c9a11f693402e38214909",
+   "size": 1318786,
+   "pointerSize": 132
+  },
+  "xetHash": "7fd8de169f263ea4f7029bf7c3abaf508355f0120650fb6099f33528edba7685",
+  "path": "mega_kernels/verify/full_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a0b6c93ebc9b7adb5288aa90713f74c40dba62d5",
+  "size": 5445,
+  "path": "mega_kernels/verify/full_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e7d5c092c18349d86c92f4871fe05865a789e982",
+  "size": 1318762,
+  "lfs": {
+   "oid": "c5dccb1840f989b2f7014884d51919f858adc8a09027fe204145317be084867e",
+   "size": 1318762,
+   "pointerSize": 132
+  },
+  "xetHash": "fc34486ecfa80c52edce8373d53481d286bc5ff1dfb19b1e3135aef62492a86a",
+  "path": "mega_kernels/verify/full_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "801966ce092d0ea2ff8a43810ec77c9985cd21a6",
+  "size": 5447,
+  "path": "mega_kernels/verify/full_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0f74fbc3bc6719cf8b70a6183ab1af3c66711642",
+  "size": 1318794,
+  "lfs": {
+   "oid": "405a481a2d5d7492aa3aceea5dd9c901e2d4072c8dbe97e10f85c5f393fc969f",
+   "size": 1318794,
+   "pointerSize": 132
+  },
+  "xetHash": "bac001f04445e8326652cfaae040eaa3d520a0cbc434709625743fd145d55b93",
+  "path": "mega_kernels/verify/full_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5a10fc1e14b176d3fc4ff578d83a2e20a9a5f7d1",
+  "size": 5451,
+  "path": "mega_kernels/verify/full_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "3108d50b7b78bbce99b7e177b8beb89d5d0b05ea",
+  "size": 1318730,
+  "lfs": {
+   "oid": "062efd489004a61b3656b4109b16397a769776edd86fc5fa19dee4b57986546d",
+   "size": 1318730,
+   "pointerSize": 132
+  },
+  "xetHash": "555f349710633d6697ae82aa9e1bbc8ac2100db81a7f2c2ab47022abfd4c0cff",
+  "path": "mega_kernels/verify/full_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3dd7ad0ff38bcab9405ee9fb72393646bde15666",
+  "size": 5449,
+  "path": "mega_kernels/verify/full_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a735bd86143cce715887a236298f468a565f013d",
+  "size": 1571714,
+  "lfs": {
+   "oid": "9dd06edbcf0d601640a2fee0d50da4cd1c4095c9212f2b88de3927c526955785",
+   "size": 1571714,
+   "pointerSize": 132
+  },
+  "xetHash": "e3dd8d8520830ceb06f3a0d3ef66145945ff48df123621f22cc3a256b4e5aced",
+  "path": "mega_kernels/verify/full_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5e0cadb95513c9deb7d661d09e60c2fd6023e0f1",
+  "size": 5450,
+  "path": "mega_kernels/verify/full_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "864d238ea445fa3d48de6eaa3dc4f9c78487db5b",
+  "size": 1571618,
+  "lfs": {
+   "oid": "0cceee69e8d43dffc21f0e0a23b6c3decbb781a6b29142d9153025571ab1e796",
+   "size": 1571618,
+   "pointerSize": 132
+  },
+  "xetHash": "2b2b7eaf8bb13a5eeeb4a2dd509a7faf898e342513426d6b6145c3a702147c96",
+  "path": "mega_kernels/verify/full_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2862c68f36a66c20540d820bcbe3d731b95c3d50",
+  "size": 5452,
+  "path": "mega_kernels/verify/full_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d8460579eca0369d423de46b45a1903e98f3af2c",
+  "size": 1571650,
+  "lfs": {
+   "oid": "a8008837a84d8fe6c1653dda9c16a6fc28d93e839c6648e1b70fc9f1d799e0d3",
+   "size": 1571650,
+   "pointerSize": 132
+  },
+  "xetHash": "9095b6de952a74224c6fa17d1d51f6f34e7076226a04d3fb27512f596beb705f",
+  "path": "mega_kernels/verify/full_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3a83fd440c0b8f6acaad723b3db565df6c9f3303",
+  "size": 5456,
+  "path": "mega_kernels/verify/full_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "90678973f3da4938934b036673f49c1b5d90d151",
+  "size": 1571682,
+  "lfs": {
+   "oid": "1508e3b51fe57413a3f3ca6f076fc5fe757ef8f3ae1a0948345cce3373274084",
+   "size": 1571682,
+   "pointerSize": 132
+  },
+  "xetHash": "8e050b508b8ac0a4f147bf04874597234be7412d64fba666c85e267f19ac5715",
+  "path": "mega_kernels/verify/full_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "94bb4c4d3483468fe27d98b5506101b1e82c01ea",
+  "size": 5454,
+  "path": "mega_kernels/verify/full_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c31fa695346ad5f0bf1d5db185396612093e3276",
+  "size": 1835553,
+  "lfs": {
+   "oid": "d55a080e4e4ad7d8de8630463e576b808f89981d456a6703fb25a7c7b4c70464",
+   "size": 1835553,
+   "pointerSize": 132
+  },
+  "xetHash": "11874240230ebb6b447f071bae7f0cb23297cf476386de2fcd21a2f1ec1b58b7",
+  "path": "mega_kernels/verify/full_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "7e6a6b764b4ee47ba1059ac9e316f48e49df6bab",
+  "size": 5454,
+  "path": "mega_kernels/verify/full_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f9572695de54574f2c64d29091a09b9a7c00f203",
+  "size": 1835649,
+  "lfs": {
+   "oid": "d60ecb424315ae59a3f80e8386e0a48f83de4d1aedbc83217a06b1fc9dad29cf",
+   "size": 1835649,
+   "pointerSize": 132
+  },
+  "xetHash": "01c056722287f06b56b93c83599c2f07539b685a58a3f3375e4e3b99dae8d990",
+  "path": "mega_kernels/verify/full_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9811dc5687d30b4d025acd17b8f801513c11fb2b",
+  "size": 5456,
+  "path": "mega_kernels/verify/full_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c6c6d2ca887559f932647a8f76ef299277b24a10",
+  "size": 1835681,
+  "lfs": {
+   "oid": "57191883c69ed3f5af8b9ce9a222f28955ab534ae82d6b0e170be03b71c771c0",
+   "size": 1835681,
+   "pointerSize": 132
+  },
+  "xetHash": "be2c5a6c2881b5f42cfb8d7b1fe5267c006654fcde006166037e044dac5cfefc",
+  "path": "mega_kernels/verify/full_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a92e1bbf60129f798eef649d3af60098b12f869e",
+  "size": 5460,
+  "path": "mega_kernels/verify/full_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d8022241f0ad606233cc0800fee1deea32f9ab49",
+  "size": 1835617,
+  "lfs": {
+   "oid": "95788e9971d2d261ef90d3951a002fb241a25ad5c12ba1307986a3f2869b673c",
+   "size": 1835617,
+   "pointerSize": 132
+  },
+  "xetHash": "20c802a7d5fa87d4d6f0f0946cc38d055df8d2c81c6135c9f2dda8e280861358",
+  "path": "mega_kernels/verify/full_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "61d2c2e5582a327111f3570fae398e9912b888b1",
+  "size": 5458,
+  "path": "mega_kernels/verify/full_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "dedbe58a2e9dec59854875a2e28681166ac41609",
+  "size": 3621729,
+  "lfs": {
+   "oid": "232f304d03403c7d46e39460c63ea30625470d73898da1b9c6d6628492d5e70e",
+   "size": 3621729,
+   "pointerSize": 132
+  },
+  "xetHash": "2d606d8db1ba8be41b49ce4c41d14b5ceccfe357f843a0eb357aaf3c529cdac7",
+  "path": "mega_kernels/verify/publish_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "45594290e8263ee84945f1ba0ec77fc3c49d9a83",
+  "size": 5418,
+  "path": "mega_kernels/verify/publish_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "78bd7ae152a34a29c43112aebb88d373a69f636c",
+  "size": 3621729,
+  "lfs": {
+   "oid": "882e103f9ec1f96f81401f7c4f654354742f66f5ecff12d72ea2cbe655a99b99",
+   "size": 3621729,
+   "pointerSize": 132
+  },
+  "xetHash": "b753e7b122acd591bb42c415ed50b243df090e9d528eb581b99cfcf1ed5597c1",
+  "path": "mega_kernels/verify/publish_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "19c82cd56a2acbadef516f6a83ee03ee982d0045",
+  "size": 5420,
+  "path": "mega_kernels/verify/publish_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "46e779cd85401743e3b81148bd3bbf6047bcadfe",
+  "size": 3621729,
+  "lfs": {
+   "oid": "ccb67974b2080727624b3037be4fcbc9fdfab6cdc200d88103f3eadc28cafe60",
+   "size": 3621729,
+   "pointerSize": 132
+  },
+  "xetHash": "6a98bcd9ad43cf6d3b130eab0b7e7f1987387051a786d30795fcc1849bbd7414",
+  "path": "mega_kernels/verify/publish_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c10a1c39123c6f302aa54c9b23c710685f8b8d9d",
+  "size": 5424,
+  "path": "mega_kernels/verify/publish_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2d58785d14708a2e1e5f524c66cbf953bea0aacf",
+  "size": 3621697,
+  "lfs": {
+   "oid": "7eafc8c5847cdc4834df2ea314d692b403b57e4f8957b948019debabb62acd2f",
+   "size": 3621697,
+   "pointerSize": 132
+  },
+  "xetHash": "bbd933b6d760d1fd84eca8a0f6bddf60fe6ab5f98e1966c820351884b11ee537",
+  "path": "mega_kernels/verify/publish_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6dfcc0e2a7b11b4ff5bcf8b0b8dd140c90bc825c",
+  "size": 5422,
+  "path": "mega_kernels/verify/publish_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "65731742f29244b2e4245e969c1ce29bd3bf39cb",
+  "size": 1396793,
+  "lfs": {
+   "oid": "40004cd5784cc336be77499276aa4a850442d580fc5e0544acae00ca6fc4def3",
+   "size": 1396793,
+   "pointerSize": 132
+  },
+  "xetHash": "f074447e9e5c994c445329e271dbf5f57a50c68a5c5c545f1017cadfea958ef9",
+  "path": "mega_kernels/verify/publish_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3e6b747604ecafb73316c6832aa51c501fe3d9c5",
+  "size": 5418,
+  "path": "mega_kernels/verify/publish_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0a0145265e6d2f28ef4035e737645fc352ac593a",
+  "size": 1396793,
+  "lfs": {
+   "oid": "f7e5dd5544df79b79575f7a522a170fbe263f9e626a97195f771b037878a3ff7",
+   "size": 1396793,
+   "pointerSize": 132
+  },
+  "xetHash": "74d969bb2dccd8f2b3ad1440c67f3dc066128f05f9d76a68cae2a543def29d4a",
+  "path": "mega_kernels/verify/publish_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "76069332033f5a7b7ba8307efc1e07ce83422a7b",
+  "size": 5420,
+  "path": "mega_kernels/verify/publish_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "dc8a748d774a974a19344f0f74056dc18dff564a",
+  "size": 1396761,
+  "lfs": {
+   "oid": "bff8be611afa9d9007f9315e6593321465022f79e6d2fd90b1960e235b887150",
+   "size": 1396761,
+   "pointerSize": 132
+  },
+  "xetHash": "4de22afc904d0989d64834b784ce9bae8cc9009c7b8187613af7758aae96975c",
+  "path": "mega_kernels/verify/publish_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "21177faa75a80c1ea77e140cb1a25f896bc9255b",
+  "size": 5424,
+  "path": "mega_kernels/verify/publish_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "cc89ae5d1f13d4b13f434f15ac7c3389ce96da15",
+  "size": 1396825,
+  "lfs": {
+   "oid": "c39fda733f7c0cea2a86aa8df7899d17b0625e5f6e1f91ca3ea0a6b9d38f8fe7",
+   "size": 1396825,
+   "pointerSize": 132
+  },
+  "xetHash": "5558ae325ba9abe1a964285f7add949cdc19193c9c7c83cbaf5715d92fbd8e16",
+  "path": "mega_kernels/verify/publish_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e95256d9efd4a76703b99f2dc01eca8bc71299f2",
+  "size": 5422,
+  "path": "mega_kernels/verify/publish_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "92751d41fcc567dff0080682e2ae841515d99f2c",
+  "size": 1780400,
+  "lfs": {
+   "oid": "26b49081b5096339acf374aa0de1f7c1903ecc01f823c15adee213a2a3ed10da",
+   "size": 1780400,
+   "pointerSize": 132
+  },
+  "xetHash": "0517e7c1a77e2e8ab83474d8682ae9a35be18065c3e9a3d13bc1c22ec84025ef",
+  "path": "mega_kernels/verify/publish_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "97377e1eae988fd998effb40795df126219f2450",
+  "size": 5418,
+  "path": "mega_kernels/verify/publish_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2818c2a4f1d3688461200c22d86c49b06ecaff24",
+  "size": 1780464,
+  "lfs": {
+   "oid": "35324653dd05a602c247fef6109da3e70b27a61e98ce8fc4a71a3cb9bd5d7e62",
+   "size": 1780464,
+   "pointerSize": 132
+  },
+  "xetHash": "43c83b2fa39baf7fc6a0042a5ea87a66530bc4074d8f7780db4a9ee3613c0402",
+  "path": "mega_kernels/verify/publish_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b4398ab09c43ce14f2ddbb24597d6584ee682ffa",
+  "size": 5420,
+  "path": "mega_kernels/verify/publish_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2491ebf694ecbd0bc8b7c02b99e212f1784960eb",
+  "size": 1780496,
+  "lfs": {
+   "oid": "e06ac8ff958b5f756d538883d75545d7d3c99fb27ceaa83c9be918ae976184ba",
+   "size": 1780496,
+   "pointerSize": 132
+  },
+  "xetHash": "00734b45bb13e8e4cc9c7d148d6481bc3bc5894b2a95400458d1f221fac3fc54",
+  "path": "mega_kernels/verify/publish_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "935b5ce51e0054ed5a788472d69cf8e138b7b081",
+  "size": 5424,
+  "path": "mega_kernels/verify/publish_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d06ff854f31a4303f8cec0a839ef2c82e689d459",
+  "size": 1780496,
+  "lfs": {
+   "oid": "67208d880ac78692245dd543bb7b84c67bc5af116119f6040988e0dc4fd1102f",
+   "size": 1780496,
+   "pointerSize": 132
+  },
+  "xetHash": "1700c3deeab040cea7392ad1784fceeb1f01a278e262a0ae32eb5c04195fffee",
+  "path": "mega_kernels/verify/publish_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "034e5d14073da570f3d6bd0f2735770d6b9a002c",
+  "size": 5422,
+  "path": "mega_kernels/verify/publish_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2d8da6906d13e122b334ec84fdbe24f1d3be192c",
+  "size": 2293464,
+  "lfs": {
+   "oid": "f2c43c83f07ec51c3ddcf31f842b9e4ab21873e64240019bb4f1b5f35d8723a1",
+   "size": 2293464,
+   "pointerSize": 132
+  },
+  "xetHash": "6732063382d3eab926ed5c218366c8f13c66433077e522713e894d94a6cf1b63",
+  "path": "mega_kernels/verify/publish_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ef4ad4336208b74c825d4fabfbb76807e4160a7f",
+  "size": 5418,
+  "path": "mega_kernels/verify/publish_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "025af5157babcb8a5038f19f80bb094bc7b6b90c",
+  "size": 2293560,
+  "lfs": {
+   "oid": "762a49a36302da7792b1cfc13677c1cc3bda3ef2318bd4ec9974374b1adef79c",
+   "size": 2293560,
+   "pointerSize": 132
+  },
+  "xetHash": "4e2fd90e3790fd5131297400e6f71e2d6d4ba013ba0edd5fbb6977acfd31ac6a",
+  "path": "mega_kernels/verify/publish_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6b489a15d4d3043900daaa7908be0704503a19b5",
+  "size": 5420,
+  "path": "mega_kernels/verify/publish_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ec161a2e1279fa2d288a873371ad91b1d6b0f4c3",
+  "size": 2293560,
+  "lfs": {
+   "oid": "cbe193f4f0d32b24c0939a84cd9cb7fa8c0228cffaa0f1a8e1ad67ac035ae646",
+   "size": 2293560,
+   "pointerSize": 132
+  },
+  "xetHash": "66ec07610538604bb231ce39a1f0bac8062b09cfbc53fc1c9a4720413815c58f",
+  "path": "mega_kernels/verify/publish_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "94ba77c2f8a59b0f15cd59ebc1e6ea9ced4b9aa6",
+  "size": 5424,
+  "path": "mega_kernels/verify/publish_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "912d72f7e11e6decfa0e787d8a63b8d96ec6f6d1",
+  "size": 2293560,
+  "lfs": {
+   "oid": "9a559d4bfa0953965633eb66a00fe8178b3abe04907dafbe2e8df740f3e2ce12",
+   "size": 2293560,
+   "pointerSize": 132
+  },
+  "xetHash": "203388b4fe336c41a2709b414310ea5728fd70ef06739b5596c3afe664c0d055",
+  "path": "mega_kernels/verify/publish_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "59f34ad563ed98c3f53b01f7db2b3620d770f493",
+  "size": 5422,
+  "path": "mega_kernels/verify/publish_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "29e8f3fd82b9a3dfb69548492672f20067efa791",
+  "size": 3049828,
+  "lfs": {
+   "oid": "6cecc1c68d998832dda1ef24084d28c0a88ec1683849168b817a1033de6bfb60",
+   "size": 3049828,
+   "pointerSize": 132
+  },
+  "xetHash": "c3403f4e9d2d39f40b6db05f2187fb5b603d845558a07be67d35f3f6a44b0071",
+  "path": "mega_kernels/verify/reindex_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0119353bd551407e041d47317dc40f46ca37e024",
+  "size": 5406,
+  "path": "mega_kernels/verify/reindex_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a552ed8d41f8495a2129f3cfe6ae05f66839ce9a",
+  "size": 3049988,
+  "lfs": {
+   "oid": "5a221f35b85858991ca02b24dec518e2ed8f37808233f844fe71f72abc6fbf1a",
+   "size": 3049988,
+   "pointerSize": 132
+  },
+  "xetHash": "04b98ea6e77ff0e6c4ec4ceb733c860ecaa11850516421695474d5d21d52145d",
+  "path": "mega_kernels/verify/reindex_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6b6811e434dbb02c4f8a9917b40c7a800c09cdf2",
+  "size": 5408,
+  "path": "mega_kernels/verify/reindex_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "da50ecf38ccf767f36f83b437b1b1b94f4a4b65d",
+  "size": 3049924,
+  "lfs": {
+   "oid": "61711990b8d301e783da355099791021cff26ad6da2c71a9641f483b8113e3c7",
+   "size": 3049924,
+   "pointerSize": 132
+  },
+  "xetHash": "e69309ea65ded5afea204fa98d4deaf4b5e872c8e0919dd3ebb1b31f0d5bfe1a",
+  "path": "mega_kernels/verify/reindex_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5bbb346cac448b24ec2cc00cc9c4f8c0f2772366",
+  "size": 5412,
+  "path": "mega_kernels/verify/reindex_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0ce64f8b15154486ea8b03cdd22bc832c145a91a",
+  "size": 3049860,
+  "lfs": {
+   "oid": "a2733ef543019fe4165e4ae9959efec9ffdd3e082f7f1799d5d22630bd26209b",
+   "size": 3049860,
+   "pointerSize": 132
+  },
+  "xetHash": "a4f4d20546103a8bf78664f50060335a53bb5aeb1dd9a50bb5baf21db8eecc85",
+  "path": "mega_kernels/verify/reindex_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "97b4d6d07ff643d3831f8562366a6ec7f00cf6e5",
+  "size": 5410,
+  "path": "mega_kernels/verify/reindex_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4c35373ea2f964d314d505299f73ab05ce210c28",
+  "size": 1141899,
+  "lfs": {
+   "oid": "2cfabf5958fa8456f85b0b8eb2143223162f10507dce45814a9c945abd60333e",
+   "size": 1141899,
+   "pointerSize": 132
+  },
+  "xetHash": "aae757c674d8efda308341cba7db43373f4e119bada53f3151ca5512b4cab1c0",
+  "path": "mega_kernels/verify/reindex_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "51be4383344021f36e25b2fc3518f4f214a7f8bb",
+  "size": 5404,
+  "path": "mega_kernels/verify/reindex_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9be8ba85e40ee14515dd3b2d802bd3c0b2acc05e",
+  "size": 1141963,
+  "lfs": {
+   "oid": "113e4d3fba6d7e648e85a38322a15120fa7100fa0f64afc27d4ba26bf2039ab3",
+   "size": 1141963,
+   "pointerSize": 132
+  },
+  "xetHash": "0aace1bf5d0090276adcabbc446f2bc88bd6f110816856f3cc4199b9188e65c8",
+  "path": "mega_kernels/verify/reindex_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1bf38cd624e452c2840e5c7708a60a8d58206d59",
+  "size": 5406,
+  "path": "mega_kernels/verify/reindex_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "00be5d9bf4778e8bcac533e30d72ee75b6541eec",
+  "size": 1141899,
+  "lfs": {
+   "oid": "b54ad9d8439d546ffbcd72ff139b3e602cd328a16478644b4049070b094795f5",
+   "size": 1141899,
+   "pointerSize": 132
+  },
+  "xetHash": "c4c63d109d798cc4d58d164c4b16f7e88ef08cb17d51f0c88d38e3a7a26cce7e",
+  "path": "mega_kernels/verify/reindex_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "88e40f8620fa20c3f70eb3cc177022e7c7e7c00c",
+  "size": 5410,
+  "path": "mega_kernels/verify/reindex_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9b52fc5debc5de6601bf31b2923984bd9047bc38",
+  "size": 1141931,
+  "lfs": {
+   "oid": "ee3304393f9156ee1e3eda3013237516cedb8c56a28533be1b62f5486631f581",
+   "size": 1141931,
+   "pointerSize": 132
+  },
+  "xetHash": "9929f19a444f55c1f4ef7afbe7481e1f4c454d92c934ea2b8499630df8cbb821",
+  "path": "mega_kernels/verify/reindex_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "dc2c81a9d750798cd748906ceb21883445a1e230",
+  "size": 5408,
+  "path": "mega_kernels/verify/reindex_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "203faee3d8407d24244f7a27f650d9a5be9d204b",
+  "size": 1434033,
+  "lfs": {
+   "oid": "12acbd346f765b60d41ee60d3c8c55caa017bef7bdf5fcaa50664c056f29b03b",
+   "size": 1434033,
+   "pointerSize": 132
+  },
+  "xetHash": "e1c56d3523db7abec69447d7927074210da61947a4a22564da29bbd01ae427fc",
+  "path": "mega_kernels/verify/reindex_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "190b7ba82262e4436332afba63ac95affc285e91",
+  "size": 5406,
+  "path": "mega_kernels/verify/reindex_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "92290360cd70358ddae371dd9231d7e1e4f9a9c0",
+  "size": 1434097,
+  "lfs": {
+   "oid": "a84618de0d9a33b2a04a442a6b93d88e9c7c5dbc667ff3f02c19510266f2d67c",
+   "size": 1434097,
+   "pointerSize": 132
+  },
+  "xetHash": "f959b3843a86fce5add13714a7dbb852f5ebc77a56029e8a162e9208c40d66eb",
+  "path": "mega_kernels/verify/reindex_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d151b5d03afb56ab3c39a665ce7c41ecffb002e8",
+  "size": 5408,
+  "path": "mega_kernels/verify/reindex_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "33416013b23b9b2ce1aa51fad10cebc511d91dc6",
+  "size": 1434097,
+  "lfs": {
+   "oid": "d049a070353da43a813d5d0970bba9f0cd88b80a0a83b01c2f3d9e2267dab027",
+   "size": 1434097,
+   "pointerSize": 132
+  },
+  "xetHash": "d6e0fba37265347e60c78e0f59b56ce3d3f288169b5fe59dd7f8ad9aa70482a6",
+  "path": "mega_kernels/verify/reindex_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "887e156025f9781ab09cc6bf3ac3090b93353ac2",
+  "size": 5412,
+  "path": "mega_kernels/verify/reindex_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8fa5247e4b9a288734776dc586c87bc73c446a19",
+  "size": 1434033,
+  "lfs": {
+   "oid": "3b1c0fada6682d8d6451514566dd68d030f7562b65a98e50e64ec7fd6bed07a8",
+   "size": 1434033,
+   "pointerSize": 132
+  },
+  "xetHash": "aff3b1c69a7d5d55c6b31ae6483bb960b5ea541543bc7d9c5bc078c134fd2bf1",
+  "path": "mega_kernels/verify/reindex_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d498cad1db0b6b4ba22b4b558f695169bae1835f",
+  "size": 5410,
+  "path": "mega_kernels/verify/reindex_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "97603d37fca8bbb4c01ae5eea49ca1cc29bdaeb1",
+  "size": 1765826,
+  "lfs": {
+   "oid": "3b881c480cd8ab6e98a4db4b7f79a98c13d5c73a6207f6522ef9e1df484ed5a0",
+   "size": 1765826,
+   "pointerSize": 132
+  },
+  "xetHash": "a0f61ebf2ed154469edfbf3cded1c4b9c7c1948e8b5ecfedf5918739cda32f38",
+  "path": "mega_kernels/verify/reindex_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "bc5c5116dc5cf203cd4337bda454adc1b265353d",
+  "size": 5406,
+  "path": "mega_kernels/verify/reindex_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d4b6fdcb4767865a3bb8e86216e27e4dc6bf977a",
+  "size": 1765826,
+  "lfs": {
+   "oid": "39dd7133e73b288a95f9fe65b7bb0fd1589c784c90aef4719d930ade4d00bc7b",
+   "size": 1765826,
+   "pointerSize": 132
+  },
+  "xetHash": "b6341628d377f095e55471ca6ea2157b89bb36771c09b306abbedd096dfb5a46",
+  "path": "mega_kernels/verify/reindex_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "379013e6a7ba8ae30c87c1d44d0aa0bcb7d059f6",
+  "size": 5408,
+  "path": "mega_kernels/verify/reindex_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a39ae7a1254f52079d7d0f6166f36e588bd34d65",
+  "size": 1765922,
+  "lfs": {
+   "oid": "504ec4f1698b8a7666076be6e51f3b48fdb36fee2bc7114ffcca1efd9c50355e",
+   "size": 1765922,
+   "pointerSize": 132
+  },
+  "xetHash": "d3b3b114e2ed369e3a0162767a36c4c545c01f2b7fa8e8cd4f797b1c7bb86b26",
+  "path": "mega_kernels/verify/reindex_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e5267d658cef11189c5a54cbdd1eb2332cde46f6",
+  "size": 5412,
+  "path": "mega_kernels/verify/reindex_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f12f64407987f1eed6f203d7438a72cb932a6b12",
+  "size": 1765858,
+  "lfs": {
+   "oid": "db704a54627ea5b6a3408d72f30f8a8c09216aa6e83feb16ae7cdb842b5c7545",
+   "size": 1765858,
+   "pointerSize": 132
+  },
+  "xetHash": "624fdbd09d442152c7d0364182c613f05ffe67fcea17d888a35e942b83754801",
+  "path": "mega_kernels/verify/reindex_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "667305ead4421b65c70e7e590e575149a65a20c5",
+  "size": 5410,
+  "path": "mega_kernels/verify/reindex_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5f85f242bb70b6add1379827a9e5a11ec1cdf2ea",
+  "size": 2163252,
+  "lfs": {
+   "oid": "2bdf9d4e7ee32509c555813ba4821002c3802f3ff63e86e1776ad53720cf90ca",
+   "size": 2163252,
+   "pointerSize": 132
+  },
+  "xetHash": "510850db657185904d5660f58a98c4a21c1db3882f19e47a98243acd4d965b65",
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f285c55459ce17f79aa294c3b389df4c2215bcd8",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6ecb24b6693498c431bb71057cea8348ea822ded",
+  "size": 2163252,
+  "lfs": {
+   "oid": "02844a5f4672e1046bd045a619f2cf51f6b184f5b6e2a6b2928b09a5f8d7a999",
+   "size": 2163252,
+   "pointerSize": 132
+  },
+  "xetHash": "ac6ea8eefd9f2f72c6dc0f6296ae628b29d6ef5aae28f18b67681760f84cab70",
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c1449a6a6af097481a9b23f88cf6e890cd74b293",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "12bf991a173b0f51ff62acc02db075fc789c01d3",
+  "size": 2163316,
+  "lfs": {
+   "oid": "01011696f3854f1ca96a291ccded9e9cf05cd823402119147ac69702964899ad",
+   "size": 2163316,
+   "pointerSize": 132
+  },
+  "xetHash": "7f27d6a41b16246e4552d5970ce70bdaaaa0d52f7c73356b9314e3b6ab0d5e1b",
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "80d2b4c0cf6e3c653457ababc6011f9ec7e30db6",
+  "size": 4846,
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "411eb5dddb326a862f8554d5c9c814eabfe947bc",
+  "size": 2163252,
+  "lfs": {
+   "oid": "1cd8a064b970a0c63f74804848c20566e8b0014eebb211cf6ab4e55e9616012a",
+   "size": 2163252,
+   "pointerSize": 132
+  },
+  "xetHash": "7e33e93f93dbe14077a9ab5e43b391c65129f0e8791b0523e1eb6913e6726680",
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d1193866fa53d05f38814262d9eb18e2690db897",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r1_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "61ed5f2a3324a5e9f83f9677678f3e9abf7fcaad",
+  "size": 882160,
+  "lfs": {
+   "oid": "ff0dacb40633a90deb17dfdabcc10ca79c0e129bfa4569ccd0a2af0b895ac3af",
+   "size": 882160,
+   "pointerSize": 131
+  },
+  "xetHash": "cbc02f9c8016625e2e667b2d13f852d56b68b8419695eeb685916630fa1d133c",
+  "path": "mega_kernels/verify/reuse_r1_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "4560e7e7f52dbec51b4775dea69eb6af007dd41b",
+  "size": 4838,
+  "path": "mega_kernels/verify/reuse_r1_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "23611d6789aac148ca00a57df51c5a1087614b64",
+  "size": 880528,
+  "lfs": {
+   "oid": "af5c7e73225aa9925e75a780e7301e450a137e6a6cf8ecc2d23b03a4b8b3d2f0",
+   "size": 880528,
+   "pointerSize": 131
+  },
+  "xetHash": "f89079dbd254017d4db7520e5997a851b6b4f043afb427e2d0e5a3748c363d6d",
+  "path": "mega_kernels/verify/reuse_r1_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9d0e8cdd0d546539fbf0e0236bfa851c12327990",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r1_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c6a9885d5b520490bcfd76479fc6899c56270983",
+  "size": 882064,
+  "lfs": {
+   "oid": "4564818a3bcb6819d957be6cbec61e85a6b84d910264c34d9faea77e4e252e36",
+   "size": 882064,
+   "pointerSize": 131
+  },
+  "xetHash": "86c3475d03bd76c19fb28e04d895d010b403beadc642472df355146b6916b4ad",
+  "path": "mega_kernels/verify/reuse_r1_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a7e5efbadd8b5335fd50cda295f6aeb31ca01dc5",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r1_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e617fd00e9e0647ed497ebba771e3f41771acc5a",
+  "size": 882160,
+  "lfs": {
+   "oid": "75371ba3d263a6fe0cc0c5985c8b3795461aa7c8b8703bb6b3569bf055af23d1",
+   "size": 882160,
+   "pointerSize": 131
+  },
+  "xetHash": "f4ab790fd9189043baaf63f3c6769865d78a8a9e35958b8cd37299b3c7d5732e",
+  "path": "mega_kernels/verify/reuse_r1_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a332312b1f79491decf03ce3692034f1a8c3ba73",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r1_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1822557b501ee6ed851f1d6d46c54fdb80f6f72f",
+  "size": 1100406,
+  "lfs": {
+   "oid": "c417369be8bf3c94ac2573680553967d9e8c00f9a00d9aa2011cc1004da41f38",
+   "size": 1100406,
+   "pointerSize": 132
+  },
+  "xetHash": "9a431fc819fef6f7b6f681faa931d816a65b324487db6a12e349ec3c352ce01d",
+  "path": "mega_kernels/verify/reuse_r1_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "03da71002424691c7be01862fcb96f4129d044bb",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r1_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ee0d7621ac691444b950fbb99fdb6ed7947d87a9",
+  "size": 1100438,
+  "lfs": {
+   "oid": "e6aced89d57f36c45a1083384f53eeee751ebae7e6e696cc6e012321450834e8",
+   "size": 1100438,
+   "pointerSize": 132
+  },
+  "xetHash": "cb8f7a3852f9e6ae33682688511dae72f4339f68f7ff70365ec56150bdb4a811",
+  "path": "mega_kernels/verify/reuse_r1_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2ad0c1b4f88f5bc0f336ff73f183d01db62fbbd2",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r1_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "245f4fbdf557ef215b13eed0d4430fa812c0b451",
+  "size": 1100502,
+  "lfs": {
+   "oid": "18c25cd90c331b9c3af4507b9a5ef17ec956e9dbe8eb34befb7263921f632591",
+   "size": 1100502,
+   "pointerSize": 132
+  },
+  "xetHash": "67fc64726680c4c60c9b75a5ee86d674cdccfe191db81df0783c8a9d59a1aca3",
+  "path": "mega_kernels/verify/reuse_r1_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5e37729df06a7d0f7bfba3c7029a96f2ae3285fc",
+  "size": 4846,
+  "path": "mega_kernels/verify/reuse_r1_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8007fad0de8d97a3521fb7093c873a5aab250e49",
+  "size": 1100566,
+  "lfs": {
+   "oid": "edf067218582aae88c14cd679d64814b15bef6b189cc252267c39df272e44f09",
+   "size": 1100566,
+   "pointerSize": 132
+  },
+  "xetHash": "89608520e99589853b561d43ae01ba2b93088c03b9670051866e995c5346a58a",
+  "path": "mega_kernels/verify/reuse_r1_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "902c9a6fa507e52bfad35f42fbf367364a02a55c",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r1_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "caaa66bd8194bf407e0d0c9e4476cef68b63540b",
+  "size": 1327226,
+  "lfs": {
+   "oid": "8eaeec03bef069244b37327b159f99b9621651b57fba8ceb2b406058fda4d2c3",
+   "size": 1327226,
+   "pointerSize": 132
+  },
+  "xetHash": "e933d50cb67725eb4c6168350e1fd79f2f48ab13634b869fd8511f554ceacda7",
+  "path": "mega_kernels/verify/reuse_r1_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9c76eab754fe02e7a1dc1ee4547aacd7fced9c68",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r1_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "12e76922f5bb17a280aeb59176844fdd22639f5c",
+  "size": 1327290,
+  "lfs": {
+   "oid": "5a6d63a251e783e04e1f1b954d84961b31f21b6d8370d32e72385d2dc3bb70aa",
+   "size": 1327290,
+   "pointerSize": 132
+  },
+  "xetHash": "f20b5e8533b5a43111d42e27183f1768815b67282757cb15d5589b982157b8fa",
+  "path": "mega_kernels/verify/reuse_r1_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "cb6a70434538b293dfcb6d3663298f9081e1a13f",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r1_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d16cf9b3deba9685c591cc09a11be5719848cc3e",
+  "size": 1327322,
+  "lfs": {
+   "oid": "6953961a6100c6abe3a9f4351f88457ee0e57e9c640f4dc7d7d3f432393ccc4b",
+   "size": 1327322,
+   "pointerSize": 132
+  },
+  "xetHash": "bdd0b95d0794aa533eae4a8e109e513f095853c5ac9e8b0c97f156b2e914c421",
+  "path": "mega_kernels/verify/reuse_r1_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ce5c544d3b750af20b91b3ac3344960e9bb62f7d",
+  "size": 4846,
+  "path": "mega_kernels/verify/reuse_r1_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "11758a469b1570f880ded2e0e90e78173435f044",
+  "size": 1327226,
+  "lfs": {
+   "oid": "66fdd1c8ab41d137bb0d153c6a4c5add66293e810a199015ae6a85758e686c66",
+   "size": 1327226,
+   "pointerSize": 132
+  },
+  "xetHash": "25a638c8699cd871fbabc0540472946048493876249d186ee719031bc85a6418",
+  "path": "mega_kernels/verify/reuse_r1_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "49324e918b05b66771e42a62370e7e4c1db070c8",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r1_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a119bc36c4fadaebe77d05fa0b7bef45cec2da7e",
+  "size": 2163252,
+  "lfs": {
+   "oid": "3089159f0b8ac37c9ce2e60c16b50d1f52897c2a7489c7acba6116bb8323e8f5",
+   "size": 2163252,
+   "pointerSize": 132
+  },
+  "xetHash": "056c2fa2dc5191ac99e4e82b1f2b9c3561773367cec552bb4c89f3bfbe15d35a",
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f285c55459ce17f79aa294c3b389df4c2215bcd8",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "3f395d9a0b6184fc74f79ed4c3d2664d43f61aff",
+  "size": 2163252,
+  "lfs": {
+   "oid": "f884120b509c4056f8e491db42cb5bdedbf022384fc185c8aadb2395a67bea64",
+   "size": 2163252,
+   "pointerSize": 132
+  },
+  "xetHash": "0ca35df2ac325e365ceae297d47dc1824df5f050f223901d30b16b65899f0a2e",
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c1449a6a6af097481a9b23f88cf6e890cd74b293",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f97e086770e3255871d17ebb63e748b17a240a3b",
+  "size": 2163316,
+  "lfs": {
+   "oid": "e15403e6d4fbe9727323cc8a46f1bb9610e408514feded238fa243ee2fdd66b3",
+   "size": 2163316,
+   "pointerSize": 132
+  },
+  "xetHash": "f8f2be23bc9b31bc77f7004c54c1d3c19599c2cf803f5425a41ccbff0ed3e428",
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "80d2b4c0cf6e3c653457ababc6011f9ec7e30db6",
+  "size": 4846,
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2060e6e088023f7ee9a4f05380c4f8d58475146a",
+  "size": 2163252,
+  "lfs": {
+   "oid": "14a63592acc919bb775d89947cc24cc3b750a9b0488e0284b76f2d1c2ea1b285",
+   "size": 2163252,
+   "pointerSize": 132
+  },
+  "xetHash": "f231af09000aa432b73b8adfb14244f22cef9ec64cd2c1b6c841946aa5cb9ad6",
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d1193866fa53d05f38814262d9eb18e2690db897",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r2_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "60ba293a8a5d131d4df8e2db2a60193fadff5433",
+  "size": 882160,
+  "lfs": {
+   "oid": "cb28028e1b197beac534ea34bddd67911948a328bf1c55406d1b0ff1ef1929d9",
+   "size": 882160,
+   "pointerSize": 131
+  },
+  "xetHash": "d7ab3a66d02aa03c01cae59f34afbfae0cee7d6d2f509434db78113680fbb89b",
+  "path": "mega_kernels/verify/reuse_r2_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "4560e7e7f52dbec51b4775dea69eb6af007dd41b",
+  "size": 4838,
+  "path": "mega_kernels/verify/reuse_r2_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7724e711a602276c1d4f0f3a81b40936d03a1113",
+  "size": 880528,
+  "lfs": {
+   "oid": "680deaeda549168a2d832560fdc82ec09fec73e4be111dcbc7f35987d8430fda",
+   "size": 880528,
+   "pointerSize": 131
+  },
+  "xetHash": "e8e57ac7443638f5a31dcc52a64a5b0505fda3c9ee762de7fe6cfbf9e4900c1e",
+  "path": "mega_kernels/verify/reuse_r2_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9d0e8cdd0d546539fbf0e0236bfa851c12327990",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r2_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ee924da76a8f45f3f7a7d39771b4dcc52e5874ef",
+  "size": 882064,
+  "lfs": {
+   "oid": "64c46a1282b52d4c9bb7732aafb6972fb41754e394e275b920a84b5142c49ca3",
+   "size": 882064,
+   "pointerSize": 131
+  },
+  "xetHash": "f565b783ac36bf7c62e0f66da8ff8d6eda7ea6fc859f9dccc3a59b5e83d44475",
+  "path": "mega_kernels/verify/reuse_r2_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a7e5efbadd8b5335fd50cda295f6aeb31ca01dc5",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r2_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "506d7ceb085ba75f599fabd9bd76a40369af1fc7",
+  "size": 882160,
+  "lfs": {
+   "oid": "1fac82dd7c516406422eb735ea7c253fefd58e14d5662c8762e96fe922eeec48",
+   "size": 882160,
+   "pointerSize": 131
+  },
+  "xetHash": "bd5c51cd778c311c944751ccac51e5299d2a3ce96630aaae6f34ee39a6d6fd12",
+  "path": "mega_kernels/verify/reuse_r2_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a332312b1f79491decf03ce3692034f1a8c3ba73",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r2_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a21379cfd4c47cfb079307eda8598412a829cd6d",
+  "size": 1100406,
+  "lfs": {
+   "oid": "1f3de749274831ce6418b0cfbc50dd315ee2442b81d979bca817ce3d739fabf1",
+   "size": 1100406,
+   "pointerSize": 132
+  },
+  "xetHash": "71ca8fa1e9119e4ed7fde312106c67b548d75959ba034c62ab28c91b2bb60cc8",
+  "path": "mega_kernels/verify/reuse_r2_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "03da71002424691c7be01862fcb96f4129d044bb",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r2_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "124581c990ebef4072c9266eb911e43112766561",
+  "size": 1100438,
+  "lfs": {
+   "oid": "bb0aafb93a1e72f7ba6aa0fd0b0a88d92177c39ef6dc664a787d87ae62296f16",
+   "size": 1100438,
+   "pointerSize": 132
+  },
+  "xetHash": "4ca54ff5b902e4e093b361f54b32f9b45b72b876e7adc447c9f2e798c0942980",
+  "path": "mega_kernels/verify/reuse_r2_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2ad0c1b4f88f5bc0f336ff73f183d01db62fbbd2",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r2_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "625b8e595e7b24c0dc178a21e2b6c1c6d3068090",
+  "size": 1100502,
+  "lfs": {
+   "oid": "42a161a0f92fbcd8ea7694421b4d99c534298b1c9754c05a85f28bcbd90afc96",
+   "size": 1100502,
+   "pointerSize": 132
+  },
+  "xetHash": "29d7dbd888c22f98329379aabbd1a28acf1902a170c15ff34076576e89c2f2e8",
+  "path": "mega_kernels/verify/reuse_r2_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5e37729df06a7d0f7bfba3c7029a96f2ae3285fc",
+  "size": 4846,
+  "path": "mega_kernels/verify/reuse_r2_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "873fa42d6c629f76aa23faa97b2a5a333c3af8ab",
+  "size": 1100566,
+  "lfs": {
+   "oid": "52add487c71fe6c8d4f298149b625419cf844de017a53d960af8f78c5145fe79",
+   "size": 1100566,
+   "pointerSize": 132
+  },
+  "xetHash": "b8829d6da587179e4fb06b0db9319d7cfd0c6bcc1f93e5183181e371e3c493b4",
+  "path": "mega_kernels/verify/reuse_r2_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "902c9a6fa507e52bfad35f42fbf367364a02a55c",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r2_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1fff5103689a2aaaeacca19fc2866f30acff8eae",
+  "size": 1327226,
+  "lfs": {
+   "oid": "8a8104b956534c02356e8f4ef53ef37466adcd84e7e9b02786970bfaec6f3564",
+   "size": 1327226,
+   "pointerSize": 132
+  },
+  "xetHash": "5c2a4be3d4330e41448767fe456572b2f2c322b603d240e870081e9431c33fe4",
+  "path": "mega_kernels/verify/reuse_r2_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9c76eab754fe02e7a1dc1ee4547aacd7fced9c68",
+  "size": 4840,
+  "path": "mega_kernels/verify/reuse_r2_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6fedf2c7577d6f2a998fa077d4a5b3f225578198",
+  "size": 1327290,
+  "lfs": {
+   "oid": "9dc90c5241e7fc5730d39afddd097a160a68c735c9f8261b37d3a17a42d8526d",
+   "size": 1327290,
+   "pointerSize": 132
+  },
+  "xetHash": "3c2d33694298f10e76c01f91c155adee7648ff0a4924a640d4bf56308e82c066",
+  "path": "mega_kernels/verify/reuse_r2_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "cb6a70434538b293dfcb6d3663298f9081e1a13f",
+  "size": 4842,
+  "path": "mega_kernels/verify/reuse_r2_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5e9b2b5348c3501c358ae916edfff411a747c2cb",
+  "size": 1327322,
+  "lfs": {
+   "oid": "253d7d8747d121c7aab79066f24d71c0991f1c048ea85a6a54012a1ea81964a1",
+   "size": 1327322,
+   "pointerSize": 132
+  },
+  "xetHash": "11b423fc0f11e535e0783dfbfddedb66f646c54bb6e731b3ff85f2a4433d3922",
+  "path": "mega_kernels/verify/reuse_r2_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ce5c544d3b750af20b91b3ac3344960e9bb62f7d",
+  "size": 4846,
+  "path": "mega_kernels/verify/reuse_r2_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2491ea21260646bc5b50938f27ff267afdd08ed3",
+  "size": 1327226,
+  "lfs": {
+   "oid": "b6ba2ffd9cf3f88f679426fcaaff2e293fa8811caafc0b3eccb76bebcd30bdd7",
+   "size": 1327226,
+   "pointerSize": 132
+  },
+  "xetHash": "6bf96c97606d2c3ca53174891849d2432df2e21a259fd70e64d01c5938c3fb8d",
+  "path": "mega_kernels/verify/reuse_r2_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "49324e918b05b66771e42a62370e7e4c1db070c8",
+  "size": 4844,
+  "path": "mega_kernels/verify/reuse_r2_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6b9a89c57c955859c68094c4b83e9c8a354554eb",
+  "size": 1540142,
+  "lfs": {
+   "oid": "44f975322f29ed0a2b571c06834a21ed401abdad603fca88e96b038db4e5ba7f",
+   "size": 1540142,
+   "pointerSize": 132
+  },
+  "xetHash": "9781090fc7ba6647bd749c333db3b40d67a4dbebfeb5a935c7688f9ba026fff4",
+  "path": "mega_kernels/verify/swa_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "286278c168746266ac7a13c4cce3705a6796aeb2",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8a389fd507246624d671ff6f3150d72c4f063e0b",
+  "size": 1540206,
+  "lfs": {
+   "oid": "ae82c94dad8bcdb8294dc0a6ba3d88fd53575f651337adcc72469976eceb9b3f",
+   "size": 1540206,
+   "pointerSize": 132
+  },
+  "xetHash": "dece96a9895f9851c1aed08591f167e6e1b5fe1bbc1cd7230e6617c6fae146f0",
+  "path": "mega_kernels/verify/swa_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "8203df9b12e9047715e69444c9352ada4a81d1da",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e00efb512b2a243c8a489e1309a0b5d7842c3d01",
+  "size": 1540238,
+  "lfs": {
+   "oid": "099e83f76e0cbf826226cfe0a7f22770e8c6ba9d9f44f36b2953215714fc4ecc",
+   "size": 1540238,
+   "pointerSize": 132
+  },
+  "xetHash": "a366a1522e2719edcf039f4657a8a0fcdeea13a47103fb99add4269fd2e308c9",
+  "path": "mega_kernels/verify/swa_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3d88947c983fe860198b8c954b9f4a4ad6d3fcd1",
+  "size": 4846,
+  "path": "mega_kernels/verify/swa_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a6f19d607208fe446dbed660317184627626b57e",
+  "size": 1540238,
+  "lfs": {
+   "oid": "a32e5e0b06f95b7492d3bb85267037f7a64948d1b4fca535f5ad2cfcdc925bfd",
+   "size": 1540238,
+   "pointerSize": 132
+  },
+  "xetHash": "fb85264315d74522e460169c8663b10dce47c9c31815924bc462cf63e1a2ce96",
+  "path": "mega_kernels/verify/swa_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "bc66d75f2e4cf2c3b64d486d184cba9fa931fc8b",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d5d029d6f4db93322227ad3fce58268d27501018",
+  "size": 805284,
+  "lfs": {
+   "oid": "8f99dbd42e6e3782867f82c9a4eb857f347c34f7c2d763f9c2f4a295864e5076",
+   "size": 805284,
+   "pointerSize": 131
+  },
+  "xetHash": "63773be27ff016816312cae2225dc42f087d601f2d68c11e6c400386919270fd",
+  "path": "mega_kernels/verify/swa_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5d04f41e97181437a7e4944ab08e6b96f806b4d7",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1f5c8a3a2d63d82550bc5eae4f83b914819ade56",
+  "size": 805348,
+  "lfs": {
+   "oid": "bab8abeffb34df2da99f19d4ba30a04de9a22c5b1c6686920e13fc7121e0e2a5",
+   "size": 805348,
+   "pointerSize": 131
+  },
+  "xetHash": "ef7a428aecbc7b62962a91ad04d74fb004d058912bd60e5c018ef1ff5ce6bbe9",
+  "path": "mega_kernels/verify/swa_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2c9a0be05a3766bc90fb8801d93055623f807cbc",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "26519f90ec8055f264fef0b5f30d31377bfb2b40",
+  "size": 805380,
+  "lfs": {
+   "oid": "7b26550f3cb41b9547008bd5d85bc1f0554fc862cf5575c65655c1f04a0abe97",
+   "size": 805380,
+   "pointerSize": 131
+  },
+  "xetHash": "36d14aad4a1a1e008ea584743eaa0253e8ac5940770357bdb95b297f6ee61c67",
+  "path": "mega_kernels/verify/swa_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b9fe30220daaa435faa1c9b5055e110cf00c28b4",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "28f681ef43bdada07fe43ed7c9b259d07a550d68",
+  "size": 805380,
+  "lfs": {
+   "oid": "e4bd66622204e7aafd51fd73bccb2107de58ee3aabe75af2b93153f662ce26ca",
+   "size": 805380,
+   "pointerSize": 131
+  },
+  "xetHash": "c7174738a8303ea5cd2c3571c8e2687eafb6c5a7e9141ab8da0fb0e7b70d942e",
+  "path": "mega_kernels/verify/swa_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ac6fa1b73be617d6f1ac2df5619fd0db694ef728",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8e0808049e48d8290bd03325747d5266285a55af",
+  "size": 937850,
+  "lfs": {
+   "oid": "e7bea4dcedcb518e2341bf4d7ee7db5e4c1f88dfded030c46191b2846a9ae043",
+   "size": 937850,
+   "pointerSize": 131
+  },
+  "xetHash": "c590bef3a46d0946deeaf747c5384f8ba86eec030d6e0ffe436696caf1924b93",
+  "path": "mega_kernels/verify/swa_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "29bdaf1fc331c919fb115416b8b0c2dd96ef55cc",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "79c53f1c050e01f7bff051b5850cfe7a744eb286",
+  "size": 937914,
+  "lfs": {
+   "oid": "59a7f5a55dfacbb92d1e492b9135eeb2ab2eea1d465702138c90bec4590e3634",
+   "size": 937914,
+   "pointerSize": 131
+  },
+  "xetHash": "c2b5ebdf00603fb53aefa13afbb870f725bc86d7ceea048a3793693bca1ee2d2",
+  "path": "mega_kernels/verify/swa_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5b15b6db7639a693961c863b0dbe4cfbaeda041e",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "706b7d89bf52a6a51bb19b6d78c4829d59a106ab",
+  "size": 937882,
+  "lfs": {
+   "oid": "c507af027138a886486079d4c2b69236371f28e43bc1b32d0aaa8a8ffdd5fe55",
+   "size": 937882,
+   "pointerSize": 131
+  },
+  "xetHash": "7af15b10e5e9124fb832d69b0c4c26ae18cbcb208b7adff52407882298f1e7d7",
+  "path": "mega_kernels/verify/swa_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "8da1891ade21546c586278b1df60b8dc3540b076",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "bef03aac01447acd4e0aae3cc2b0be082ff07f4f",
+  "size": 937850,
+  "lfs": {
+   "oid": "22d14a987394ae520499a4bdc3951a00ee451345033de5a56c106cb9970475f7",
+   "size": 937850,
+   "pointerSize": 131
+  },
+  "xetHash": "3707e0f1599b3d081f6edccd918df785704df1292f9c15b55f816aaf63f04053",
+  "path": "mega_kernels/verify/swa_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "aff91303e06116b4f7d0c8120a6df3eaac25f3bb",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "88b38bb786a34216dde3e30f19582ec4f40084c0",
+  "size": 1011954,
+  "lfs": {
+   "oid": "3b49ded17b44f3b9b0a6edaa634a8ea7e9478c0383afe68fadae6f61a128d08d",
+   "size": 1011954,
+   "pointerSize": 132
+  },
+  "xetHash": "412acf8a36e342593eceb8c09d1d934d78bf1469498a001828575570ceadf4e3",
+  "path": "mega_kernels/verify/swa_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f80831de4b15d83572f4b2dcf336b227e53e1701",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b23abd04ec91493cdbfca5c8893cb4aa52bcf4f3",
+  "size": 1011890,
+  "lfs": {
+   "oid": "acc4850a36d1c4f4bf71aa1a61b0b80a69901c162a38ef3483b96a9495ef8dc2",
+   "size": 1011890,
+   "pointerSize": 132
+  },
+  "xetHash": "d5edfc4dbd934373f6a16108d40f17277cd776d42ca8b8024d45a8f163b6e715",
+  "path": "mega_kernels/verify/swa_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1b331f172d3a3677759940ac774d894f99b6c940",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "66a50f5be102a16965461d2d34471cf70409e851",
+  "size": 1011954,
+  "lfs": {
+   "oid": "541591e22499b022d629adfcf3d162d20d5cb3cd5fba37ce4e28e79ea21ebb21",
+   "size": 1011954,
+   "pointerSize": 132
+  },
+  "xetHash": "ea91be07820d1d0e8374903a52f1d2c0b4dcc12ab22bc08eb00d222627eb9b5e",
+  "path": "mega_kernels/verify/swa_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ec00987a26f141aff73650d5e0277e4b2805743a",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "43e713a0622e19cb797ee9407f6cf215ad725d64",
+  "size": 1011954,
+  "lfs": {
+   "oid": "a91649664172a86e9038abfef67dc1938fc496f877ad018a7ffaee04ad761314",
+   "size": 1011954,
+   "pointerSize": 132
+  },
+  "xetHash": "0dd57ec63363672f55631d1797ca7825440e25c67f64dc7ab9320750a60f525f",
+  "path": "mega_kernels/verify/swa_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5ba1f75f25b1e63982cf85f06c9cdcf02ca9a44c",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b5db5288c6052c09e63fa058879c32842855f04e",
+  "size": 1547501,
+  "lfs": {
+   "oid": "e75a467252609409bbd9ce4923b26a843aaf39a400995d0c977410153f0bfdb4",
+   "size": 1547501,
+   "pointerSize": 132
+  },
+  "xetHash": "d2264fcf3afcfe49c209063ea863a1c986c4bb16bf52e71442136b3863273d8e",
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "840bbe703399305c101d16ec4550aa16b72995b2",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "612663e17664bf0653c69ee2fae85ef31229e575",
+  "size": 1547565,
+  "lfs": {
+   "oid": "a008954c8c4be84bb51216e1f378495cc998ea45763ab1ff3b108807cc4d2fad",
+   "size": 1547565,
+   "pointerSize": 132
+  },
+  "xetHash": "4ccb033c0a1b531084634040352f0639ea824a262422e7cda4952859f5a611ac",
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "90eb228d7376d356d55ecbe25ab11f488de51589",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "929c0d899ca878471884efa60f570c94111f6a73",
+  "size": 1547501,
+  "lfs": {
+   "oid": "fbc8829d7838f6d7c8c2e340e01ce422c0a6bed28d24b31ba458721ec788e628",
+   "size": 1547501,
+   "pointerSize": 132
+  },
+  "xetHash": "79a239e6273fc32cac954608f0e9dbf007865e418ad4ba3c3789fe3abd7b9d7b",
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0220812d44836023ab97e3412875d0dc0dc4b66d",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "08cc3863f92dc9cf32e8f426f3e8392cfc8348d4",
+  "size": 1547501,
+  "lfs": {
+   "oid": "be1899b9c4905c5a40d4dc33771fecff57d8e6f2d39fbc1e199ffbf95ae69041",
+   "size": 1547501,
+   "pointerSize": 132
+  },
+  "xetHash": "42102d88320c6d5ba19fcf35ed7e23efbc4ab49a80d0afc3c164da57a552b87d",
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "96bebb4ba8fcd9f82f6c6a999bf62d34b82726a8",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_l0_b16_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1481969c94f2c12922b42b224b90c48dbad9d09b",
+  "size": 782856,
+  "lfs": {
+   "oid": "2696571dca446a94345727fe8d6189d5bfa28d4767d1652af28480b35b024f23",
+   "size": 782856,
+   "pointerSize": 131
+  },
+  "xetHash": "d67068b6d02f2c4258b5c800ca9db98f4dbfe3cec7939e86c0babd13fe6707ce",
+  "path": "mega_kernels/verify/swa_l0_b2_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "45bbedc604a875fcbb4bdb40a51ea5ec9ac30118",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_l0_b2_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "def111510b049ea2498569063b93f9514007faf4",
+  "size": 782888,
+  "lfs": {
+   "oid": "e16da8e153cf7745fe1a410f09bd80cea71519405091529510da2543ac33e0b1",
+   "size": 782888,
+   "pointerSize": 131
+  },
+  "xetHash": "cf8ec42534d1bc35aaf6b9d668136baed0f515213e213b588d8df0b29f90b4e0",
+  "path": "mega_kernels/verify/swa_l0_b2_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d20e019a4583e1b53407971c4fb2b43fc21754fd",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_l0_b2_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5f9ccbe57e53139bdcad52c69b5ea991fa85bc1c",
+  "size": 782856,
+  "lfs": {
+   "oid": "2c6ad2d4ebfb0ee69d6f450db6b526b50283ba2bee882247a628ee7dd9ee932b",
+   "size": 782856,
+   "pointerSize": 131
+  },
+  "xetHash": "5654e11d961b008e5e1a596e8daf331d996b1fc2a44c124b76632ff26c576bda",
+  "path": "mega_kernels/verify/swa_l0_b2_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c4a28db4e0219dedfd57f1e74ebfcafe4c5bacff",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_l0_b2_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d5baa5cf4447630bc102bc75c57e5f6d8a9f2d44",
+  "size": 782856,
+  "lfs": {
+   "oid": "9042fde8f854f2e2e6de8938a3a4a40a529850af95736fbf81a552461d5ea659",
+   "size": 782856,
+   "pointerSize": 131
+  },
+  "xetHash": "134c8e268e0ca9e69f8cfc21a1563504ef3d1235369ccd9dc0710aa7e3829a11",
+  "path": "mega_kernels/verify/swa_l0_b2_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d43c032dc0cc2ac23a93cf9acc9698f0f2deb3ea",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_l0_b2_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7a1ea2d8e6a0b73e113f835c92cee85505c2b4f4",
+  "size": 920285,
+  "lfs": {
+   "oid": "eec9a9312959f5a5360e23397e87eaea35745d056813363d4caafbfcd3105aa7",
+   "size": 920285,
+   "pointerSize": 131
+  },
+  "xetHash": "a3353eba5397a95db2027127a3a83444dc6c66fef86214af9f7d5ddb6fed41b9",
+  "path": "mega_kernels/verify/swa_l0_b4_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "712a5adb6d0c83bbcd6bdcc4a856926ad7976d6a",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_l0_b4_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e7c893292192e8897eb4a460e39d3ceab459c90d",
+  "size": 920285,
+  "lfs": {
+   "oid": "ece105f881628036daacea04453a2239b5f31d00a076f424131926b92aac926c",
+   "size": 920285,
+   "pointerSize": 131
+  },
+  "xetHash": "b5e8a3fc113ceb01c31b7b79bcf68f6e1c0de8f34b5090264bfcfefc4dadc40e",
+  "path": "mega_kernels/verify/swa_l0_b4_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "538651a2ac494bf7a814816b5c77b37ca0e77c6e",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_l0_b4_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "01f39c4ab1b74f3e676f0a32f947ea815aa579b5",
+  "size": 920317,
+  "lfs": {
+   "oid": "e5ad6cc242c0cd8524eb0e71dcace74cd8a1a1758b15e730637b0f54d13a58cc",
+   "size": 920317,
+   "pointerSize": 131
+  },
+  "xetHash": "950581bd4548c9a2c94aaba5116686abce58967232359cc73acb223905d6270f",
+  "path": "mega_kernels/verify/swa_l0_b4_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "04b1ffb9c60d7a1b433f78fea2192d3639b0ea61",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_l0_b4_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a819eb12c01aefee25d8baf0de2cb92f2ecdaf98",
+  "size": 920349,
+  "lfs": {
+   "oid": "5e857b1c3345206a4292557e9a3748216cab3d7cb9a0306020716603f17fce39",
+   "size": 920349,
+   "pointerSize": 131
+  },
+  "xetHash": "0e8c4f45afe3e0379f62f459f1c97faa9dfcfbe1693ed9a09afdc1b025f63212",
+  "path": "mega_kernels/verify/swa_l0_b4_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "4e4a0cabc5b56098f112056c3c904fdd9a514aa6",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_l0_b4_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d0e2171a0f7095bc66f7455550b7399b063a90bd",
+  "size": 997977,
+  "lfs": {
+   "oid": "787dadabdaf9fd961b3efd4df2357cd132b079946c1e8118d6dfb7ab952b6080",
+   "size": 997977,
+   "pointerSize": 131
+  },
+  "xetHash": "3f863df63499c836397c104b3533d711b25e576d7f329a8ff6729b68c4f6f87d",
+  "path": "mega_kernels/verify/swa_l0_b8_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "006311bf95b8c575bcdb195fde5a29891747487f",
+  "size": 4838,
+  "path": "mega_kernels/verify/swa_l0_b8_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "19a9703e31498067644c2c1cfe8d03893e7e7e82",
+  "size": 997977,
+  "lfs": {
+   "oid": "4df4e056b408c845d4bb523f2dc7f295681ddb74e8cfb281b42f9d95569596de",
+   "size": 997977,
+   "pointerSize": 131
+  },
+  "xetHash": "e32d453ea4efce0e611d5e389c9ddb2ca13d54888ac899c57a177c99375b1ed7",
+  "path": "mega_kernels/verify/swa_l0_b8_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b942a5f4d7541f0bffcbd2e42e66c00facedc022",
+  "size": 4840,
+  "path": "mega_kernels/verify/swa_l0_b8_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2ba0ef606861f6192057ebbcc9851ac4e2244958",
+  "size": 997913,
+  "lfs": {
+   "oid": "91456992f1f30e7ebbe0b9775e542d08838ef4b8f25f4cd4970dbc2f34431599",
+   "size": 997913,
+   "pointerSize": 131
+  },
+  "xetHash": "c26aceb35dafdf8d64110889556b11d2fdd5d73a66a73b08e24f663803d7cbcf",
+  "path": "mega_kernels/verify/swa_l0_b8_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "72d619a2bb5c220203f4b17572af7694fb42d170",
+  "size": 4844,
+  "path": "mega_kernels/verify/swa_l0_b8_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1be9757b91447b5040d4f727a2b0a618cf6d2cf3",
+  "size": 997913,
+  "lfs": {
+   "oid": "907ee758d5f5574aec394c4f1fd3ce897758952b97a822b00f179a3f630217b5",
+   "size": 997913,
+   "pointerSize": 131
+  },
+  "xetHash": "0ec0bbc30d33f1c8cd730f518465d7b1237ce17753f3b05ec0c6bcc740b5d079",
+  "path": "mega_kernels/verify/swa_l0_b8_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a3cd17c65ee8b4e23d9d26087058aa8d0e2d0fe1",
+  "size": 4842,
+  "path": "mega_kernels/verify/swa_l0_b8_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9270995f90f0082690d2dd2e7d9dff56a1eae59d",
+  "size": 3936754,
+  "lfs": {
+   "oid": "151b08646f65f0c6e6dbe8ebc8e2f51d499ea4ba551ed8d583f6064fa87c5670",
+   "size": 3936754,
+   "pointerSize": 132
+  },
+  "xetHash": "503b4a38e71bcc42229c7dec6a9d7af276e4721a9d333d32cf4bf440fb0ad73b",
+  "path": "mega_kernels/verify_v8/full_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "99385b214c3e34b7d2ddfe49df0d76325c00478a",
+  "size": 5456,
+  "path": "mega_kernels/verify_v8/full_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a5357008ded412eddef86ee3c48c486a7f80b477",
+  "size": 3936786,
+  "lfs": {
+   "oid": "cc391fa7565b374ae4ea7a3e0d8e0734869bc31a80761e52e9d0d237f85cdd2f",
+   "size": 3936786,
+   "pointerSize": 132
+  },
+  "xetHash": "d8beaadf3373e40f231cbcdd7f929f2f4bb2fc6e2808bbd70c7551edd39666a8",
+  "path": "mega_kernels/verify_v8/full_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3e4268203b8b141059be6fbb84317a1e1910b696",
+  "size": 5458,
+  "path": "mega_kernels/verify_v8/full_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b9e268d89f6193ac938c6f52d0737fac1fbe2992",
+  "size": 3936786,
+  "lfs": {
+   "oid": "3da1ccf48c4a1646e87394e7197c9d7eb36d7b493d2cc455e98291e242807988",
+   "size": 3936786,
+   "pointerSize": 132
+  },
+  "xetHash": "aa92746a94d330d8633e17ba47e08b1b47ac88a8880b37ae26d6cfc476136c2a",
+  "path": "mega_kernels/verify_v8/full_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b45d7ca878e06bca13a43a40cc4d170101babec5",
+  "size": 5462,
+  "path": "mega_kernels/verify_v8/full_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "893778bdd68230089893b22c39699dadf970dbfa",
+  "size": 3936786,
+  "lfs": {
+   "oid": "5ca17bb585f30254ab9f9e7d8fef8b2cfc99bd4ba6254db11d38dbe0baac19d0",
+   "size": 3936786,
+   "pointerSize": 132
+  },
+  "xetHash": "b9b2c269494d2e49271b7a92b3026a8c4c9dc3fb6b4c1973d0c49835901b6696",
+  "path": "mega_kernels/verify_v8/full_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "31127817670f79024c33207d42e2851190628fdc",
+  "size": 5460,
+  "path": "mega_kernels/verify_v8/full_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0e477c63acd4736da5f5d2f82ebab62e6c8a35e8",
+  "size": 1517912,
+  "lfs": {
+   "oid": "8106cb40d04894cf1a0c0a704853e7305e9ecc1611cfb47fde6d4293656bcff4",
+   "size": 1517912,
+   "pointerSize": 132
+  },
+  "xetHash": "acc4949ae1b9093f1241108ea5231181811f29c958175f35a6701d3d34247e8a",
+  "path": "mega_kernels/verify_v8/full_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "cb2029687e92f06006bbacbc2a29045a9781f1be",
+  "size": 5458,
+  "path": "mega_kernels/verify_v8/full_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4f4b3ef21386c63501bbf3b51bb4a7f0ae8b98a3",
+  "size": 1517856,
+  "lfs": {
+   "oid": "a74fdc4fc7f2727babd72c53745cdaf9ac701a4b6b03c98ea8b53e0a356b6cec",
+   "size": 1517856,
+   "pointerSize": 132
+  },
+  "xetHash": "7bfe7bc881501dafc19407a2367e982b6591786c51f385d67e2a22a6b1d88cfd",
+  "path": "mega_kernels/verify_v8/full_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "092ac414031ac8661bfc91945544a933cbed4d5a",
+  "size": 5460,
+  "path": "mega_kernels/verify_v8/full_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c38ad647568de7e66fd2c8b287d941c0d790ab5f",
+  "size": 1517824,
+  "lfs": {
+   "oid": "e828afac729afdfe9128e0f4f6285f003f8c5d8444d8e041c0f6ce123b0500b9",
+   "size": 1517824,
+   "pointerSize": 132
+  },
+  "xetHash": "333ada6788453eef198ee827729dddd6565b15f5119bcb04c0cafb70158a0d58",
+  "path": "mega_kernels/verify_v8/full_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c55b24899d6fce87bf8f66681c138b4f76b2cbf3",
+  "size": 5464,
+  "path": "mega_kernels/verify_v8/full_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "828293354c0dacec6e81c368a32a8eda7769be27",
+  "size": 1517856,
+  "lfs": {
+   "oid": "d143786f6a625186c04942f6dc15aacca3c8c715e36af21ccb5bd33738fb527c",
+   "size": 1517856,
+   "pointerSize": 132
+  },
+  "xetHash": "4612b2dd643c8aa1ebb594ca1d909d4b458704807c0ef89d4a855660e87ed29b",
+  "path": "mega_kernels/verify_v8/full_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f13e34e4843bd23921b0170c657fad7aa0979320",
+  "size": 5462,
+  "path": "mega_kernels/verify_v8/full_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "994261089f221746613754b944063e5bf32d9b21",
+  "size": 1840145,
+  "lfs": {
+   "oid": "55cb70ba64688201d120160f75b1c5be3836be2bf4997c0a225e1b397b3175d3",
+   "size": 1840145,
+   "pointerSize": 132
+  },
+  "xetHash": "6bd0f291c6bb610feaba2d03ad8c339fd0c26a159d26d5a05289a00ff7c64efa",
+  "path": "mega_kernels/verify_v8/full_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f77339aeaf3d81363c40b8b75e6a68ba8a449477",
+  "size": 5458,
+  "path": "mega_kernels/verify_v8/full_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9279c889d860a6d4537a63e057699fb60abc862b",
+  "size": 1840113,
+  "lfs": {
+   "oid": "0afa48a9b215a337213c45a897f07b32e876fbf6e0c84a1c061767e6d9938dd1",
+   "size": 1840113,
+   "pointerSize": 132
+  },
+  "xetHash": "a7d71b6c73c89f21ed5f20f8ef3c0a58e98056dc45ccc5185e089d953616b983",
+  "path": "mega_kernels/verify_v8/full_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ff380e0c11e58cc87de27250d31c8ad18e6c2ec5",
+  "size": 5460,
+  "path": "mega_kernels/verify_v8/full_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "abd4c34ff2d936302e4f71315d24e9403aea39b2",
+  "size": 1840113,
+  "lfs": {
+   "oid": "a7c61fd25d726829610ee1b7553c1d9e4412be9d694d4b33147c0ba11a6ed60e",
+   "size": 1840113,
+   "pointerSize": 132
+  },
+  "xetHash": "a095d55dae6319b22649201098c0ec5e849342aa63fb78fdb1df59f9735368c7",
+  "path": "mega_kernels/verify_v8/full_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "317fd56eec8a64806967d176a11ab88ac68253ab",
+  "size": 5464,
+  "path": "mega_kernels/verify_v8/full_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c2ef1df0f0efc0ddc2639817eb8d355a29cb5f3d",
+  "size": 1840145,
+  "lfs": {
+   "oid": "a012901e69700d5796bc70bedca2233cb3867c265b8c6db43d3413fe32ab8709",
+   "size": 1840145,
+   "pointerSize": 132
+  },
+  "xetHash": "c7d165c08f9ac2253680953989f7fd7f887f5e490b6875f6725269daa1564f67",
+  "path": "mega_kernels/verify_v8/full_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "291d4c1a97ab830cdf167f60a5f9d175b008f1d2",
+  "size": 5462,
+  "path": "mega_kernels/verify_v8/full_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1668f658274716fdc33baa5d8125720a1b7dbc5b",
+  "size": 2848563,
+  "lfs": {
+   "oid": "429cb2ea2f54aec787afbb74fb151a3a08d6a60cbca39ce6e27a7d0cf377d673",
+   "size": 2848563,
+   "pointerSize": 132
+  },
+  "xetHash": "ca5a416614a096b25d91505db38d5db4ffb5cfe6c6dfb9824adce461e9c23594",
+  "path": "mega_kernels/verify_v8/full_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9c6d45e109e14418201b99aba433b344014a923f",
+  "size": 5459,
+  "path": "mega_kernels/verify_v8/full_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "61ec2b404022c1850dfaf68be46c5c6a6a888aa5",
+  "size": 2848627,
+  "lfs": {
+   "oid": "70dfb27bb5bd4fc4529409de92e848e132897480ccc191ae51e80cc1da817c46",
+   "size": 2848627,
+   "pointerSize": 132
+  },
+  "xetHash": "a19284d37e08d568625d16a012cf915735bd723d81407ce6a9b96caf397f021d",
+  "path": "mega_kernels/verify_v8/full_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e767366d5e1fa9d3cde9155cd2b09f8885e68de7",
+  "size": 5461,
+  "path": "mega_kernels/verify_v8/full_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c1b11346d581b0df0a31a0550739d104f51a8bef",
+  "size": 2848531,
+  "lfs": {
+   "oid": "23668166f35511572891256e289681ecf9dc6bb1a92df7d22be6d4414a33ddec",
+   "size": 2848531,
+   "pointerSize": 132
+  },
+  "xetHash": "7daabdc74676d7691cb00573dc226ede6db43d8edd68cc117e08fe39d01ce63e",
+  "path": "mega_kernels/verify_v8/full_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "f9c0770430a4794c242494451eb1531c790f4486",
+  "size": 5465,
+  "path": "mega_kernels/verify_v8/full_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ba9cb9899998548b6ab0f18240c1761793fa8a05",
+  "size": 2848499,
+  "lfs": {
+   "oid": "11789051d35372965a6d5d618c3f4cc63cd6bb8172b476fe66b726a0ae8b1296",
+   "size": 2848499,
+   "pointerSize": 132
+  },
+  "xetHash": "52c28dba6bc7776cd8165177f78c2afbd5d7bcf6c2f564bed49f94ff1d614791",
+  "path": "mega_kernels/verify_v8/full_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "14ae77bccc95e569a9e51e8ac17ba66175160023",
+  "size": 5463,
+  "path": "mega_kernels/verify_v8/full_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "829f2f4f1857429fef1bc7d45e764906667fc3fa",
+  "size": 4573432,
+  "lfs": {
+   "oid": "708ddf776e4f94b968743cae977a31368afc4d2b72e967fb318f472095ceabdd",
+   "size": 4573432,
+   "pointerSize": 132
+  },
+  "xetHash": "e28e4e4a38521c13264b81bffab3c9c3d29cff6f9fef19fb388eafe80fa7e195",
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d7703069b3857a9ad46eb81dd7799c994ac846d8",
+  "size": 5418,
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c281ce24650a1fd0930f97c75ef75434a504fb60",
+  "size": 4573432,
+  "lfs": {
+   "oid": "60a665d5d1b59ed15a7c2b9115a0788d9fa24d34962262a9a1fcf3c51cc14a70",
+   "size": 4573432,
+   "pointerSize": 132
+  },
+  "xetHash": "e732d09d0cbde1ec1d4799cbea9cf3236cb44f12e2d9b55318fcbec451d3ab61",
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "dd07913384659110d7453a44af5318a3888c58d1",
+  "size": 5420,
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7bc8e55f96d5068a8a172c4566e22a6ecdf09626",
+  "size": 4573432,
+  "lfs": {
+   "oid": "fb3f3a4bc85fe3d9c4378f05b4aa47ecaf40a8ef3982a30095a182664dffc726",
+   "size": 4573432,
+   "pointerSize": 132
+  },
+  "xetHash": "4e9d50b1ce64aece3a2d94ef207224e07b6d8b6d0e3353ca6d732dc039f71d2a",
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "88a7de7a56af565ad940caf98479f80ff1ea0b36",
+  "size": 5424,
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d89d2d20b03c4eddd5d41dcfdc18a6bbe5043e32",
+  "size": 4573400,
+  "lfs": {
+   "oid": "899e73017051852cbad2d3bc2a0909fa169e49e3144e262b01a617fef7084b49",
+   "size": 4573400,
+   "pointerSize": 132
+  },
+  "xetHash": "d9514a7626505e170c30192609e4d60082258e94a3a9988a66eeddd624f4bf23",
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ae9359ad06d5cacaf386369c52844295be5e4b90",
+  "size": 5422,
+  "path": "mega_kernels/verify_v8/publish_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b31e3a72adcf1761f041a9e82af21c572921300a",
+  "size": 1887496,
+  "lfs": {
+   "oid": "6e75cf4fba97ef15c4f4484d69732b6dae7ead4ceed52136ff580391cbd829f8",
+   "size": 1887496,
+   "pointerSize": 132
+  },
+  "xetHash": "967a566a360052c57be943883046f4ad15fa82d5955317c74cc96d5d29695866",
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "cad48e3c9a94e56e395d8b4beca419aac44d9e2f",
+  "size": 5418,
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "5dcb5d4f3bdbeb7335b0b5807978b0788cf3b6d3",
+  "size": 1887560,
+  "lfs": {
+   "oid": "7225436ab6ca8a40d69cf5bb9206a123651a2f816f32df0695b601d24fc9fd62",
+   "size": 1887560,
+   "pointerSize": 132
+  },
+  "xetHash": "6c8d95f5605bb0f7be1b5288b5f5f964481f3945afcd117a49f0ced6dd88b8bf",
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e0fb5ce7ccfdf359ef68325b8e409be70f9c6761",
+  "size": 5420,
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4061951382bf9886380bf2c7a81de8f0ffcc4fc0",
+  "size": 1887464,
+  "lfs": {
+   "oid": "176afb4d3035a65ac51d9171dc2cbe1ea423347b7e53b2770642e930276ef6a2",
+   "size": 1887464,
+   "pointerSize": 132
+  },
+  "xetHash": "6315f8bc48e8cbb52c9d6bd223a5de196e1fa56f25f079c9a5856c18be46dab7",
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6170d691b97a67c30b38ab3a55c202ed55f2dfce",
+  "size": 5424,
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c49098d958fab32e783b8553637c2ce8087f5dbf",
+  "size": 1887560,
+  "lfs": {
+   "oid": "252e8f93560632438489a336d07f3c3d64f185478567aecd93b36c54cec01611",
+   "size": 1887560,
+   "pointerSize": 132
+  },
+  "xetHash": "a9882e866f289b8df05187cdc59ed44456088b2692f4c9a925d9b8b60e4afe30",
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "4fca29199359770763feaed3f755b62ab3ee58ad",
+  "size": 5422,
+  "path": "mega_kernels/verify_v8/publish_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "00b05bf9857e86e46bc75152703ed859beeec1ee",
+  "size": 2135194,
+  "lfs": {
+   "oid": "adc4035480fae09dae30d06ccdc9c9d87d190c9754f3b23f82d0b48fb68bb907",
+   "size": 2135194,
+   "pointerSize": 132
+  },
+  "xetHash": "f9b83a4e452cc61cd7365a903d0f463cbc53ff2359784cfadd860d0e6c5811a4",
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ef4ad4336208b74c825d4fabfbb76807e4160a7f",
+  "size": 5418,
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2f440946575601628c80a16f28dab4b17dce3f11",
+  "size": 2135194,
+  "lfs": {
+   "oid": "7547e755e00ae755ca5ed5ae91997722ee4cf950ccd56f6289e39e2972e2ce6b",
+   "size": 2135194,
+   "pointerSize": 132
+  },
+  "xetHash": "48b4c60b07c0265de33f5153208c05394215cea50c31f1b50a8817f7ac827037",
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6b489a15d4d3043900daaa7908be0704503a19b5",
+  "size": 5420,
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1ac5b47e2d4981b95bfe322ddc88041cbf862a68",
+  "size": 2135194,
+  "lfs": {
+   "oid": "4a7069326b5d1d48203d835454269fc77c22ec28dc4a21781472dac69f92890c",
+   "size": 2135194,
+   "pointerSize": 132
+  },
+  "xetHash": "417a7d68d7f667e5c13ac7ef988efc6e99a766b2b7c5cfa809ab0e0aeb757921",
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "94ba77c2f8a59b0f15cd59ebc1e6ea9ced4b9aa6",
+  "size": 5424,
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ecf39c052ce7c85e36a40984bb906d08c128823a",
+  "size": 2135194,
+  "lfs": {
+   "oid": "15b17657f0eb9e47af7c5cd0c70fb4c45ffe286b028701b044e9a72e22603c04",
+   "size": 2135194,
+   "pointerSize": 132
+  },
+  "xetHash": "0d3d74db14f51ad09a497023768787e9061000913838bdece45c0519e4cc3e87",
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "59f34ad563ed98c3f53b01f7db2b3620d770f493",
+  "size": 5422,
+  "path": "mega_kernels/verify_v8/publish_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d0660809acde9f6064d976ec399597c900bb7c12",
+  "size": 3349809,
+  "lfs": {
+   "oid": "74c87705cefede39a84d2edc504de69e1cbe8956cda5bd3961172f1c787d956b",
+   "size": 3349809,
+   "pointerSize": 132
+  },
+  "xetHash": "d44336e937f0c72c9d41447ceada423dde80efc1a114b860712b05e3bbd1d72b",
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "45594290e8263ee84945f1ba0ec77fc3c49d9a83",
+  "size": 5418,
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b44262c08e97637fd91d3633e6f64b4d4baaa696",
+  "size": 3349841,
+  "lfs": {
+   "oid": "fa1aa3c24de01e73fe3cc3c5623dfdf58b939711f205eab7bf874cb35bb225e1",
+   "size": 3349841,
+   "pointerSize": 132
+  },
+  "xetHash": "33509ba30518f5b3f2b7e16c83911a678aa846584acaac8bfc96fc66478584a0",
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "19c82cd56a2acbadef516f6a83ee03ee982d0045",
+  "size": 5420,
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6f40c8b6d70fd8e93c7867085788de555d41a94b",
+  "size": 3349905,
+  "lfs": {
+   "oid": "8b410fe5c348384e58c24b5ba61f3f5fc1d56509220e736be780a88186643aed",
+   "size": 3349905,
+   "pointerSize": 132
+  },
+  "xetHash": "19e5cdcf0ea02ac7cafefadb6de186acb458f11d5eefe90e6f186b9abd284677",
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "c10a1c39123c6f302aa54c9b23c710685f8b8d9d",
+  "size": 5424,
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c7c8ee9d8b852287b69d3e8e19f2e1b2944f17bc",
+  "size": 3349905,
+  "lfs": {
+   "oid": "9a264f7772889ac2f32afb3eb70736ea81129ff33f5a88fa1407f7ab5daf300f",
+   "size": 3349905,
+   "pointerSize": 132
+  },
+  "xetHash": "e945eb7230613271adeed0bf1652ef729c6a12f5bed845c9cfff37adbcd99335",
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6dfcc0e2a7b11b4ff5bcf8b0b8dd140c90bc825c",
+  "size": 5422,
+  "path": "mega_kernels/verify_v8/publish_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c9442feca305eb4c3d6d2bc58c4e5b6105122b5b",
+  "size": 4508456,
+  "lfs": {
+   "oid": "bf938b6a306daa8005b731dada8309b9119bf396e45773f6e13c8d94519e4051",
+   "size": 4508456,
+   "pointerSize": 132
+  },
+  "xetHash": "fc67ae2a949d249d0060e4fd6dfad5fdb335987b130bd723664866bf5c9eec01",
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9c0719b63076a2dbb187e706cafaebb489868108",
+  "size": 5406,
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1ecac793131ca48c7682605a6f1c717427c9c422",
+  "size": 4508488,
+  "lfs": {
+   "oid": "01f0460d36a15b0c1005a2ff6b4231f65602d576414d51a75a9d78172fc2dae0",
+   "size": 4508488,
+   "pointerSize": 132
+  },
+  "xetHash": "18bf143141ca6d2d7e423c41e7b8e9d833ac8c78a3ac0d2d57e0faf910f3bcbf",
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a904f0e971a517d1609b4ca5644f5d24d668ad66",
+  "size": 5408,
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "734163533c92997b557e9ffc9acc4e1097ef7e18",
+  "size": 4508456,
+  "lfs": {
+   "oid": "5b64142857d52b8e386a75cd749cbfb6938cb3041c9ad4d4f974cd76c9c913df",
+   "size": 4508456,
+   "pointerSize": 132
+  },
+  "xetHash": "d9582dee91c3018e0aa79d207e80d60fec1e884fa5a02bf581d709e5e3b026a3",
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d1712aa5e34878a239f868a7e397da6820eef69c",
+  "size": 5412,
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2eded459841995845e208b317ac2e67d4ea8d3d0",
+  "size": 4508520,
+  "lfs": {
+   "oid": "becc6737ff292fb7e48bb6a8be7b21bc2a6f2d275e3316cef65f97b8754d4bf4",
+   "size": 4508520,
+   "pointerSize": 132
+  },
+  "xetHash": "f21d38d99a5c67e192498bce626c1bf1b6381c1bd64edd69f01ff2e0cc7b8171",
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e991dda3ffff0146ee31dd0d132531d8acd26aab",
+  "size": 5410,
+  "path": "mega_kernels/verify_v8/reindex_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "504d115ca8a0a5f6cc058de6200d21ca35dbe8b8",
+  "size": 1472257,
+  "lfs": {
+   "oid": "4082e4b3851ea449c3a560c7dd6ac3bb83802d01a9c3bbdde133910fe63b9336",
+   "size": 1472257,
+   "pointerSize": 132
+  },
+  "xetHash": "2e8ac6870bcb4437e761278aed286848903cb0e325372155b08e4b755c5e5f97",
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e9b778a8860c1ff16bbd67f752a37444b31586ec",
+  "size": 5406,
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "edad975fa623164afedf3a80b38480284f278ff9",
+  "size": 1472265,
+  "lfs": {
+   "oid": "f41cc1f865098d40533629246e05188632d0d48c3aec3695dd8d602deef0226f",
+   "size": 1472265,
+   "pointerSize": 132
+  },
+  "xetHash": "db1c390accbd7ffac3ca4edeadabeeff62c7f71991e05010ef19c4762c6b5d6a",
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "103da2a8c254d45b3ac32406f3a76716af3dfbc3",
+  "size": 5408,
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2c279cb70f1564b6924d4f6d67ccb069cb7e6735",
+  "size": 1472329,
+  "lfs": {
+   "oid": "e748e296dd388c186e06083266b65323b113abc82e6d709056cc11f1c74f7c6f",
+   "size": 1472329,
+   "pointerSize": 132
+  },
+  "xetHash": "9d56fcc75ab39cf90f1a6e5870bacaf91767c5a8ef50e0bd21b7f747f7028b5a",
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "088ebd62bb9a1816ff1b281af05ceafba2834ac4",
+  "size": 5412,
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9737f226ff5ab5f48ecf3d27b1aa890d1cc6abf2",
+  "size": 1472265,
+  "lfs": {
+   "oid": "08d2aeed6b657ab0d8aebedce63c535dc008f408b49198c70e339c492be5de03",
+   "size": 1472265,
+   "pointerSize": 132
+  },
+  "xetHash": "93085444e1772d68c604e146c7d065439267f95913cedb7b14e92f784b6f9425",
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e0e089e0ddf538c80bc0d3704d8c7faa40280330",
+  "size": 5410,
+  "path": "mega_kernels/verify_v8/reindex_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "36a1910c550c94f2952c405b2e8bd866d77cb218",
+  "size": 1730916,
+  "lfs": {
+   "oid": "9cd261cfdffc536241ae6312e4af5f0338bbde74526198adebdf4fface575607",
+   "size": 1730916,
+   "pointerSize": 132
+  },
+  "xetHash": "ce37565a84b4384bc2f1d6f2f623afb135286e1343a3b8fa8ab77aca97de8126",
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a3b7b8377c69b0a9c91ce374382f6e72b6321a9b",
+  "size": 5406,
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c903f3bbd53cd86586f3f96e896cdcf2c64d1fb4",
+  "size": 1730884,
+  "lfs": {
+   "oid": "05901ab226f2b72c39771dc9bf450b5e7a7e1eaf2af2a67fe4fd1ee9f87b4553",
+   "size": 1730884,
+   "pointerSize": 132
+  },
+  "xetHash": "eb5386aa601e024d49062ba3425f43c97d043db3ed524a2048ddbc85a9ffa271",
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5b72595ef32a6e126e2b38357030ec38bf7dc3fb",
+  "size": 5408,
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e9f59041903673ab5cd960fee5bb25ed446ba159",
+  "size": 1730980,
+  "lfs": {
+   "oid": "796117f784e3e33163a7afb714e403f4e9d8795b25c7da169137f0ce42477489",
+   "size": 1730980,
+   "pointerSize": 132
+  },
+  "xetHash": "b9c432a27d5d6f4cef3dcac7e015e478145add116d07dfae42be2e2ee8166120",
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "76b411c3d9ce2ad1875c4dd27e713bc517e5fdce",
+  "size": 5412,
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8db9632f5fff3372337bf54b1986a20c80a8f15b",
+  "size": 1730916,
+  "lfs": {
+   "oid": "1e1812b9eeb6a473897feae31a53e119ee65abd6ce27f5190e60a965fa5b1ece",
+   "size": 1730916,
+   "pointerSize": 132
+  },
+  "xetHash": "a4bddfd88edd45fe921bceda274bc77fe925e0d3db55e38e3988646f35d6bb46",
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "9a8052f4b56bc45f047501216f4ca8fc0375a184",
+  "size": 5410,
+  "path": "mega_kernels/verify_v8/reindex_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6c206e870b16f8d4f087a9515630d0bfc701cf05",
+  "size": 2971052,
+  "lfs": {
+   "oid": "db6a59755d0ca2733c149ec0fb934dafb89dbffeea0997e3377e0c9c2379bcb7",
+   "size": 2971052,
+   "pointerSize": 132
+  },
+  "xetHash": "a610cf022ebed53e60efd6989aaa216f4d926dc0c58a749065133531a263776e",
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0119353bd551407e041d47317dc40f46ca37e024",
+  "size": 5406,
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1580b6fc7def379f5fed66d95e7eac79a51d4e95",
+  "size": 2971116,
+  "lfs": {
+   "oid": "c56d256f70f4d3f1d558a466d7b3dae8a9fd1c749bef564a754dd1b3a44fa619",
+   "size": 2971116,
+   "pointerSize": 132
+  },
+  "xetHash": "c5e9d0fee515f7d4a63b766253b27949702203eb394be4477101dafc115d913a",
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6b6811e434dbb02c4f8a9917b40c7a800c09cdf2",
+  "size": 5408,
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2b8c1ff924f85bc4b729343a99caa2c7a68aa607",
+  "size": 2971084,
+  "lfs": {
+   "oid": "f102925c0942c03eb3e6695e03540f81ce4c9757c1aa358cf4c36118e3be61ed",
+   "size": 2971084,
+   "pointerSize": 132
+  },
+  "xetHash": "8f378f91f0c9004643a1fc4f1cc9e5477723c57bc2e51b12939069b9144f5fb5",
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5bbb346cac448b24ec2cc00cc9c4f8c0f2772366",
+  "size": 5412,
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "99e4e663bd965a15acf3f28372998e6dee9ba92e",
+  "size": 2971116,
+  "lfs": {
+   "oid": "f4295968451668dcfffbae5114b0cca7ddec07950422e20c99bad83b42c63c64",
+   "size": 2971116,
+   "pointerSize": 132
+  },
+  "xetHash": "27af1015c0926df6ac6fb5b470c55182b6a4a1aedda72f53481b94c9b492ca66",
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "97b4d6d07ff643d3831f8562366a6ec7f00cf6e5",
+  "size": 5410,
+  "path": "mega_kernels/verify_v8/reindex_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1ef2d8b15a7850c97fc24ad7a229773b6bb47e24",
+  "size": 2891440,
+  "lfs": {
+   "oid": "5deab281cf654a6527a1c19f0f62f67d6312a42d30900f9febede3fcf9a8c028",
+   "size": 2891440,
+   "pointerSize": 132
+  },
+  "xetHash": "ff3fab42709b54ee23f427a57ef698e3984486aba978f43d4c871f7d439366a0",
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "28e3aed85267f7e1df15f1e08b52389efd2ed175",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a9f9e2db4f7bcd93f1f9ee956ee758f2c560948b",
+  "size": 2891408,
+  "lfs": {
+   "oid": "de33b2f90c2fbcecd0a8d3fc36af2bc38e615de40ff11bd6a99e54a99389f682",
+   "size": 2891408,
+   "pointerSize": 132
+  },
+  "xetHash": "a9f5964e09c83f35c70f40d0699df766fd013e87218fa99d58832a1f7861c4de",
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5d98032b9a38f695420c946af9c5a4d513264793",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2f8386e3fd7127086617972cb757d76d9af88580",
+  "size": 2891408,
+  "lfs": {
+   "oid": "1168348729051ae574a59023430fcd2cb02dfe1fc22ed259d8d46f5c15e6eede",
+   "size": 2891408,
+   "pointerSize": 132
+  },
+  "xetHash": "63c5316b937c611af4da407e561832c1d575e5f09b8d8ab5f2d23054f0d96e48",
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1de314f5dd68f08fdb2cd7a0e2d2d57379e1f337",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "3a87ae31c5dc384c6fbcaf664b0006ffe7f52bd7",
+  "size": 2891472,
+  "lfs": {
+   "oid": "c71ea04be444a742eed33930e502c40f3810f936553e77c9f0e79b8fd1e9526e",
+   "size": 2891472,
+   "pointerSize": 132
+  },
+  "xetHash": "cc94f4df3ff48513dee16c13f36ee047d33fef6aaff5aec945c0eba65275d5b1",
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a0b5487fc679662ff389243c48703c181b447170",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r1_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9f6e1b4c8401d98dd512c65f699ccaab46fa1bd7",
+  "size": 1097910,
+  "lfs": {
+   "oid": "f2da57955f87787e52224ec1dd187c9c36085a947f2c5d8473cdd6a06cff47b8",
+   "size": 1097910,
+   "pointerSize": 132
+  },
+  "xetHash": "843a57f25d4d52c6fe952257a99c0d24c0fafc1c4030f17676573d37f933fd79",
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "03da71002424691c7be01862fcb96f4129d044bb",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "115df32055a11647439d21e10d5bccab7e4fbd54",
+  "size": 1097974,
+  "lfs": {
+   "oid": "ab5b15eb9dcd2326e2d50645bad2a3f50ef852e21d986bd85f10fc69357aa076",
+   "size": 1097974,
+   "pointerSize": 132
+  },
+  "xetHash": "5c128ec300c1014bebf7ba6b2c8b976c6002f2c1e701f3dc6f5b8e30aec0b27d",
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2ad0c1b4f88f5bc0f336ff73f183d01db62fbbd2",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "de2401eada5d38e741c81c1a1375f7604b346179",
+  "size": 1097910,
+  "lfs": {
+   "oid": "1d2a7e3cf6c20c540e8a56148539ed095764d4fbfdd1375b74190c29e6f6b9f1",
+   "size": 1097910,
+   "pointerSize": 132
+  },
+  "xetHash": "a64e770bd6c3e0e2549387d68db06f5247f3522ba714e403d439bfdd15042fe9",
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5e37729df06a7d0f7bfba3c7029a96f2ae3285fc",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0be47973b2b6198cdc5fea09b4f47dacea60e761",
+  "size": 1097814,
+  "lfs": {
+   "oid": "8a67021b48449d5e0773311b590365ff9fc4e121457df150820082de60f5fb8c",
+   "size": 1097814,
+   "pointerSize": 132
+  },
+  "xetHash": "2d184d15cb519cd3f7576aebf548892e22c6f362cfa99e203b84936d627fd854",
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "902c9a6fa507e52bfad35f42fbf367364a02a55c",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r1_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "fc1b11e2f693ddceaa75eb30fb32d9993bf5eb24",
+  "size": 1296604,
+  "lfs": {
+   "oid": "30b3784609523df325440bf5c1cb18d9b9ce48defd535ea03936f28b2e0b231d",
+   "size": 1296604,
+   "pointerSize": 132
+  },
+  "xetHash": "4d38f286855931914b468ba5d49a21cbd5cfa780d266cfdca392b1b14b77a962",
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "06a8dddd3361c131a2c41fe7901fb15097d30b36",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "83bf7bdc517ff19bec1144f8da695e70be016666",
+  "size": 1296604,
+  "lfs": {
+   "oid": "d5431e00cc87c6c06cab73900fb79857b3ff2e9674136c6ad978bb0bf5d31358",
+   "size": 1296604,
+   "pointerSize": 132
+  },
+  "xetHash": "f5f43898f49031e55b6cc58646fb20c50f447ddd390a069a4abfb93e9f83ffbd",
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d2de7e55f4f04ae6b628426a507864fdf467cd49",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "30afcc0934845501b167ed8175409213e5d0d13c",
+  "size": 1296636,
+  "lfs": {
+   "oid": "b6e6b716e0c01b03f9ebfcc5e9387b5311e25a556eb84b2e9194161107729bc1",
+   "size": 1296636,
+   "pointerSize": 132
+  },
+  "xetHash": "f4bcca03ee7ab0db22ca6120f761b896dc6905150fe7e1e193820700a511cbc1",
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "242e975459e2c1c5408fe608d3c0d51ccb1ac8b8",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2c3a421da7f128e6c95cabad1df7b2fa40ccdacd",
+  "size": 1296668,
+  "lfs": {
+   "oid": "2bee34909a74c50bd62b24e215d5f4ab6bb392410487d4cf66c667328dbac455",
+   "size": 1296668,
+   "pointerSize": 132
+  },
+  "xetHash": "4eb50e29c78288d2dc822ab4065bcfbfcd8d27d3fba6c27320b16b200ecb58ad",
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0453f145aae5daf3763bb0586210a87972d387b8",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r1_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "d16851113e965e4113d4ffeb7d0a50744397877d",
+  "size": 2086672,
+  "lfs": {
+   "oid": "dd8731f3eeb79131a01cf2e203353db73bcd11e50b9ee5df13ce01af38402e17",
+   "size": 2086672,
+   "pointerSize": 132
+  },
+  "xetHash": "3ee227220c201d8873aff3b0bebe7e41405e942e257c5da2c9b32d5e30a72ec0",
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3c72102a310b1c59eba5920d0ab6da60101aa9eb",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "62445cf6afad3b1cf9b68f6e67c72d9444146bd8",
+  "size": 2086704,
+  "lfs": {
+   "oid": "f4e938eb92ded8d965809e4259817e77b9b97cc1be6200f9f1ad54c953d7ccdc",
+   "size": 2086704,
+   "pointerSize": 132
+  },
+  "xetHash": "8c2904e7d4e2618135a7216e8c63359c3f58cc298958f59fbea0c974e87cb81e",
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "183256a77dbf0fd9ff791739f7f89370747b3c75",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c4eb2578308ecd4761457e84b548e296b8e61f1f",
+  "size": 2086768,
+  "lfs": {
+   "oid": "3cebf35432271828f749643611aba33e5eff3dde8197baacee5d7df816498e8e",
+   "size": 2086768,
+   "pointerSize": 132
+  },
+  "xetHash": "a222d178c236bd992b3c9c3c4a10f3bcfde877333cf277178c9f0426d05b3c0b",
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "955230c3ead6b5d519d755e03f60cb250ab6e23c",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0c687fe68d9c5c824ac6101e7ed69025841f2fb4",
+  "size": 2086704,
+  "lfs": {
+   "oid": "d30f4dd07f954cd3e7d47cd8ab81db6cc2f713afdf6a83fc72935be186c4598a",
+   "size": 2086704,
+   "pointerSize": 132
+  },
+  "xetHash": "950f4518dac9b7afe411802fbd619ea1179415f59b95377cd11c12c36d82cf8f",
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "91ee534d8b1cdf3482d4979bee2ea6b05b9f5860",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r1_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "cc48748a90afcfb4e691e5a9cc1e8511e55165eb",
+  "size": 2891440,
+  "lfs": {
+   "oid": "399ec221ef8d419a7f37b7f23bf18dff6fe84bd9b432acc8bb5c672db465c79a",
+   "size": 2891440,
+   "pointerSize": 132
+  },
+  "xetHash": "8aaee6e17071a7de32878dcff3bfb78cc6c62db2ee0cc30ad6b861b3960aa40e",
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "28e3aed85267f7e1df15f1e08b52389efd2ed175",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "95d246255c3e06e5ffb20758003a7a82cc3438e1",
+  "size": 2891408,
+  "lfs": {
+   "oid": "acac93766a4fea3df4c0536f12de575c330d85ba568c2ea507d552e59410f679",
+   "size": 2891408,
+   "pointerSize": 132
+  },
+  "xetHash": "34ba0604b61786c0f915b5cf9b123284425f88b4ea71e7091037508278c8d477",
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5d98032b9a38f695420c946af9c5a4d513264793",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "76bb974d8f2c46d1b4556f4d1d2b6523d4cfb4ad",
+  "size": 2891408,
+  "lfs": {
+   "oid": "5cf08700f82a544e9e990859d6b9111a357b8d2b0f03db517807f93f540c47be",
+   "size": 2891408,
+   "pointerSize": 132
+  },
+  "xetHash": "10f089e7b0f57e5fd0f3874c01553205f60b1f012e0d83e090c2a20dba45f16c",
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "1de314f5dd68f08fdb2cd7a0e2d2d57379e1f337",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2233520b6ad57e63ba9fd1bb3f96716289cc145e",
+  "size": 2891472,
+  "lfs": {
+   "oid": "0cfe3df0b9a1af8b3fd8040dc9043a2d4b6a13d951dbdc3d43cafb86ce2810c8",
+   "size": 2891472,
+   "pointerSize": 132
+  },
+  "xetHash": "475f622b4575c2bf5cbeb45241cd635d7186138ceb456d723f251fe3606b4880",
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a0b5487fc679662ff389243c48703c181b447170",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r2_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8f3d907f4f0a98c78222a9b3d81b98f3b7de7b28",
+  "size": 1097910,
+  "lfs": {
+   "oid": "00233c1e05b25452251d0627b19dc34d93589e70bdbad17787961680aaa0be3e",
+   "size": 1097910,
+   "pointerSize": 132
+  },
+  "xetHash": "46c744f530115719b77ddc76bd125febe4a3e5f557c7a635f57e913dff1acbd8",
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "03da71002424691c7be01862fcb96f4129d044bb",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "53104a4420155aefa25a9229c056ac3f28012878",
+  "size": 1097974,
+  "lfs": {
+   "oid": "ab630d13759dfb12786f6b6ea38fbfa8ae6ba8dd0663a0cb3ff1bd10c5206463",
+   "size": 1097974,
+   "pointerSize": 132
+  },
+  "xetHash": "0392e9a23d194e17b0c994f391af4c6d1d5d9224c72227a43a1d67eed82699cf",
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "2ad0c1b4f88f5bc0f336ff73f183d01db62fbbd2",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ad997d82f52afbad069cff56dd20cc44cec6ee1b",
+  "size": 1097910,
+  "lfs": {
+   "oid": "51c3e73b166ea2a89dcde800bfc3d3edb287447c15e3d32f006bf0fdfc10c283",
+   "size": 1097910,
+   "pointerSize": 132
+  },
+  "xetHash": "6b5e395c3c21a340f3f5e2adde11e69e5c4c13029cd48bca28e896435d5f7776",
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "5e37729df06a7d0f7bfba3c7029a96f2ae3285fc",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "bd5e9e3caf3c5c796ec48e5da811838cb8afedcb",
+  "size": 1097814,
+  "lfs": {
+   "oid": "7d5d2cefff356af6501b8d0dece874bdfce0678714911b033acb43d7f0fc21dc",
+   "size": 1097814,
+   "pointerSize": 132
+  },
+  "xetHash": "9c4e631acac6543b457fc236331b827364d115f200dfa67be81706552fde3dc4",
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "902c9a6fa507e52bfad35f42fbf367364a02a55c",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r2_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "b1d633f60a3852b8b3f0f480baffa17f0020b8b3",
+  "size": 1296602,
+  "lfs": {
+   "oid": "e1f3204c6da37c2ad08fc42f22ff6f4330d3b6c095cb5f3dcd2e5d8897257d35",
+   "size": 1296602,
+   "pointerSize": 132
+  },
+  "xetHash": "f2d7d78ac226293681a5820042c47cb385c3568105d22c81af9f00d3662a1a93",
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "06a8dddd3361c131a2c41fe7901fb15097d30b36",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4815c79b14cfbd1034a1798ec5bc910165d27e43",
+  "size": 1296602,
+  "lfs": {
+   "oid": "3214d5de9edc35503486d14de45b73ed0b0c1d537ea1a80122c04c14793c7bfc",
+   "size": 1296602,
+   "pointerSize": 132
+  },
+  "xetHash": "b671c234f1c5bb3dbfe07d37b1cbe9936d048e5d5b07fa164d5f63f48c570bc7",
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d2de7e55f4f04ae6b628426a507864fdf467cd49",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a7f2c3bb9639a50d8bd444b6bae0091deffac73f",
+  "size": 1296634,
+  "lfs": {
+   "oid": "2c9fcf6c9c0372faed2eb83b76a32cee8c982eceed713f39dfb42f3d1339e6ea",
+   "size": 1296634,
+   "pointerSize": 132
+  },
+  "xetHash": "21be84a58f95e3d9ffab34e3be5829e7ada5d831897259b5d17db21c3b084061",
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "242e975459e2c1c5408fe608d3c0d51ccb1ac8b8",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "88ba7048433b226a8b20fe5acb5414d048dd0b4c",
+  "size": 1296666,
+  "lfs": {
+   "oid": "993d309171bbcff2bfeac0f53edfbe7f1fb6e9232fa9f78bd92f80b16e7d6c85",
+   "size": 1296666,
+   "pointerSize": 132
+  },
+  "xetHash": "732e06ec34f73d14e8fb5f3e768f75b490aa64a027bd86c85fae194b88153618",
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0453f145aae5daf3763bb0586210a87972d387b8",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r2_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "a74d204ae5b1238f27effc86e428c7d776896a3f",
+  "size": 2086672,
+  "lfs": {
+   "oid": "0dada631c745bcf598a34f0f6350bdb7000e3a6d05e07c51923beeacf153202b",
+   "size": 2086672,
+   "pointerSize": 132
+  },
+  "xetHash": "dc336c0ecb73bb87a600b465ed92702e6342736a241ed461b73f076b4a4ee7bb",
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3c72102a310b1c59eba5920d0ab6da60101aa9eb",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2259b5ee972fa884b3bd11469addadc331505be3",
+  "size": 2086704,
+  "lfs": {
+   "oid": "7220d3074a0ad3f8448a0808d33a608f706ac2d1633d254527548abbb64292e2",
+   "size": 2086704,
+   "pointerSize": 132
+  },
+  "xetHash": "fa759c7654a6d8f4d65970aeb7eb90db79235d9a9ebb427474598649ddcc5011",
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "183256a77dbf0fd9ff791739f7f89370747b3c75",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1863fe3a9a83215e8c807dea1e4698ae668965a4",
+  "size": 2086768,
+  "lfs": {
+   "oid": "ec10ba0993eac9739add0adf62ebda84c746e288ae5faea3e295bc8358feaee8",
+   "size": 2086768,
+   "pointerSize": 132
+  },
+  "xetHash": "095e13f47a1740b72e5a5783abe19499c821fdd12eeffd6fa44c0ace41095392",
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "955230c3ead6b5d519d755e03f60cb250ab6e23c",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6fbbd1c5c9e9c6600d167c5a94f2eabc3cdbdf1d",
+  "size": 2086704,
+  "lfs": {
+   "oid": "87baad92d1131f683f2c2b1b4a0dd1e04023155bec7da3fe24f0541cbca491b6",
+   "size": 2086704,
+   "pointerSize": 132
+  },
+  "xetHash": "3ce63e86f1e021211f0ec3ff1dda2745898bf449ccda10d605808a72a3494a46",
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "91ee534d8b1cdf3482d4979bee2ea6b05b9f5860",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/reuse_r2_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "505acf14e0f6343012657834eb8ea613ffda3976",
+  "size": 1619818,
+  "lfs": {
+   "oid": "dd23b0cc0efebef949fb18836ee48b21479d50b0927be59f52118454488a84f2",
+   "size": 1619818,
+   "pointerSize": 132
+  },
+  "xetHash": "20748fe76689d0f18247db527268432bdc7d9e297ff5fa29676b5bad3de4597c",
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "be5b8ed4ed2c76b50d87e3e6d4e6a9294c5c735f",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "bc5a8bec192a2386bada2570e8b4d8680c79e23a",
+  "size": 1619946,
+  "lfs": {
+   "oid": "531b4b6cb7d590f2b9681317c2ae9ceb3945a1d211f4461a4564f173af4e6808",
+   "size": 1619946,
+   "pointerSize": 132
+  },
+  "xetHash": "febce689c85cf328573031c35346a9e9d6e13b755f72c6621a57be0710e24b92",
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "ddf27d37f8533ccd39db184b00c12f13cb91e2eb",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "2b13fc0a9725af85efdd6063ce952fd6c836af17",
+  "size": 1619946,
+  "lfs": {
+   "oid": "836d0eda9af245f8ec27ee8d9d7f5d6719c9d99e0f69f564794d9e965af828b6",
+   "size": 1619946,
+   "pointerSize": 132
+  },
+  "xetHash": "bb77dc5c0d53c1f7bce0d100523887cf15a2c0b894b0401702e8129c13a5c4fc",
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "372b29e05c6e5d418ad7df3cf875018804d33872",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "bd4de535a634108d38a1c56161ea6c54a6af16fb",
+  "size": 1619946,
+  "lfs": {
+   "oid": "7cb84bfafce33dd3074b6dde1d4162ddf877c06bcfcaa335904698262c812a6e",
+   "size": 1619946,
+   "pointerSize": 132
+  },
+  "xetHash": "c96447ab54a32463a5845aa1813958d6bcbfe5317a800f33c0709c6d66ef8d07",
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a0d31cfb09fd6d8d08ea09a804ccc14ae622d1f8",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8dee9d5ca11273397952ed5b6820873d6419f2f9",
+  "size": 940826,
+  "lfs": {
+   "oid": "b5795a5f62b60fe6f576a92907f84dbcfcf916dd1f10350bc5e1693baa181a30",
+   "size": 940826,
+   "pointerSize": 131
+  },
+  "xetHash": "161b80d970d9c241d1cdb839b0e87517cbca560c7b6babdc0f6f1edb26dfccea",
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "26f00de875d55859b3ea5a12717c17a22abd42d3",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c2d82200d4fe5e0f7250b025ea8eb3edfc73394c",
+  "size": 940890,
+  "lfs": {
+   "oid": "2349f693dbd8caa24b8b48a7d5f846fde2d51c44f96e8832a188a9af33be2501",
+   "size": 940890,
+   "pointerSize": 131
+  },
+  "xetHash": "ad448d0f334d1da3c10ff10d48fd9c2934ed6e8675b21e16a570f3b2f7744d8e",
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a4d7853969b956d32a3b55f61ccc2303961f8c01",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7044be17ecd5be2d71739ff80a0a09a6368f3a95",
+  "size": 940858,
+  "lfs": {
+   "oid": "84ecb8009580ac2c51b605182eeb53f98c37b6a08bde0058dd920a590050afbb",
+   "size": 940858,
+   "pointerSize": 131
+  },
+  "xetHash": "7d5d80d4570b53b66689a01b899d4d44ef6f4d4260c728ce95f4453b2379c67f",
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "975c266554a03a9377c1f8ab6114ce2b248633ca",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "01ad0f29b052178bc2c2edbaefc25eaa6370ed06",
+  "size": 940922,
+  "lfs": {
+   "oid": "7f82c8472182c7b60a902777dcc993b5eb4b44d576e3afc2938c3e9205b85689",
+   "size": 940922,
+   "pointerSize": 131
+  },
+  "xetHash": "c5967bf9cec34310c1b77904dff82e07fcc1e462c5e5448d7030bddc3c01dc38",
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0bd5c60ace680307d30b9857fab6dfbf211edcb0",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7848c9c80bab83eea3ed42cc8bf48cd28736c34c",
+  "size": 963666,
+  "lfs": {
+   "oid": "47d76be7deb9a1d19b807b71f2b835e46f839071d090b1cd2592037f5fc6b32e",
+   "size": 963666,
+   "pointerSize": 131
+  },
+  "xetHash": "92da64b43a930abe628825bc85ff04aa905a9f28c55abfd140a654c7f25376d6",
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "6549fe1547fd00d28327e0d6bc547511124a6373",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "7dfa62447bf03c98bf21ddecb2822c011163ec78",
+  "size": 963634,
+  "lfs": {
+   "oid": "2b7cf3b9fd274593412f63a73052005ef50679953690ff571ca64ceb3aa50821",
+   "size": 963634,
+   "pointerSize": 131
+  },
+  "xetHash": "6f7b7981f421a777f86d9bf2ac8faae86e94d52e58ac8fd5ddaf55e7b04272bc",
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "fef6801910c9596f542ae344aed66de227119996",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "e334c37a2dd4edfc3458408cc20c486cdfd19e3f",
+  "size": 963666,
+  "lfs": {
+   "oid": "b0ef73908e6f21d6c2fd2e1cb2fc0b9f34f4f484e44393d1003b91953f3954cb",
+   "size": 963666,
+   "pointerSize": 131
+  },
+  "xetHash": "f44105290b7e69b344be42a5c503a356e794f7ddc64495713fae6772dd806315",
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b21eef0e513819f0c8456dfb2966c5b558ddb064",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "572c6ef00d733a42b13b2c43b7634568948dcceb",
+  "size": 963666,
+  "lfs": {
+   "oid": "914e2a0382f7c259a4465cb4852d46efbfc5b60bc2fad7b5c8a5769d928ce587",
+   "size": 963666,
+   "pointerSize": 131
+  },
+  "xetHash": "a50c8822132c069307f4d9dcf1b98ce9ea31616ad996053e8c2f6c68787949b9",
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "8aaebe6abcbb5b33bbb5846335dfa0e4b43f6b00",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "0765d6a8272e0dfb3285fd44091acd458e7a8dd7",
+  "size": 1443726,
+  "lfs": {
+   "oid": "2a456d532e635427d535f7e7450476d7a147ab792a3b588b2ceb5155ad630d5c",
+   "size": 1443726,
+   "pointerSize": 132
+  },
+  "xetHash": "a2b635dfa63cff03878e351b1bd047e2c90d6daa4dec938fe38315b6393bfb28",
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "286278c168746266ac7a13c4cce3705a6796aeb2",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "fb5fbce8f9069254ebf0cb61dc81f607a0278686",
+  "size": 1442574,
+  "lfs": {
+   "oid": "16820c1db34816acf411b063ccfaaaaa130f57c71c660b8efc68b4f01b6d5722",
+   "size": 1442574,
+   "pointerSize": 132
+  },
+  "xetHash": "cd6952b083ba79d95a40d049d5dc94968d550d7f4d5dbdd45e015b723729bc37",
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "8203df9b12e9047715e69444c9352ada4a81d1da",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "1df0c231f94ed308863ce145c2aa8b020cf56002",
+  "size": 1442670,
+  "lfs": {
+   "oid": "b61c89381daa9d85913e307dcdd7be25523ea977b353f7a2b20a6963dac73e8c",
+   "size": 1442670,
+   "pointerSize": 132
+  },
+  "xetHash": "0fb24288bbe28d8fcd0df91ebe4fe85720c49800e0e8ef747d86b70c6a368e1d",
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "3d88947c983fe860198b8c954b9f4a4ad6d3fcd1",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "333f13ea1e4e9a6fc1d18fcba7d0c8c5d6487b14",
+  "size": 1442606,
+  "lfs": {
+   "oid": "0db1f193651125595643d79ae7b44b6b1ea556b6cedbc92a3716dc745b84ffe3",
+   "size": 1442606,
+   "pointerSize": 132
+  },
+  "xetHash": "5b225bb133c538943ed1cf7c8a5f4ac209c4d8101c37f29ad6356f2956253a9c",
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "bc66d75f2e4cf2c3b64d486d184cba9fa931fc8b",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f392d9820871762c4148ebbaaa04b3f8112c8fb0",
+  "size": 1576680,
+  "lfs": {
+   "oid": "3c61961d2e86b1c4c68e3b63225d8fca933a825dac2a1e7cf5b46b380f2b3dde",
+   "size": 1576680,
+   "pointerSize": 132
+  },
+  "xetHash": "04f86809afdfaa931fc7b999a1dd3ddae6569197a9d5d0326dcf25f8ecf104b5",
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "15015d5d1c21929631c9d7d2d10c17ab8fb79abf",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4b66c517bb9ec83eb632a21b7f9475ef69b821c2",
+  "size": 1576744,
+  "lfs": {
+   "oid": "a737a5ed1a152d9f8f7cf263cfbd75d56542e47e9aa8698d0b42230a1918f959",
+   "size": 1576744,
+   "pointerSize": 132
+  },
+  "xetHash": "3066840139524cbdce06dba2f361341ac6c9b8da8b5c66d27d3b11301d5c3365",
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "01a273542953b06970ac050117d4c8b206667110",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "ceca6ab3bdaa94020086f98e23940122f0938432",
+  "size": 1576712,
+  "lfs": {
+   "oid": "12062c2f75bd2d2eaa236fab8ee451779a0f7cb2fd0bdcc04f93c0c1cdfe380d",
+   "size": 1576712,
+   "pointerSize": 132
+  },
+  "xetHash": "45ee6ff17233535d3091e2ca1dc251d104896281a7c38801014d3ca12b853573",
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "e5f6c429a97163187d31d1c4fda6d0fafec4cc57",
+  "size": 4846,
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "8d36534db6bc282ce21410deb82dea2848c320a2",
+  "size": 1576712,
+  "lfs": {
+   "oid": "694c2545919cec492a577c67ce1313b01ece498ff4505f66166b5c7f2f98527f",
+   "size": 1576712,
+   "pointerSize": 132
+  },
+  "xetHash": "737a39b78d9f55157c36b754e6ddd08e4249b785c27a4a8ce0c3a7282dc54fd2",
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "b096b7a59faa0381b860fc64e0ce79e4dcc84bf7",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_l0_b16_t128_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "bb7b367c1d60930c208d44d7d2a1bba86d40f106",
+  "size": 919645,
+  "lfs": {
+   "oid": "48b770ffe85ee432731c48b696cfc33cf0e5ea4a62609665a79ca07f21c67724",
+   "size": 919645,
+   "pointerSize": 131
+  },
+  "xetHash": "9363ee2ca281610044db1ba128b9c8ba81069954455f530139b2667350533439",
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "17b33aec4fcefc9dc92bdf052d44b31b69c4392d",
+  "size": 4838,
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "39fdabe9a7e7abf7b17ade87ccab3a851085962a",
+  "size": 919709,
+  "lfs": {
+   "oid": "544b75834bfbb1a9b1e4d735eab7f5e34128e0069db7ce2d62d4eee0779bcb8f",
+   "size": 919709,
+   "pointerSize": 131
+  },
+  "xetHash": "b8d5414c349ec966125350d5c8eb44f6ac627d0b740d593ce90385afa5c7291d",
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "068a25266d8ed8daa2bd38e144cef56e3ba7e6e8",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "6ed630c592f143f5643bbb2b6641add9c64e874e",
+  "size": 919677,
+  "lfs": {
+   "oid": "681ac24a173830ca47f8172cf64ef122c15278e4712fcf167fca7b8892162c20",
+   "size": 919677,
+   "pointerSize": 131
+  },
+  "xetHash": "e4a2b15094569afc07c2fe001bfbc7fe4981b6a7f27bcb8843c05ebfd6b12eec",
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "08b299fbd8f07e02d1bf91f5cf56c3be55da4eaf",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "cbef9e43ba6662a54d9c239ab789039d62095f8e",
+  "size": 919677,
+  "lfs": {
+   "oid": "f85505141377d96f8dfb82c043023795542102b661486a1f1da83033f2767eff",
+   "size": 919677,
+   "pointerSize": 131
+  },
+  "xetHash": "48f6228291a77520b3e76439badacaa1427c231f552c5fb9e9d2ceecee1d41a9",
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "d733096ac1eae996116213e46b4f7eaf2b63f713",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_l0_b2_t16_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "9ec7451108585155dd6256839d532333b265de23",
+  "size": 938393,
+  "lfs": {
+   "oid": "e30bdcccb85644fcb7fbe955e3d274d372487eb38b979bbe386eb2185f5beee5",
+   "size": 938393,
+   "pointerSize": 131
+  },
+  "xetHash": "40a04e3e9759597760e0e838e07f66afc5079891debb0b93e452dfaa3eab3425",
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "976bd22518307a63b93afd841f33f6694600881e",
+  "size": 4838,
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "c9afe58879edf6e9aba7020d58ddd57971233e89",
+  "size": 938425,
+  "lfs": {
+   "oid": "74581e845d8b6a76cacc2bf2850492d847cad4085209c49eb11d4e3273eba625",
+   "size": 938425,
+   "pointerSize": 131
+  },
+  "xetHash": "eaa32043a61aa1f9f74740eb7c1ca850cba2ca82923c529be744c865920e5f62",
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "a0761edf869e93778d033a7e059d09e51d9b20cd",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "225d2fe54d2d166211d9441b66faf6951b450c20",
+  "size": 938425,
+  "lfs": {
+   "oid": "c49658050467557efafe688d0f7da61309b8dbc13c5f5e81748930598b1a0bae",
+   "size": 938425,
+   "pointerSize": 131
+  },
+  "xetHash": "c7a465af5765d37f03523934592087a0b0d4ad979934dd95e48d051cecf1146e",
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "823574b3b61c33adda254bfb3fb03f59fca38ea9",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "86231ce457d28d4eb3f1b1e38cf9c90c77764bd9",
+  "size": 938329,
+  "lfs": {
+   "oid": "891e49dcd14650b9a3a4f1cd826a4aaf6fae5602a788ead56e3a818b2a65b1c1",
+   "size": 938329,
+   "pointerSize": 131
+  },
+  "xetHash": "26a2d5989ef755bb31239fca4b2830c7192206867be2387bfdedbec8a7395022",
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "dd2d365db2a59f9e195769316662fb15d485c8b0",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_l0_b4_t32_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "4026fe364496e069add39c98cabffbeae5d5178f",
+  "size": 1437197,
+  "lfs": {
+   "oid": "3a0a8ad9591ac2180cfb6da6f26f54b448e518a3aa92252a0e38061f936bbb54",
+   "size": 1437197,
+   "pointerSize": 132
+  },
+  "xetHash": "b42e9b241cf50ad248a54265dbb7171324b259680798793ca1b78ba6ce29ae11",
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r0.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "840bbe703399305c101d16ec4550aa16b72995b2",
+  "size": 4838,
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r0.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "09d46e5ecc1c8b71be34de29ee61b8065db866c0",
+  "size": 1437229,
+  "lfs": {
+   "oid": "5c6923622da9db3579ae1a530a158aae8d82dffb5c1ce9252a413f98b3a6af89",
+   "size": 1437229,
+   "pointerSize": 132
+  },
+  "xetHash": "a0f8ccc94872e6664f9ce2fa0c5e46df430ac867423461046d51e90639555bd9",
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r1.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "90eb228d7376d356d55ecbe25ab11f488de51589",
+  "size": 4840,
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r1.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "09068216d080065f7a649bd3960d7a2bb051c630",
+  "size": 1437261,
+  "lfs": {
+   "oid": "77a7db05ddf06d2c7b09a8573139176f41e18e982c90ad07047686505e394ffc",
+   "size": 1437261,
+   "pointerSize": 132
+  },
+  "xetHash": "f84b2da63366288d3c594d382733d5d99ca616194a93c1cc81b49072c2022457",
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r2.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "0220812d44836023ab97e3412875d0dc0dc4b66d",
+  "size": 4844,
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r2.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "89ca6f925fa1aaab9fbc6c6ea73a4550b136a6bc",
+  "size": 1437197,
+  "lfs": {
+   "oid": "51e44322a4e5fa20fbb8a654035275241d16ebf341a4832d4406d4af9763bece",
+   "size": 1437197,
+   "pointerSize": 132
+  },
+  "xetHash": "e9d5025e79c50c91d4781ff65704e96ff6839c9432b3b36d4559a5db991ef90f",
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r3.axmodel"
+ },
+ {
+  "type": "file",
+  "oid": "96bebb4ba8fcd9f82f6c6a999bf62d34b82726a8",
+  "size": 4842,
+  "path": "mega_kernels/verify_v8/swa_l0_b8_t64_r3.axmodel.patch_table.txt"
+ },
+ {
+  "type": "file",
+  "oid": "f67231cbc1f4d92d445ddb2aaa19321e06c57087",
+  "size": 8457,
   "path": "run.sh"
  },
  {
