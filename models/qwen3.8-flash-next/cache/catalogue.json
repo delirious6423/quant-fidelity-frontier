@@ -24,7 +24,7 @@
   "_id": "6a8ecac19808154a6906b9bd",
   "id": "orcarouter/Qwen3.8-Flash-Next-Uncensored-GGUF",
   "lastModified": "2026-12-24T08:51:01.000Z",
-  "trendingScore": 15.399999999999999,
+  "trendingScore": 14.7,
   "sha": "244da207b24da03d4401be9351a91b64994a3108",
   "downloads": 238630,
   "tags": [
@@ -60,7 +60,7 @@
   "_id": "6a9e86d1dab7f88030e2af20",
   "id": "ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-GGUF",
   "lastModified": "2026-12-22T13:31:42.000Z",
-  "trendingScore": 11,
+  "trendingScore": 13,
   "sha": "c3e6af47c7b11706ce9e81bf93044468c696c2aa",
   "downloads": 7813224,
   "tags": [
@@ -90,7 +90,7 @@
   "_id": "6b1e5e6de518af92e6785789",
   "id": "TernaryNet/T-Qwen3.8-Flash-Next-GGUF",
   "lastModified": "2026-12-26T11:22:03.000Z",
-  "trendingScore": 9,
+  "trendingScore": 10,
   "sha": "77097fe98ec758939dd688e42dad2e0eb3c84957",
   "downloads": 14799,
   "tags": [
@@ -112,7 +112,7 @@
   "_id": "6ac7c2c196215933e6db4535",
   "id": "nvidia/Qwen3.8-Flash-Next-FP4-Local",
   "lastModified": "2026-12-30T17:29:01.000Z",
-  "trendingScore": 8,
+  "trendingScore": 9,
   "sha": "fa08c786a1d0239a9fd81aa1c6c6f2c2973d0418",
   "downloads": 28052,
   "tags": [
@@ -160,7 +160,7 @@
   "_id": "6acbdd4b0fdd3575a61cc717",
   "id": "huihui-ai/Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF",
   "lastModified": "2026-11-09T09:36:37.000Z",
-  "trendingScore": 4.8999999999999995,
+  "trendingScore": 4.199999999999999,
   "sha": "cbc7fba13f1939ac3fa42b18d77ccf43847d74ef",
   "downloads": 1538595,
   "tags": [
@@ -327,30 +327,52 @@
   "createdAt": "2026-09-26T09:42:51.000Z"
  },
  {
-  "_id": "6b1e94b1f7f80d0f9106371f",
-  "id": "Jundot/Qwen3.8-Flash-Next-oQ3h-ngram-mtp",
-  "lastModified": "2026-12-14T12:16:22.000Z",
+  "_id": "6abd4d5f29b577735c208e79",
+  "id": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
+  "lastModified": "2026-12-06T20:26:32.000Z",
   "trendingScore": 2,
-  "sha": "14188b9b865f9cb237b28de514f474712e68b43f",
-  "downloads": 523,
+  "sha": "fb2330c27fa946dceee90ed146ce02fac5f18790",
+  "downloads": 3187780,
   "tags": [
-   "mlx",
+   "gguf",
+   "qwen3.8-flash-next",
+   "qwen4exp",
+   "experimental",
+   "agentionai",
+   "image-text-to-text",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "createdAt": "2026-09-30T17:56:47.000Z"
+ },
+ {
+  "_id": "6abe63e8468e0f0f22090653",
+  "id": "ddalcu/Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-4.7bpw",
+  "lastModified": "2026-10-14T01:13:31.000Z",
+  "trendingScore": 2,
+  "sha": "a0e89db090a3e4b2e8ea2118fe9d0324d3854aca",
+  "downloads": 2758,
+  "tags": [
+   "mlx-serve",
    "safetensors",
    "qwen4_exp",
-   "oq",
-   "oqh",
-   "oqh-trellis",
-   "quantized",
-   "mtp",
-   "image-text-to-text",
+   "mlx",
+   "moe",
+   "sparse-attention",
+   "ngram-embedding",
+   "text-generation",
    "conversational",
    "base_model:Qwen/Qwen3.8-Flash-Next",
    "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
    "license:other",
-   "3-bit",
+   "4-bit",
    "region:us"
   ],
-  "createdAt": "2026-12-13T12:50:57.000Z"
+  "createdAt": "2026-10-01T13:45:12.000Z"
  },
  {
   "_id": "6a8ede46dc91f283449db049",
@@ -537,54 +559,6 @@
    "region:us"
   ],
   "createdAt": "2026-09-21T16:21:54.000Z"
- },
- {
-  "_id": "6abd4d5f29b577735c208e79",
-  "id": "agentionai/Qwen3.8-Flash-Next-Gyro-GGUF",
-  "lastModified": "2026-12-06T20:26:32.000Z",
-  "trendingScore": 1,
-  "sha": "fb2330c27fa946dceee90ed146ce02fac5f18790",
-  "downloads": 3187780,
-  "tags": [
-   "gguf",
-   "qwen3.8-flash-next",
-   "qwen4exp",
-   "experimental",
-   "agentionai",
-   "image-text-to-text",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "endpoints_compatible",
-   "region:us",
-   "conversational"
-  ],
-  "createdAt": "2026-09-30T17:56:47.000Z"
- },
- {
-  "_id": "6abe63e8468e0f0f22090653",
-  "id": "ddalcu/Qwen3.8-Flash-Next-MLX-Serve-iQ-MLX-4.7bpw",
-  "lastModified": "2026-10-14T01:13:31.000Z",
-  "trendingScore": 1,
-  "sha": "a0e89db090a3e4b2e8ea2118fe9d0324d3854aca",
-  "downloads": 2758,
-  "tags": [
-   "mlx-serve",
-   "safetensors",
-   "qwen4_exp",
-   "mlx",
-   "moe",
-   "sparse-attention",
-   "ngram-embedding",
-   "text-generation",
-   "conversational",
-   "base_model:Qwen/Qwen3.8-Flash-Next",
-   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
-   "license:other",
-   "4-bit",
-   "region:us"
-  ],
-  "createdAt": "2026-10-01T13:45:12.000Z"
  },
  {
   "_id": "6ac8fa0a81800b2f2db21930",
@@ -867,6 +841,32 @@
    "region:us"
   ],
   "createdAt": "2026-12-07T03:00:12.000Z"
+ },
+ {
+  "_id": "6b1e94b1f7f80d0f9106371f",
+  "id": "Jundot/Qwen3.8-Flash-Next-oQ3h-ngram-mtp",
+  "lastModified": "2026-12-14T12:16:22.000Z",
+  "trendingScore": 1,
+  "sha": "14188b9b865f9cb237b28de514f474712e68b43f",
+  "downloads": 523,
+  "tags": [
+   "mlx",
+   "safetensors",
+   "qwen4_exp",
+   "oq",
+   "oqh",
+   "oqh-trellis",
+   "quantized",
+   "mtp",
+   "image-text-to-text",
+   "conversational",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "3-bit",
+   "region:us"
+  ],
+  "createdAt": "2026-12-13T12:50:57.000Z"
  },
  {
   "_id": "6b1fdde7a666a8c2a8916542",
@@ -1194,9 +1194,9 @@
  {
   "_id": "6b1f0ebb99a86e966f53c52e",
   "id": "unNyx/Qwen3.8-Flash-Next-177B-Uncensored-GGUF.MLX",
-  "lastModified": "2026-12-28T23:18:30.000Z",
+  "lastModified": "2026-12-31T01:18:02.000Z",
   "trendingScore": 0.7,
-  "sha": "d8ff002a4932f9e38e09db56491caaa4be110a94",
+  "sha": "ac928fdc3b10d292d9107c4d35748990f2d0b1b9",
   "downloads": 37123,
   "tags": [
    "transformers",
@@ -1285,7 +1285,7 @@
   "_id": "6af3fbbe0eeb954f4958b9d5",
   "id": "Edge0/Edge0-145B-q3k",
   "lastModified": "2026-12-24T05:07:05.000Z",
-  "trendingScore": 0.30000000000000004,
+  "trendingScore": 0.4,
   "sha": "7f199dec2c07b87cb0ebb0762d917e2e7f0d7bcd",
   "downloads": 49322,
   "tags": [
@@ -2141,9 +2141,9 @@
  {
   "_id": "6a8f573d87488893176a014f",
   "id": "kingjones777/Qwen3.8-Flash-Next-ROCmFP4-STRIX_LEAN-GGUF",
-  "lastModified": "2026-12-30T16:20:02.000Z",
+  "lastModified": "2026-12-30T20:56:53.000Z",
   "trendingScore": 0,
-  "sha": "37851eabe1f7f0433f8dac4e133cfb146a9d0ab6",
+  "sha": "9f135c335461cdd8d8cf9e32bebbb830a0e09fb0",
   "downloads": 943,
   "tags": [
    "gguf",
@@ -7855,6 +7855,7 @@
    "base_model:Qwen/Qwen3.8-Flash-Next",
    "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
    "license:other",
+   "8-bit",
    "modelopt",
    "region:us"
   ],
@@ -7935,6 +7936,7 @@
    "conversational",
    "base_model:Qwen/Qwen3.8-Flash-Next",
    "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "8-bit",
    "compressed-tensors",
    "region:us"
   ],
@@ -19013,9 +19015,9 @@
  {
   "_id": "6b0d2e46152727794dbb4a4d",
   "id": "karwin7664/VX-P6-Uncensored-NL3-CNY256",
-  "lastModified": "2026-12-28T12:47:33.000Z",
+  "lastModified": "2026-12-30T20:55:47.000Z",
   "trendingScore": 0,
-  "sha": "23d39cba79fb4b6e355e5e338464905799b70eaa",
+  "sha": "1fc2e3d43ed19c727630480dbd7f22c8e798e40a",
   "downloads": 1246,
   "tags": [
    "gguf",
@@ -19133,9 +19135,9 @@
  {
   "_id": "6b0dff66bbc2ab3ed8b657aa",
   "id": "karwin7664/VX-P6-Uncensored-T4-IQ4XS-IQ4NL",
-  "lastModified": "2026-12-28T12:47:37.000Z",
+  "lastModified": "2026-12-30T20:55:59.000Z",
   "trendingScore": 0,
-  "sha": "98080799232725c6be5533057ff5d1e32a81b2e5",
+  "sha": "98faa6ae66e137b232c2371326d055766c977277",
   "downloads": 1230,
   "tags": [
    "gguf",
@@ -19166,9 +19168,9 @@
  {
   "_id": "6b0e035a3b7aeb5d61a40cd4",
   "id": "karwin7664/VX-P6-Uncensored-NL3-XXS",
-  "lastModified": "2026-12-28T12:47:33.000Z",
+  "lastModified": "2026-12-30T20:55:06.000Z",
   "trendingScore": 0,
-  "sha": "546926a60a60978922400d4a84b6513d0c4c50f6",
+  "sha": "5b0ca80cfc1be5451bfc7ec97fc6a8babaf3c167",
   "downloads": 1574,
   "tags": [
    "gguf",
@@ -19199,9 +19201,9 @@
  {
   "_id": "6b0e0675a185140fdaf3398e",
   "id": "karwin7664/VX-P6-Uncensored-NL4",
-  "lastModified": "2026-12-28T12:47:35.000Z",
+  "lastModified": "2026-12-30T20:55:26.000Z",
   "trendingScore": 0,
-  "sha": "b32d3136a1ae53139b345be9af7f6a26e8ef91b5",
+  "sha": "8f7bfa083c03e461dc53d287b4c5ac35ddc27879",
   "downloads": 1419,
   "tags": [
    "gguf",
@@ -19232,9 +19234,9 @@
  {
   "_id": "6b0e0aee58018ad9badc0007",
   "id": "karwin7664/VX-P6-Uncensored-T5-Q5K-Q51",
-  "lastModified": "2026-12-28T12:47:38.000Z",
+  "lastModified": "2026-12-30T20:55:44.000Z",
   "trendingScore": 0,
-  "sha": "e5332587d1cdb02ad6ecb0b5a6615a828bb149b4",
+  "sha": "d38d00667995dc878b1c22fa4ee2a3a835f87169",
   "downloads": 1276,
   "tags": [
    "gguf",
@@ -19265,9 +19267,9 @@
  {
   "_id": "6b0e13d3029eb610437f3f2c",
   "id": "karwin7664/VX-P6-Uncensored-T6-Q6K-Q80",
-  "lastModified": "2026-12-28T12:47:40.000Z",
+  "lastModified": "2026-12-30T20:55:39.000Z",
   "trendingScore": 0,
-  "sha": "b51c1e44da961e4ff1b84b9115b0164ac3c26498",
+  "sha": "aa2cf4bcc5c212fa28cd5ae248e0276cc6dbe56c",
   "downloads": 1342,
   "tags": [
    "gguf",
@@ -19298,9 +19300,9 @@
  {
   "_id": "6b0e1973b79effee35c66ebf",
   "id": "karwin7664/VX-P6-Uncensored-Q8_0",
-  "lastModified": "2026-12-28T12:47:37.000Z",
+  "lastModified": "2026-12-30T20:56:56.000Z",
   "trendingScore": 0,
-  "sha": "b3e79ded9c9c96df2049e1303475e39bd5692795",
+  "sha": "136cecdb3dc249944d62782ca7a253644372c994",
   "downloads": 507,
   "tags": [
    "gguf",
@@ -19686,9 +19688,9 @@
  {
   "_id": "6b14a663df931a5826527ffd",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-3.4bpw",
-  "lastModified": "2026-12-28T12:47:26.000Z",
+  "lastModified": "2026-12-30T20:53:12.000Z",
   "trendingScore": 0,
-  "sha": "9505345f94fdc3bb0c565e4a00e92c63cc3ec78f",
+  "sha": "4a1ec84de1411354f3071c609a9275927b6eb21c",
   "downloads": 2388,
   "tags": [
    "gguf",
@@ -19719,9 +19721,9 @@
  {
   "_id": "6b14aad2251a3378e035b90f",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-2.2bpw",
-  "lastModified": "2026-12-28T12:47:24.000Z",
+  "lastModified": "2026-12-30T20:53:01.000Z",
   "trendingScore": 0,
-  "sha": "53d8e03b370de5cde5849a5b4a7e59fdae739e1d",
+  "sha": "e7b99c773b90797911c79bc69f79c2123cc53c3d",
   "downloads": 2462,
   "tags": [
    "gguf",
@@ -19752,9 +19754,9 @@
  {
   "_id": "6b14adabba6da0bcc8d1d7fd",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-2.8bpw",
-  "lastModified": "2026-12-28T12:47:26.000Z",
+  "lastModified": "2026-12-30T20:54:12.000Z",
   "trendingScore": 0,
-  "sha": "c0eefb806b40c3f213eaa7244a99e5ae5cbb0ffe",
+  "sha": "2b50b0ccf3b9ec6c9d9946b1f43efb4c50f4da31",
   "downloads": 1999,
   "tags": [
    "gguf",
@@ -19785,9 +19787,9 @@
  {
   "_id": "6b14b160bc9b1f1290b99b6b",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-3.7bpw",
-  "lastModified": "2026-12-28T12:47:28.000Z",
+  "lastModified": "2026-12-30T20:54:58.000Z",
   "trendingScore": 0,
-  "sha": "7186bdb639c1595b44b9b68ac69992929055d731",
+  "sha": "666954ae5b24999580154bf9fb2aa7dbaaebd516",
   "downloads": 1684,
   "tags": [
    "gguf",
@@ -19818,9 +19820,9 @@
  {
   "_id": "6b14b4a076e0e7b4ae9e2e24",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-4.2bpw",
-  "lastModified": "2026-12-28T12:47:30.000Z",
+  "lastModified": "2026-12-30T20:55:14.000Z",
   "trendingScore": 0,
-  "sha": "0b9444f3b24a9fff942bb94b9d9cdc4d43484b75",
+  "sha": "8199ef502725d65ce6849e1dc2a11e3c8c0026e3",
   "downloads": 1498,
   "tags": [
    "gguf",
@@ -19851,9 +19853,9 @@
  {
   "_id": "6b14ba0e5aa894b8be7bf19d",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-4.5bpw",
-  "lastModified": "2026-12-28T12:47:30.000Z",
+  "lastModified": "2026-12-30T20:55:01.000Z",
   "trendingScore": 0,
-  "sha": "60dae8accbae45122d0dadda1906bab85d1e1f15",
+  "sha": "6bd800ee82596d27e585dc1fc645f87aecfdb9cf",
   "downloads": 1653,
   "tags": [
    "gguf",
@@ -19884,9 +19886,9 @@
  {
   "_id": "6b14bc6957d743d744bd84d7",
   "id": "karwin7664/VX-P6-Uncensored-FITQ-5.1bpw",
-  "lastModified": "2026-12-28T12:47:31.000Z",
+  "lastModified": "2026-12-30T20:52:35.000Z",
   "trendingScore": 0,
-  "sha": "af76abd7056ddff8ccd9ffdd9d75d1ad7fa2072f",
+  "sha": "2add93360fda2fbbc490acb93e6aa6d6764b4e63",
   "downloads": 2661,
   "tags": [
    "gguf",
@@ -20560,9 +20562,9 @@
  {
   "_id": "6b1e10136a922eac3f036854",
   "id": "karwin7664/Qwen3.8-Flash-Next-FITQ-3.25bpw-tp2",
-  "lastModified": "2026-12-28T12:46:43.000Z",
+  "lastModified": "2026-12-30T20:58:06.000Z",
   "trendingScore": 0,
-  "sha": "33ab4919e41718e67ad9521b5df8b3b6b7611a44",
+  "sha": "9d260a028793e7589080ef3216711900c64da447",
   "downloads": 64,
   "tags": [
    "fitq",
@@ -20690,9 +20692,9 @@
  {
   "_id": "6b1f5e65490f94167f603ede",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-2.8bpw",
-  "lastModified": "2026-12-28T12:47:42.000Z",
+  "lastModified": "2026-12-30T20:55:36.000Z",
   "trendingScore": 0,
-  "sha": "a37a184e243f25195795208f25cd2fac041a247d",
+  "sha": "fb71f6ab91268eea087792edf88e6f8b746c9800",
   "downloads": 1347,
   "tags": [
    "gguf",
@@ -20723,9 +20725,9 @@
  {
   "_id": "6b1f5e65490f94167f603edf",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-2.2bpw",
-  "lastModified": "2026-12-28T12:47:41.000Z",
+  "lastModified": "2026-12-30T20:54:39.000Z",
   "trendingScore": 0,
-  "sha": "83c8e5623dd282307057fefa1a8ad3ca2c52b117",
+  "sha": "9948d18b5db8048ec7745fb71c1495ad81b139b2",
   "downloads": 1799,
   "tags": [
    "gguf",
@@ -20756,9 +20758,9 @@
  {
   "_id": "6b1f6df92591393055e95cc2",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-3.4bpw",
-  "lastModified": "2026-12-28T12:47:43.000Z",
+  "lastModified": "2026-12-30T20:51:00.000Z",
   "trendingScore": 0,
-  "sha": "0798378d9daf67b47725b55781e010fc6b95a955",
+  "sha": "c27756ba01d970012bc90241520339da3ae71d20",
   "downloads": 4709,
   "tags": [
    "gguf",
@@ -20789,9 +20791,9 @@
  {
   "_id": "6b1f71446175265f2584cb81",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-3.7bpw",
-  "lastModified": "2026-12-28T12:47:44.000Z",
+  "lastModified": "2026-12-30T20:56:14.000Z",
   "trendingScore": 0,
-  "sha": "cdfc4458a4aa09b302a1c91398e952b51855f9e3",
+  "sha": "42d9200764f4a78b4dfb790ab203905e8eca76ae",
   "downloads": 1109,
   "tags": [
    "gguf",
@@ -20822,9 +20824,9 @@
  {
   "_id": "6b1f781607290380e5bcb05c",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-5.1bpw",
-  "lastModified": "2026-12-28T12:47:48.000Z",
+  "lastModified": "2026-12-30T20:55:10.000Z",
   "trendingScore": 0,
-  "sha": "3337a3fbba8f33075906c78f2de925395bf2cb41",
+  "sha": "e4a80ec8f0eb290f4029fd1d4c691fe61fcdcc41",
   "downloads": 1561,
   "tags": [
    "gguf",
@@ -20855,9 +20857,9 @@
  {
   "_id": "6b1f78161c25be26868d030b",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-4.5bpw",
-  "lastModified": "2026-12-28T12:47:47.000Z",
+  "lastModified": "2026-12-30T20:55:56.000Z",
   "trendingScore": 0,
-  "sha": "afbcbed342d32973815c53d0eb77a4ffb1049409",
+  "sha": "385271522dd7b249dded143b6b47ad8ac15ea469",
   "downloads": 1231,
   "tags": [
    "gguf",
@@ -20888,9 +20890,9 @@
  {
   "_id": "6b1f7ae92591393055eac81d",
   "id": "karwin7664/VX-P6-Uncensored-VTQ-4.2bpw",
-  "lastModified": "2026-12-28T12:47:45.000Z",
+  "lastModified": "2026-12-30T20:56:18.000Z",
   "trendingScore": 0,
-  "sha": "27989388dc51ff4350a26a2370fb2df553619053",
+  "sha": "602a1891114c2b39de69664e1a786ac035642e5e",
   "downloads": 1109,
   "tags": [
    "gguf",
@@ -21906,9 +21908,9 @@
  {
   "_id": "6b3544e460932d4afcdf6458",
   "id": "Xylolabs/Qwen3.8-Flash-Next-Strata",
-  "lastModified": "2026-12-30T17:56:01.000Z",
+  "lastModified": "2026-12-30T23:18:50.000Z",
   "trendingScore": 0,
-  "sha": "077d6c15a23777603859b07f9a57b91da2fc7dd0",
+  "sha": "35ccd17fcf5580e1afb19bbe8ff7629360374942",
   "downloads": 0,
   "tags": [
    "safetensors",
@@ -21935,9 +21937,9 @@
  {
   "_id": "6b3547d97bf180a67ef74907",
   "id": "Xylolabs/Qwen3.8-Flash-Next-Strata-tt-model",
-  "lastModified": "2026-12-30T18:05:14.000Z",
+  "lastModified": "2026-12-30T23:18:54.000Z",
   "trendingScore": 0,
-  "sha": "fdcdf8c839bc8590159a12ccedb73421ae626e3b",
+  "sha": "0dba7efd77aa848f3756c716baa44d26a2d8bb8b",
   "downloads": 0,
   "tags": [
    "blackhole",
@@ -21960,5 +21962,28 @@
    "region:us"
   ],
   "createdAt": "2026-12-30T18:05:13.000Z"
+ },
+ {
+  "_id": "6b357db1d9d592ee741dc29e",
+  "id": "REDMOONSTUDIO/Eclipse-V1-beta",
+  "lastModified": "2026-12-30T23:01:44.000Z",
+  "trendingScore": 0,
+  "sha": "f47f41cfeac8278b2ba5fa1da8fd8efd53c525bd",
+  "downloads": 0,
+  "tags": [
+   "eclipse",
+   "moonpack",
+   "open-weight",
+   "on-device",
+   "beta",
+   "text-generation",
+   "en",
+   "fr",
+   "base_model:Qwen/Qwen3.8-Flash-Next",
+   "base_model:quantized:Qwen/Qwen3.8-Flash-Next",
+   "license:other",
+   "region:us"
+  ],
+  "createdAt": "2026-12-30T21:54:57.000Z"
  }
 ]
