@@ -1,7 +1,7 @@
 [
  {
   "type": "directory",
-  "oid": "a9e286d0d06e9ee96fec042480d3781e5f4b052f",
+  "oid": "65cf06806fcac30752090d335da989963ac9059f",
   "size": 0,
   "path": "derived"
  },
@@ -22,6 +22,12 @@
   "oid": "fdd5268c894c74b027112816a835dfbc5f7e3854",
   "size": 0,
   "path": "engram"
+ },
+ {
+  "type": "directory",
+  "oid": "6c0a4134f17f90a39f656d936f91df48f82dd2cb",
+  "size": 0,
+  "path": "routers"
  },
  {
   "type": "directory",
@@ -58,6 +64,30 @@
   "oid": "09917a9139b22d5bf8be52132787f435147b1020",
   "size": 3311,
   "path": "config.json"
+ },
+ {
+  "type": "file",
+  "oid": "25a5ab5ea03f5baf2530486cc06d1403cfc3fcff",
+  "size": 246284288,
+  "lfs": {
+   "oid": "064fd44848176f13eff826cb90d47c8f0cc24f2031ed89d7300252f433290287",
+   "size": 246284288,
+   "pointerSize": 134
+  },
+  "xetHash": "1790f60d6d09b4f10873b182e41e0e825ce2b4a52d98cd7eadb2f29f58bafa82",
+  "path": "derived/router.linear_k4.q8.dmr1.9645401427f5.bin"
+ },
+ {
+  "type": "file",
+  "oid": "58ce012f36699d3fb890da538963bdc2a86d9aae",
+  "size": 579207168,
+  "lfs": {
+   "oid": "c11c7c10fcd03420845154b86c72f536b8b9cf74000d9392b10b018714f61106",
+   "size": 579207168,
+   "pointerSize": 134
+  },
+  "xetHash": "5a144a1aa0f52b9c76f2260e8db3110e54661adf9767415295b1aa209e47e28b",
+  "path": "derived/router.mlp_k4_h512.q8.dmr1.d7fd995e7cc7.bin"
  },
  {
   "type": "file",
@@ -271,9 +301,57 @@
  },
  {
   "type": "file",
-  "oid": "784bc4645cb4156872e4c87b48c7a3b88f8c51c2",
-  "size": 19895,
+  "oid": "7464e587423df50d53b50e3019678e98dd009abc",
+  "size": 25733,
   "path": "moved-store.json"
+ },
+ {
+  "type": "file",
+  "oid": "02e5035e951203da137f228c159cf4ce7a6210a0",
+  "size": 464886872,
+  "lfs": {
+   "oid": "32bd919e39465d27e89ec30d1bde52ad95f8adecc256918a892f545697b480ac",
+   "size": 464886872,
+   "pointerSize": 134
+  },
+  "xetHash": "2b59425365f0e81c6f42309fd7d3b3cec145d9a4c5f3bb0dac72e47fdaa11067",
+  "path": "routers/linear_k2.safetensors"
+ },
+ {
+  "type": "file",
+  "oid": "50238950452bcfa4fc5e40003b9fd805e1e1ca92",
+  "size": 457022552,
+  "lfs": {
+   "oid": "9645401427f5095fd46d293033857b5d591414101757d502ef2cd119585f404f",
+   "size": 457022552,
+   "pointerSize": 134
+  },
+  "xetHash": "81dfbca2dc2d010dd977fe8c18b6d4304b87e52b8c5decc68f5a51ace5fc2ced",
+  "path": "routers/linear_k4.safetensors"
+ },
+ {
+  "type": "file",
+  "oid": "4a8ddf126c4cc0ea3c588b48bda19e15d1cfd35e",
+  "size": 1081082488,
+  "lfs": {
+   "oid": "d7fd995e7cc7a416ad4052a07cfa23aefe2971abecaffe775d8eb14d324930c1",
+   "size": 1081082488,
+   "pointerSize": 135
+  },
+  "xetHash": "6d72f511c41c450e84aa6a231262a45405f7c118ad8291ad553a7c37cc2fd5e9",
+  "path": "routers/mlp_k4_h512.safetensors"
+ },
+ {
+  "type": "file",
+  "oid": "01e909020618dcc1bc817b0995482856d456d9c1",
+  "size": 1044382304,
+  "lfs": {
+   "oid": "c603af7ab997e3ad773579ba34e320e94736c73dae408a3f4c6053ab86958169",
+   "size": 1044382304,
+   "pointerSize": 135
+  },
+  "xetHash": "ccc32f3653dd03ee7290bc5121a7702305c7fe0d8b41d29f0338ef175eb00119",
+  "path": "routers/mlp_k8_h512.safetensors"
  },
  {
   "type": "file",

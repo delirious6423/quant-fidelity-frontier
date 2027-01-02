@@ -1,6 +1,24 @@
 [
  {
   "type": "directory",
+  "oid": "c45e89acf4bc465033f5108c9f8812a79f3180c5",
+  "size": 0,
+  "path": "archive"
+ },
+ {
+  "type": "directory",
+  "oid": "369febdd542a8317cfd3b81cbeb6eab560e279b2",
+  "size": 0,
+  "path": "lora"
+ },
+ {
+  "type": "directory",
+  "oid": "4d72321a14fa6cf0d3e0f94899345b9701e33b20",
+  "size": 0,
+  "path": "mtp"
+ },
+ {
+  "type": "directory",
   "oid": "cfc1ef635f320a047cd8291404e68825aa6ea41c",
   "size": 0,
   "path": "reports"
@@ -10,42 +28,6 @@
   "oid": "bc30a44123133d9eb9a2556e17d88f9d1a5cf782",
   "size": 2329,
   "path": ".gitattributes"
- },
- {
-  "type": "file",
-  "oid": "b0ece2490ece346d11b2ea15ccc06becfd6edfe6",
-  "size": 3084512,
-  "lfs": {
-   "oid": "9ad8ddaf36c569b6271e669feb6bab6b6ddd0c3210477a6e2ddf1c1e023ea33d",
-   "size": 3084512,
-   "pointerSize": 132
-  },
-  "xetHash": "0e1eae3d4aec922c0e9ae5bdccc58ec512cc556362f47fdc7ad74eedc483e7e8",
-  "path": "Gemma-4-26B-A4B-Plato-v1-Heretic-Toggle-LoRA.gguf"
- },
- {
-  "type": "file",
-  "oid": "970186093a5de0694ed9920b60952ebda85d033f",
-  "size": 13730993888,
-  "lfs": {
-   "oid": "088b39c8c3a5ad7d566b07dc5e207bfe74ee2f871b9e25876acaab89a76011f0",
-   "size": 13730993888,
-   "pointerSize": 136
-  },
-  "xetHash": "7dd2552d06482fa4bc3ce28e09da72dbe43bedf69c2dded4530bc34b57cd2f92",
-  "path": "Gemma-4-26B-A4B-Plato-v1-Uncensored-UD-IQ4_XS.gguf"
- },
- {
-  "type": "file",
-  "oid": "5bcf298d76714d86174904e75f38fb0fdb1c0557",
-  "size": 17081358048,
-  "lfs": {
-   "oid": "9b4af15a8f28aff17f579bc8489154d69ef5a8c849bb02019cbda49c06538538",
-   "size": 17081358048,
-   "pointerSize": 136
-  },
-  "xetHash": "e28956d47f4128f380347fb01e2dffa3881f203f226a36842e061a92cf391e76",
-  "path": "Gemma-4-26B-A4B-Plato-v1-Uncensored-UD-Q4_K_M.gguf"
  },
  {
   "type": "file",
@@ -97,18 +79,6 @@
  },
  {
   "type": "file",
-  "oid": "e3d8aadd355e7ee881be683d31cee3c82dff7065",
-  "size": 2006336,
-  "lfs": {
-   "oid": "0ef734a5c0f79a3080d354a03ebcd58dac7a8c9db2403fce67ac7e9d6b14e731",
-   "size": 2006336,
-   "pointerSize": 132
-  },
-  "xetHash": "d27d70a604840036fe847509cfc51f3b292b09ac55313ff259f5ee64a7eecf31",
-  "path": "Gemma-4-26B-A4B-Plato-v2-Heretic-Toggle-LoRA.gguf"
- },
- {
-  "type": "file",
   "oid": "c80677ecdd5475acf89646e7f71314149e8b382b",
   "size": 5641,
   "path": "LICENSE"
@@ -121,9 +91,45 @@
  },
  {
   "type": "file",
-  "oid": "2331f8b4ae8cc99477e0fbecac493ab5d51155ea",
-  "size": 19682,
+  "oid": "6217c7d6fb54307dfb47ec22109340a924fcc5d0",
+  "size": 19754,
   "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "b0ece2490ece346d11b2ea15ccc06becfd6edfe6",
+  "size": 3084512,
+  "lfs": {
+   "oid": "9ad8ddaf36c569b6271e669feb6bab6b6ddd0c3210477a6e2ddf1c1e023ea33d",
+   "size": 3084512,
+   "pointerSize": 132
+  },
+  "xetHash": "0e1eae3d4aec922c0e9ae5bdccc58ec512cc556362f47fdc7ad74eedc483e7e8",
+  "path": "archive/Gemma-4-26B-A4B-Plato-v1-Heretic-Toggle-LoRA.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "970186093a5de0694ed9920b60952ebda85d033f",
+  "size": 13730993888,
+  "lfs": {
+   "oid": "088b39c8c3a5ad7d566b07dc5e207bfe74ee2f871b9e25876acaab89a76011f0",
+   "size": 13730993888,
+   "pointerSize": 136
+  },
+  "xetHash": "7dd2552d06482fa4bc3ce28e09da72dbe43bedf69c2dded4530bc34b57cd2f92",
+  "path": "archive/Gemma-4-26B-A4B-Plato-v1-Uncensored-UD-IQ4_XS.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "5bcf298d76714d86174904e75f38fb0fdb1c0557",
+  "size": 17081358048,
+  "lfs": {
+   "oid": "9b4af15a8f28aff17f579bc8489154d69ef5a8c849bb02019cbda49c06538538",
+   "size": 17081358048,
+   "pointerSize": 136
+  },
+  "xetHash": "e28956d47f4128f380347fb01e2dffa3881f203f226a36842e061a92cf391e76",
+  "path": "archive/Gemma-4-26B-A4B-Plato-v1-Uncensored-UD-Q4_K_M.gguf"
  },
  {
   "type": "file",
@@ -136,6 +142,18 @@
   "oid": "5f2fd297722279a6a9f2c8a2b742154d22708eca",
   "size": 5845,
   "path": "hero_uncensored.svg"
+ },
+ {
+  "type": "file",
+  "oid": "e3d8aadd355e7ee881be683d31cee3c82dff7065",
+  "size": 2006336,
+  "lfs": {
+   "oid": "0ef734a5c0f79a3080d354a03ebcd58dac7a8c9db2403fce67ac7e9d6b14e731",
+   "size": 2006336,
+   "pointerSize": 132
+  },
+  "xetHash": "d27d70a604840036fe847509cfc51f3b292b09ac55313ff259f5ee64a7eecf31",
+  "path": "lora/Gemma-4-26B-A4B-Plato-v2-Heretic-Toggle-LoRA.gguf"
  },
  {
   "type": "file",
@@ -159,7 +177,7 @@
    "pointerSize": 134
   },
   "xetHash": "fb7a81da9da6f2287b5c8b357e9e854d0dfaca4d24eac7d69ab564ad5514e525",
-  "path": "mtp-gemma-4-26B-A4B-it.gguf"
+  "path": "mtp/mtp-gemma-4-26B-A4B-it.gguf"
  },
  {
   "type": "file",
